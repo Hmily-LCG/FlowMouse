@@ -600,19 +600,19 @@
 		"description": "No action"
 	},
 	"actionBack": {
-		"message": "返回",
+		"message": "上一頁",
 		"description": "Go back"
 	},
 	"actionForward": {
-		"message": "前進",
+		"message": "下一頁",
 		"description": "Go forward"
 	},
 	"actionUrlLevelUp": {
-		"message": "上一級 URL",
+		"message": "上一層網址",
 		"description": "Navigate to the parent directory of the current URL"
 	},
 	"actionUrlToRoot": {
-		"message": "回到根 URL",
+		"message": "網站首頁",
 		"description": "Navigate to the root of the current site"
 	},
 	"actionScrollUp": {
@@ -1048,11 +1048,11 @@
 		"description": "Not available"
 	},
 	"popupBack": {
-		"message": "返回",
+		"message": "上一頁",
 		"description": "Back - short"
 	},
 	"popupForward": {
-		"message": "前進",
+		"message": "下一頁",
 		"description": "Forward - short"
 	},
 	"popupScrollUp": {
@@ -1900,11 +1900,11 @@
 		"description": "Label for preset key dropdown in simulate key config"
 	},
 	"simulateKeyPresetLeft": {
-		"message": "← 左方向鍵（上一頁）",
+		"message": "← 左方向鍵",
 		"description": "Preset: ArrowLeft key"
 	},
 	"simulateKeyPresetRight": {
-		"message": "→ 右方向鍵（下一頁）",
+		"message": "→ 右方向鍵",
 		"description": "Preset: ArrowRight key"
 	},
 	"simulateKeyPresetCustom": {
