@@ -176,7 +176,7 @@
 		"description": "Show action hint"
 	},
 	"showHintDesc": {
-		"message": "在螢幕中央顯示當前手勢對應的操作",
+		"message": "在螢幕中央顯示目前手勢對應的操作",
 		"description": "Show current gesture action in center of screen"
 	},
 	"color": {
@@ -252,7 +252,7 @@
 		"description": "Button to append an example/starter CSS snippet to the editor"
 	},
 	"customCssEditorRevert": {
-		"message": "撤銷變更",
+		"message": "還原變更",
 		"description": "Button that reverts the editor content back to the last saved value"
 	},
 	"customCssEditorSave": {
@@ -304,7 +304,7 @@
 		"description": "No scroll animation"
 	},
 	"scrollDuration": {
-		"message": "動畫時長",
+		"message": "動畫持續時間",
 		"description": "Duration of the custom smooth scroll animation"
 	},
 	"scrollDurationDisabledTooltip": {
@@ -600,19 +600,19 @@
 		"description": "No action"
 	},
 	"actionBack": {
-		"message": "返回",
+		"message": "上一頁",
 		"description": "Go back"
 	},
 	"actionForward": {
-		"message": "前進",
+		"message": "下一頁",
 		"description": "Go forward"
 	},
 	"actionUrlLevelUp": {
-		"message": "上一級 URL",
+		"message": "上一層網址",
 		"description": "Navigate to the parent directory of the current URL"
 	},
 	"actionUrlToRoot": {
-		"message": "回到根 URL",
+		"message": "網站首頁",
 		"description": "Navigate to the root of the current site"
 	},
 	"actionScrollUp": {
@@ -740,7 +740,7 @@
 		"description": "Switch to last tab"
 	},
 	"actionSwitchLastActiveTab": {
-		"message": "切換到上一個活動分頁",
+		"message": "切換至上一個使用的分頁",
 		"description": "Switch to the most recently active tab"
 	},
 	"actionRefresh": {
@@ -768,7 +768,7 @@
 		"description": "New window"
 	},
 	"actionNewIncognito": {
-		"message": "新增無痕式視窗",
+		"message": "新增無痕視窗",
 		"description": "New incognito window"
 	},
 	"actionAddToBookmarks": {
@@ -1040,7 +1040,7 @@
 		"description": "Add to blacklist"
 	},
 	"popupRemoveBlacklist": {
-		"message": "取消黑名單",
+		"message": "移出黑名單",
 		"description": "Remove from blacklist"
 	},
 	"popupNotAvailable": {
@@ -1048,11 +1048,11 @@
 		"description": "Not available"
 	},
 	"popupBack": {
-		"message": "返回",
+		"message": "上一頁",
 		"description": "Back - short"
 	},
 	"popupForward": {
-		"message": "前進",
+		"message": "下一頁",
 		"description": "Forward - short"
 	},
 	"popupScrollUp": {
@@ -1108,7 +1108,7 @@
 		"description": "Privacy statement"
 	},
 	"aboutPrivacyText": {
-		"message": "本擴充功能為開源專案，程式碼已託管於 GitHub，歡迎審閱與貢獻。擴充功能的所有資料處理均在您的裝置本地完成，其自身不建立任何網路連線，亦無後端伺服器，因此不會收集或上傳任何使用者資料至外部伺服器。您儲存的設定透過 %browserName% 瀏覽器內建的同步服務在您已登入的裝置間加密同步。該過程完全由瀏覽器控制，並遵循您瀏覽器的隱私與同步設定。",
+		"message": "本擴充功能為開源專案，程式碼已託管於 GitHub，歡迎審閱與貢獻。擴充功能的所有資料處理均在您的裝置上完成，其自身不建立任何網路連線，亦無後端伺服器，因此不會收集或上傳任何使用者資料至外部伺服器。您儲存的設定透過 %browserName% 瀏覽器內建的同步服務在您已登入的裝置間加密同步。該過程完全由瀏覽器控制，並遵循您瀏覽器的隱私與同步設定。",
 		"description": "Privacy statement text"
 	},
 	"aboutCredits": {
@@ -1144,7 +1144,7 @@
 		"description": "Feature 5"
 	},
 	"aboutFeature6": {
-		"message": "完全本地執行，除同步外無連線",
+		"message": "完全本機執行，除同步外無連線",
 		"description": "Feature 6"
 	},
 	"tutorial": {
@@ -1164,7 +1164,7 @@
 		"description": "No data collection badge"
 	},
 	"badgeLocalRun": {
-		"message": "本地執行",
+		"message": "本機執行",
 		"description": "Local run badge"
 	},
 	"newTabSettings": {
@@ -1316,7 +1316,7 @@
 		"description": "Tooltip for the custom HUD name field"
 	},
 	"actionNoOptions": {
-		"message": "此指令無需任何設定。",
+		"message": "此命令無需任何設定。",
 		"description": "Placeholder shown in the action picker's detail panel when the selected action has no configurable settings"
 	},
 	"actionRequiredBadge": {
@@ -1372,11 +1372,11 @@
 		"description": "Internal page description"
 	},
 	"restrictedFile": {
-		"message": "本地檔案頁面 (file://)",
+		"message": "本機檔案頁面 (file://)",
 		"description": "File page title"
 	},
 	"restrictedFileDesc": {
-		"message": "透過 file:// 協定開啟的本地 html、pdf 等檔案，由於安全限制（防止惡意擴充功能存取本地檔案系統），擴充功能無法在此類頁面執行。",
+		"message": "透過 file:// 協定開啟的本機 html、pdf 等檔案，由於安全限制（防止惡意擴充功能存取本機檔案系統），擴充功能無法在此類頁面執行。",
 		"description": "File page description"
 	},
 	"restrictedViewSource": {
@@ -1584,11 +1584,11 @@
 		"description": "Permission popup description for downloads and page capture"
 	},
 	"permissionIncognitoTitle": {
-		"message": "在無痕模式下啟用",
+		"message": "允許在無痕模式中執行",
 		"description": "Permission popup title for incognito"
 	},
 	"permissionIncognitoDesc": {
-		"message": "如需在無痕視窗中使用，您需要手動為 FlowMouse 開啟「在無痕模式下啟用」權限。",
+		"message": "如需在無痕視窗中使用，您需要手動為 FlowMouse 開啟「允許在無痕模式中執行」權限。",
 		"description": "Permission popup description for incognito"
 	},
 	"permissionClipboardReadTitle": {
@@ -1900,11 +1900,11 @@
 		"description": "Label for preset key dropdown in simulate key config"
 	},
 	"simulateKeyPresetLeft": {
-		"message": "← 左方向鍵（上一頁）",
+		"message": "← 左方向鍵",
 		"description": "Preset: ArrowLeft key"
 	},
 	"simulateKeyPresetRight": {
-		"message": "→ 右方向鍵（下一頁）",
+		"message": "→ 右方向鍵",
 		"description": "Preset: ArrowRight key"
 	},
 	"simulateKeyPresetCustom": {
@@ -1924,7 +1924,7 @@
 		"description": "Label for current key display in simulate key config"
 	},
 	"simulateKeyHint": {
-		"message": "此功能僅向當前頁面發送鍵盤事件，常用於網站翻頁（← 上一頁 / → 下一頁）。不會觸發瀏覽器快捷鍵（例如：設置 Ctrl+R 不會重新整理頁面），並且受限於頁面本身的代碼框架，某些輸入框或特殊組件可能無法捕獲到該模擬事件。",
+		"message": "此功能僅向目前頁面發送鍵盤事件，常用於網站翻頁（← 上一頁 / → 下一頁），與瀏覽器本身的上一頁/下一頁不同。不會觸發瀏覽器快速鍵（例如：設定 Ctrl+R 不會重新整理頁面），並且受限於頁面本身的程式架構，某些輸入框或特殊元件可能無法接收到該模擬事件。",
 		"description": "Hint text for simulate key feature"
 	},
 	"customEventInvalidJson": {
@@ -2112,7 +2112,7 @@
 		"description": "Label for zoom mode selector: browser steps vs fixed increment"
 	},
 	"zoomStepModeBrowser": {
-		"message": "使用瀏覽器縮放級別",
+		"message": "使用瀏覽器縮放比例",
 		"description": "Option: follow Chrome's built-in zoom steps (25%, 33%, 50%, …, 500%)"
 	},
 	"zoomStepModeFixed": {
