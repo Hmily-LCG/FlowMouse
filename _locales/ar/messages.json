@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "مخصص",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "يجب تضمين البروتوكول (مثل https://). العناصر النائبة المتاحة: %placeholders%. أضف :raw لتخطي ترميز URL، مثل: %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "التبديل إلى علامة التبويب اليمنى",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "التبديل إلى علامة التبويب النشطة الأخيرة",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "عدم الانتقال الدائري",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "دليل فرعي",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "بسبب قيود أمان المتصفح، يتم فقط دعم المجلدات الفرعية (المسارات النسبية) داخل مجلد التنزيلات الافتراضي للمتصفح. لا يمكن استخدام المسارات المطلقة (مثل D:\\Images).",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "حسنا",

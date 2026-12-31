@@ -218,6 +218,90 @@ async function openInNewWindow(url, focused = true, incognito = false) {
 	return win.tabs[0];
 }
 
+const REFERER_RULE_ID_MIN = 10000;
+const REFERER_RULE_ID_COUNT = 1000;
+let refererRuleSeq = 0;
+const refererRuleByTab = new Map();
+
+const isRefererRuleId = (id) => id >= REFERER_RULE_ID_MIN && id < REFERER_RULE_ID_MIN + REFERER_RULE_ID_COUNT;
+const nextRefererRuleId = () => REFERER_RULE_ID_MIN + (refererRuleSeq++ % REFERER_RULE_ID_COUNT);
+
+function refererRule(id, condition, referer) {
+	return {
+		id,
+		priority: 1,
+		action: { type: 'modifyHeaders', requestHeaders: [{ header: 'referer', operation: 'set', value: referer }] },
+		condition: { resourceTypes: ['main_frame'], ...condition },
+	};
+}
+
+const refererRulesReady = (chrome.declarativeNetRequest?.getSessionRules() ?? Promise.resolve([]))
+	.then((rules) => {
+		const stale = rules.filter(r => isRefererRuleId(r.id)).map(r => r.id);
+		if (stale.length) return chrome.declarativeNetRequest.updateSessionRules({ removeRuleIds: stale });
+	})
+	.catch(() => { });
+
+function clearRefererRule(tabId) {
+	const ruleId = refererRuleByTab.get(tabId);
+	if (ruleId === undefined) return;
+	refererRuleByTab.delete(tabId);
+	chrome.declarativeNetRequest.updateSessionRules({ removeRuleIds: [ruleId] }).catch(() => { });
+}
+
+chrome.tabs.onUpdated.addListener((tabId, changeInfo) => {
+	if (changeInfo.url || changeInfo.status === 'complete') clearRefererRule(tabId);
+});
+chrome.tabs.onRemoved.addListener((tabId) => clearRefererRule(tabId));
+
+async function openWithReferer(url, referer, open) {
+	const DNR = chrome.declarativeNetRequest;
+	let hostname = '';
+	try { hostname = new URL(url).hostname; } catch { }
+	if (!referer || !hostname || !DNR) return open();
+	await refererRulesReady;
+
+	const hostRuleId = nextRefererRuleId();
+	try {
+		await DNR.updateSessionRules({
+			removeRuleIds: [hostRuleId],
+			addRules: [refererRule(hostRuleId, { requestDomains: [hostname] }, referer)],
+		});
+	} catch (e) {
+		console.warn('Failed to add referer rule:', e);
+		return open();
+	}
+
+	let tab;
+	try {
+		tab = await open();
+	} finally {
+		if (tab?.id === undefined || tab.id === chrome.tabs.TAB_ID_NONE) {
+			await DNR.updateSessionRules({ removeRuleIds: [hostRuleId] }).catch(() => { });
+		}
+	}
+	if (tab?.id === undefined || tab.id === chrome.tabs.TAB_ID_NONE) return tab;
+
+	const tabId = tab.id;
+	const tabRuleId = nextRefererRuleId();
+	const prevRuleId = refererRuleByTab.get(tabId);
+	refererRuleByTab.set(tabId, tabRuleId);
+	try {
+		await DNR.updateSessionRules({
+			removeRuleIds: [hostRuleId, tabRuleId, ...(prevRuleId !== undefined ? [prevRuleId] : [])],
+			addRules: [refererRule(tabRuleId, { tabIds: [tabId] }, referer)],
+		});
+	} catch {
+		refererRuleByTab.delete(tabId);
+		await DNR.updateSessionRules({ removeRuleIds: [hostRuleId] }).catch(() => { });
+		return tab;
+	}
+	setTimeout(() => {
+		if (refererRuleByTab.get(tabId) === tabRuleId) clearRefererRule(tabId);
+	}, 20_000);
+	return tab;
+}
+
 async function getSenderWindow(sender) {
 	if (sender.tab?.windowId != null) {
 		return await chrome.windows.get(sender.tab.windowId);
@@ -315,31 +399,27 @@ async function handleAction(request, sender, dragType, contentValues) {
 				afterClose = currentPos === tabs.length - 1 ? 'left' : 'right';
 			}
 
+			let targetTab;
 			if (!request.preserveTab && request.keepWindow && tabs.length === 1) {
 				await chrome.tabs.create({ active: true, windowId: sender.tab.windowId });
 			} else if (afterClose !== 'default' && tabs.length > 1 && currentPos !== -1) {
-				if (afterClose === 'previous') {
-					const previous = tabs
-						.filter(t => t.id !== sender.tab.id && !t.hidden)
-						.reduce((acc, cur) => !acc || cur.lastAccessed > acc.lastAccessed ? cur : acc, null);
-					if (previous) {
-						await chrome.tabs.update(previous.id, { active: true });
+				if (afterClose === 'left') {
+					targetTab = tabs[currentPos > 0 ? currentPos - 1 : currentPos + 1];
+				} else if (afterClose === 'right') {
+					targetTab = tabs[currentPos < tabs.length - 1 ? currentPos + 1 : currentPos - 1];
+				} else if (afterClose === 'previous') {
+					const visible = tabs.filter(t => t.id !== sender.tab.id && !t.hidden);
+					if (visible.length > 0) {
+						targetTab = visible.reduce((acc, cur) => acc.lastAccessed > cur.lastAccessed ? acc : cur);
 					}
-				} else {
-					let targetPos;
-					if (afterClose === 'left') {
-						targetPos = currentPos > 0 ? currentPos - 1 : currentPos + 1;
-					} else if (afterClose === 'right') {
-						targetPos = currentPos < tabs.length - 1 ? currentPos + 1 : currentPos - 1;
-					}
-					if (targetPos !== undefined) {
-						await chrome.tabs.update(tabs[targetPos].id, { active: true });
-					}
+				}
+				if (targetTab) {
+					await chrome.tabs.update(targetTab.id, { active: true });
 				}
 			}
 
 			if (request.preserveTab) {
-				if (tabs.length <= 1 || sender.tab.discarded) return { success: false };
+				if (!targetTab || sender.tab.discarded) return { success: false };
 				await chrome.tabs.discard(sender.tab.id);
 			} else {
 				await chrome.tabs.remove(sender.tab.id);
@@ -394,16 +474,17 @@ async function handleAction(request, sender, dragType, contentValues) {
 				return { success: true };
 			}
 
+			const open = (fn) => openWithReferer(request.url, request.referrer, fn);
 			if (position === 'newWindow') {
-				await openInNewWindow(request.url, active, sender.tab?.incognito);
+				await open(() => openInNewWindow(request.url, active, sender.tab?.incognito));
 			} else if (position === 'current' && sender.tab) {
-				await chrome.tabs.update(sender.tab.id, { url: request.url, active });
+				await open(() => chrome.tabs.update(sender.tab.id, { url: request.url, active }));
 			} else {
-				await createTabAtPosition(sender.tab, position, {
+				await open(() => createTabAtPosition(sender.tab, position, {
 					url: request.url,
 					active,
 					openerTabId: sender.tab?.id,
-				});
+				}));
 			}
 			return { success: true };
 		}
@@ -465,20 +546,23 @@ async function handleAction(request, sender, dragType, contentValues) {
 				if (!sender.tab?.id) return { success: false };
 				const sourceTabId = sender.tab.id;
 
+
 				const MHTML_MAX_RETRIES = 2;
 				const MHTML_RETRY_DELAY = 500;
 				try {
-					let mhtmlBlob;
+					let mhtmlText;
 					for (let i = 0; i <= MHTML_MAX_RETRIES; i++) {
 						try {
-							mhtmlBlob = await chrome.pageCapture.saveAsMHTML({ tabId: sourceTabId });
-							if (mhtmlBlob) break;
+							const mhtmlBlob = await chrome.pageCapture.saveAsMHTML({ tabId: sourceTabId });
+							if (mhtmlBlob) {
+								mhtmlText = await mhtmlBlob.text();
+								break;
+							}
 						} catch (e) {
 							if (i >= MHTML_MAX_RETRIES) throw e;
 							await new Promise(r => setTimeout(r, MHTML_RETRY_DELAY));
 						}
 					}
-					const mhtmlText = await mhtmlBlob.text();
 
 					const resource = findResourceInMhtml(mhtmlText, imageUrl);
 
@@ -1318,18 +1402,19 @@ chrome.tabs.onZoomChange.addListener(async ({ tabId, newZoomFactor }) => {
 	}).catch(() => {});
 });
 
-chrome.runtime.onInstalled.addListener((details) => {
-	function compareVersions(a, b) {
-		const partsA = a.split('.').map(Number);
-		const partsB = b.split('.').map(Number);
-		for (let i = 0; i < Math.max(partsA.length, partsB.length); i++) {
-			const segA = partsA[i] || 0;
-			const segB = partsB[i] || 0;
-			if (segA !== segB) return segA > segB ? 1 : -1;
-		}
-		return 0;
+async function loadSettingsMigration() {
+	if (!globalThis.SettingsMigration) {
+		const url = chrome.runtime.getURL('js/settings-migration.js');
+		importScripts(url);
 	}
+	return globalThis.SettingsMigration;
+}
 
+self.addEventListener('install', (e) => {
+	e.waitUntil(loadSettingsMigration().catch((err) => console.error('Failed to load settings migration:', err)));
+});
+
+chrome.runtime.onInstalled.addListener((details) => {
 	if (details.reason === 'install') {
 		chrome.tabs.create({
 			url: chrome.runtime.getURL('pages/tutorial.html'),
@@ -1339,267 +1424,19 @@ chrome.runtime.onInstalled.addListener((details) => {
 
 	if (details.reason === 'update' && details.previousVersion) {
 		(async () => {
-			if (details.previousVersion.startsWith('1.1')) {
-				try {
-					const items = await chrome.storage.sync.get(['imageDragGestures']);
-					const gestures = items.imageDragGestures;
-					if (Array.isArray(gestures)) {
-						let changed = false;
-						const newGestures = gestures.map(g => {
-							if (g.action === 'customSearch') {
-								changed = true;
-								return {
-									...g,
-									action: 'imageSearch',
-									engine: 'custom',
-								};
-							}
-							return g;
-						});
-
-						if (changed) {
-							await chrome.storage.sync.set({ imageDragGestures: newGestures });
-						}
-					}
-				} catch (e) {
-					console.error('Migration (1.1 -> 1.2 imageSearch) failed:', e);
-				}
-			}
-
 			try {
-				const items = await chrome.storage.sync.get(['gestures', 'customGestures', 'customGestureUrls', 'mouseGestures']);
-				const hasLegacyData = items.customGestures || items.customGestureUrls || items.gestures;
-				const alreadyMigrated = items.mouseGestures && Object.keys(items.mouseGestures).length > 0;
-
-				if (!alreadyMigrated && hasLegacyData) {
-					const LEGACY_DEFAULT_GESTURES = {
-						'←': 'back', '→': 'forward', '↑': 'scrollUp', '↓': 'scrollDown',
-						'↓→': 'closeTab', '←↑': 'restoreTab', '→↑': 'newTab', '→↓': 'refresh',
-						'↑←': 'switchLeftTab', '↑→': 'switchRightTab', '↓←': 'stopLoading',
-						'←↓': 'closeAllTabs', '↑↓': 'scrollToBottom', '↓↑': 'scrollToTop',
-						'←→': 'closeTab', '→←': 'restoreTab',
-					};
-					const baseGestures = items.gestures || LEGACY_DEFAULT_GESTURES;
-					const customGestures = items.customGestures || {};
-					const customGestureUrls = items.customGestureUrls || {};
-					const merged = { ...baseGestures, ...customGestures };
-
-					const mouseGestures = {};
-					for (const [pattern, action] of Object.entries(merged)) {
-						if (action === null) continue;
-						const entry = { action };
-						if (customGestureUrls[pattern]) entry.customUrl = customGestureUrls[pattern];
-						mouseGestures[pattern] = entry;
+				const { migrationSteps } = await loadSettingsMigration();
+				for (const step of migrationSteps(details.previousVersion)) {
+					try {
+						const { updates, removals } = step.apply(await chrome.storage.sync.get(null));
+						if (Object.keys(updates).length) await chrome.storage.sync.set(updates);
+						if (removals.length) await chrome.storage.sync.remove(removals);
+					} catch (e) {
+						console.error(`Migration (${step.name}) failed:`, e);
 					}
-
-					await chrome.storage.sync.set({ mouseGestures });
-					await chrome.storage.sync.remove(['gestures', 'customGestures', 'customGestureUrls']);
 				}
 			} catch (e) {
-				console.error('Migration (legacy gestures -> mouseGestures) failed:', e);
-			}
-
-			if (compareVersions(details.previousVersion, '2.1') < 0) {
-				try {
-					await chrome.storage.sync.remove(['enableAdvancedSettings', 'scrollAmount', 'scrollSmoothness']);
-				} catch (e) {
-					console.error('Migration (cleanup < 2.1) failed:', e);
-				}
-			}
-
-			if (compareVersions(details.previousVersion, '2.0.2') <= 0) {
-				try {
-					await chrome.storage.sync.set({ enableSuggestedGestures: false });
-				} catch (e) {
-					console.error('Migration (<= 2.0.2 enableSuggestedGestures) failed:', e);
-				}
-			}
-
-			try {
-				const items = await chrome.storage.sync.get([
-					'actionChains', 'textDragGestures', 'linkDragGestures', 'imageDragGestures',
-				]);
-				const updates = {};
-				let chains = structuredClone(items.actionChains || {});
-				let chainsChanged = false;
-
-				const generateChainId = () => {
-					const existing = new Set(Object.keys(chains));
-					let id;
-					do {
-						id = `chain_${crypto.randomUUID().replace(/-/g, '').slice(0, 10)}`;
-					} while (existing.has(id));
-					return id;
-				};
-
-				const migrateDragArray = (gestures, dragType) => {
-					if (!Array.isArray(gestures)) return gestures;
-					const order = [];
-					const groups = new Map();
-					for (const g of gestures) {
-						const dir = g.direction || '→';
-						if (!groups.has(dir)) {
-							order.push(dir);
-							groups.set(dir, []);
-						}
-						groups.get(dir).push(g);
-					}
-
-					let dragChanged = false;
-					const result = [];
-					for (const dir of order) {
-						const itemsForDir = groups.get(dir);
-						if (itemsForDir.length === 1) {
-							result.push(itemsForDir[0]);
-							continue;
-						}
-						dragChanged = true;
-						const steps = [];
-						for (const item of itemsForDir) {
-							const { direction, ...rest } = item;
-							if (!rest.action || rest.action === 'none' || rest.action === 'actionChain') continue;
-							steps.push(structuredClone(rest));
-						}
-						if (steps.length === 0) {
-							result.push({ direction: dir, action: 'none' });
-						} else if (steps.length === 1) {
-							result.push({ direction: dir, ...steps[0] });
-						} else {
-							const id = generateChainId();
-							chains[id] = {
-								name: '',
-								type: dragType,
-								stopOnSuccess: false,
-								steps,
-							};
-							chainsChanged = true;
-							result.push({ direction: dir, action: 'actionChain', chainId: id });
-						}
-					}
-					return dragChanged ? result : gestures;
-				};
-
-				const text = migrateDragArray(items.textDragGestures, 'text');
-				const link = migrateDragArray(items.linkDragGestures, 'link');
-				const image = migrateDragArray(items.imageDragGestures, 'image');
-				if (text !== items.textDragGestures) updates.textDragGestures = text;
-				if (link !== items.linkDragGestures) updates.linkDragGestures = link;
-				if (image !== items.imageDragGestures) updates.imageDragGestures = image;
-				if (chainsChanged) updates.actionChains = chains;
-
-				if (Object.keys(updates).length) {
-					await chrome.storage.sync.set(updates);
-				}
-			} catch (e) {
-				console.error('Migration (drag chain) failed:', e);
-			}
-
-			try {
-				const items = await chrome.storage.sync.get([
-					'linkDragGestures', 'imageDragGestures', 'actionChains',
-				]);
-				const updates = {};
-
-				const migrateOpenTab = (config, dragType) => {
-					if (config?.action !== 'openTab') return false;
-					if (dragType === 'image') {
-						config.action = 'openImage';
-					} else {
-						config.action = 'openLink';
-						delete config.preferLink;
-						delete config.customNamePreferLink;
-					}
-					return true;
-				};
-
-				for (const [key, dragType] of [['linkDragGestures', 'link'], ['imageDragGestures', 'image']]) {
-					if (!Array.isArray(items[key])) continue;
-					const gestures = structuredClone(items[key]);
-					let changed = false;
-					for (const g of gestures) {
-						if (migrateOpenTab(g, dragType)) changed = true;
-					}
-					if (changed) updates[key] = gestures;
-				}
-
-				if (items.actionChains) {
-					const chains = structuredClone(items.actionChains);
-					let changed = false;
-					for (const chain of Object.values(chains)) {
-						if (!chain.steps) continue;
-						for (const step of chain.steps) {
-							if (migrateOpenTab(step, chain.type)) changed = true;
-						}
-					}
-					if (changed) updates.actionChains = chains;
-				}
-
-				if (Object.keys(updates).length) {
-					await chrome.storage.sync.set(updates);
-				}
-			} catch (e) {
-				console.error('Migration (openTab → openLink/openImage) failed:', e);
-			}
-
-			try {
-				const items = await chrome.storage.sync.get([
-					'mouseGestures', 'wheelGestures', 'specialGestures', 'actionChains',
-				]);
-				const updates = {};
-
-				const migrateCopyUrl = (config) => {
-					if (config.action === 'copyUrl' && config.includeTitle) {
-						config.action = 'copyTitleAndUrl';
-						delete config.includeTitle;
-						return true;
-					}
-					return false;
-				};
-
-				if (items.mouseGestures) {
-					const mg = structuredClone(items.mouseGestures);
-					let changed = false;
-					for (const config of Object.values(mg)) {
-						if (migrateCopyUrl(config)) changed = true;
-					}
-					if (changed) updates.mouseGestures = mg;
-				}
-
-				if (items.wheelGestures) {
-					const wg = structuredClone(items.wheelGestures);
-					let changed = false;
-					for (const config of Object.values(wg)) {
-						if (migrateCopyUrl(config)) changed = true;
-					}
-					if (changed) updates.wheelGestures = wg;
-				}
-
-				if (items.specialGestures) {
-					const sg = structuredClone(items.specialGestures);
-					let changed = false;
-					for (const config of Object.values(sg)) {
-						if (migrateCopyUrl(config)) changed = true;
-					}
-					if (changed) updates.specialGestures = sg;
-				}
-
-				if (items.actionChains) {
-					const chains = structuredClone(items.actionChains);
-					let changed = false;
-					for (const chain of Object.values(chains)) {
-						if (!chain.steps) continue;
-						for (const step of chain.steps) {
-							if (migrateCopyUrl(step)) changed = true;
-						}
-					}
-					if (changed) updates.actionChains = chains;
-				}
-
-				if (Object.keys(updates).length) {
-					await chrome.storage.sync.set(updates);
-				}
-			} catch (e) {
-				console.error('Migration (copyUrl → copyTitleAndUrl) failed:', e);
+				console.error('Migration failed:', e);
 			}
 
 			await chrome.storage.sync.set({ lastSyncVersion: chrome.runtime.getManifest().version }).catch(() => { });
@@ -1981,6 +1818,41 @@ function getFilename(url, mimeType) {
 	}
 
 	return filename;
+}
+
+async function fetchImageWithReferer(url, referer) {
+	const DNR = chrome.declarativeNetRequest;
+	let ruleId = null;
+	try {
+		if (referer && DNR) {
+			await refererRulesReady;
+			ruleId = nextRefererRuleId();
+			await DNR.updateSessionRules({
+				removeRuleIds: [ruleId],
+				addRules: [refererRule(ruleId, {
+					requestDomains: [new URL(url).hostname],
+					initiatorDomains: [new URL(chrome.runtime.getURL('/')).host],
+					resourceTypes: ['xmlhttprequest'],
+				}, referer)],
+			});
+		}
+		const res = await fetch(url, { credentials: 'include' });
+		if (!res.ok) return null;
+		const blob = await res.blob();
+		if (/^text\/html\b/i.test(blob.type)) return null;
+		const dataUrl = await new Promise((resolve, reject) => {
+			const reader = new FileReader();
+			reader.onload = () => resolve(reader.result);
+			reader.onerror = () => reject(reader.error);
+			reader.readAsDataURL(blob);
+		});
+		return { dataUrl, type: blob.type };
+	} catch (e) {
+		console.warn('fetchImageWithReferer failed:', e);
+		return null;
+	} finally {
+		if (ruleId !== null) await DNR.updateSessionRules({ removeRuleIds: [ruleId] }).catch(() => { });
+	}
 }
 
 function findResourceInMhtml(mhtmlContent, targetUrl) {

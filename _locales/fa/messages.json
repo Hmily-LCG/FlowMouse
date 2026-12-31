@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "سفارشی",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "باید شامل پروتکل باشد (مانند https://). متغیرهای قابل استفاده: %placeholders%. برای نادیده گرفتن کدگذاری URL عبارت raw: را اضافه کنید، مانند: %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "رفتن به تب راست",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "رفتن به آخرین تب فعال",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "عدم جابجایی چرخشی",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "زیرپوشه",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "به دلیل محدودیت‌های امنیتی مرورگر، تنها زیرپوشه‌ها (مسیرهای نسبی) درون پوشه بارگیری پیش‌فرض مرورگر پشتیبانی می‌شوند. مسیرهای مطلق (مانند D:\\Images) قابل استفاده نیستند.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "تأیید",

@@ -1,7 +1,7 @@
 {
     "manifest_version": 3,
     "name": "__MSG_extName__",
-    "version": "2.6",
+    "version": "2.7",
     "author": "Hmily[LCG] & Coxxs",
     "description": "__MSG_extDescription__",
     "default_locale": "en",
@@ -13,7 +13,8 @@
         "contextMenus",
         "search",
         "scripting",
-        "favicon"
+        "favicon",
+        "declarativeNetRequestWithHostAccess"
     ],
     "optional_permissions": [
         "bookmarks",

@@ -1491,7 +1491,7 @@ class ActionSelect extends LitElement {
 						<option value="default">${window.i18n.getMessage('closeTabAfterCloseDefault')}</option>
 						<option value="left">${window.i18n.getMessage('closeTabAfterCloseLeft')}</option>
 						<option value="right">${window.i18n.getMessage('closeTabAfterCloseRight')}</option>
-						<option value="previous">${window.i18n.getMessage('actionSwitchLastActiveTab')}</option>
+						<option value="previous">${window.i18n.getMessage('closeTabAfterClosePrevious')}</option>
 					</select>
 				</div>
 			`;
@@ -2114,6 +2114,7 @@ class ActionSelect extends LitElement {
 							@input=${(e) => { this._pendingConfig = { ...this._pendingConfig, subdir: e.target.value }; }}
 						>
 					</div>
+					<div class="action-config-hint">${window.i18n.getMessage('saveImageSubdirHint')}</div>
 				</div>
 			`;
 		}

@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "กำหนดเอง",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "ต้องระบุโปรโตคอล (เช่น https://) ตัวยึดตำแหน่งที่ใช้ได้: %placeholders% ต่อท้ายด้วย :raw เพื่อข้ามการเข้ารหัส URL เช่น %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "สลับไปแท็บขวา",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "สลับไปแท็บที่ใช้งานล่าสุด",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "ไม่สลับแบบวนซ้ำ",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "ไดเรกทอรีย่อย",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "เนื่องจากข้อจำกัดด้านความปลอดภัยของเบราว์เซอร์ จึงรองรับเฉพาะโฟลเดอร์ย่อย (พาธสัมพัทธ์) ภายในโฟลเดอร์ดาวน์โหลดเริ่มต้นของเบราว์เซอร์เท่านั้น ไม่สามารถใช้พาธแบบสัมบูรณ์ (เช่น D:\\Images) ได้",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "ตกลง",

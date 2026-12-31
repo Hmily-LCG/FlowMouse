@@ -8,7 +8,7 @@
 		"description": "Short extension name for popup"
 	},
 	"extDescription": {
-		"message": "Proširenje za geste mišem otvorenog koda usmjereno na privatnost i glatko iskustvo. Glatke i responzivne geste, podrška za super povlačenje.",
+		"message": "Proširenje otvorenog koda za geste mišem usmjereno na privatnost i glatko iskustvo. Responzivne geste i podrška za super povlačenje.",
 		"description": "Extension description"
 	},
 	"theme": {
@@ -48,7 +48,7 @@
 		"description": "Privacy note in footer"
 	},
 	"supportUsText": {
-		"message": "Sviđa vam se FlowMouse? Ocijenite nas s 5 zvjezdica u %appStoreInfo% kako biste nas podržali!",
+		"message": "Sviđa vam se FlowMouse? Podržite nas ocjenom od 5 zvjezdica na stranici „%appStoreInfo%”!",
 		"description": "Rating text"
 	},
 	"storeNameChrome": {
@@ -64,19 +64,19 @@
 		"description": "Firefox Add-ons name"
 	},
 	"feedbackText": {
-		"message": "Imate problema ili prijedloga? Javite nam putem <a href='mailto:Service@52pojie.cn'>e-pošte</a>, <a href='https://github.com/Hmily-LCG/FlowMouse/issues' target='_blank'>GitHub-a</a> ili <a href='https://www.52pojie.cn/thread-2080303-1-1.html' target='_blank'>foruma</a>. Poboljšat ćemo to što je prije moguće!",
+		"message": "Imate problema ili prijedloga? Javite nam putem <a href='mailto:Service@52pojie.cn'>e-pošte</a>, <a href='https://github.com/Hmily-LCG/FlowMouse/issues' target='_blank'>GitHuba</a> ili <a href='https://www.52pojie.cn/thread-2080303-1-1.html' target='_blank'>foruma</a>. Poboljšat ćemo to što je prije moguće!",
 		"description": "Feedback text"
 	},
 	"feedbackTextChrome": {
-		"message": "Imate problema ili prijedloga? Javite nam putem <a href='https://chromewebstore.google.com/detail/fnldhkfidchnjiokpoemdhoejmaojkgp/support' target='_blank'>podrške za Chrome web-trgovinu</a>, <a href='mailto:Service@52pojie.cn'>e-pošte</a>, <a href='https://github.com/Hmily-LCG/FlowMouse/issues' target='_blank'>GitHub-a</a> ili <a href='https://www.52pojie.cn/thread-2080303-1-1.html' target='_blank'>foruma</a>. Poboljšat ćemo to što je prije moguće!",
+		"message": "Imate problema ili prijedloga? Javite nam putem <a href='https://chromewebstore.google.com/detail/fnldhkfidchnjiokpoemdhoejmaojkgp/support' target='_blank'>podrške za Chrome web-trgovinu</a>, <a href='mailto:Service@52pojie.cn'>e-pošte</a>, <a href='https://github.com/Hmily-LCG/FlowMouse/issues' target='_blank'>GitHuba</a> ili <a href='https://www.52pojie.cn/thread-2080303-1-1.html' target='_blank'>foruma</a>. Poboljšat ćemo to što je prije moguće!",
 		"description": "Feedback text for Chrome browser"
 	},
 	"supportAndFeedback": {
-		"message": "Podrška i Povratne informacije",
+		"message": "Podrška i povratne informacije",
 		"description": "Support and Feedback section title"
 	},
 	"feedbackTitle": {
-		"message": "Povratne informacije i Prijedlozi",
+		"message": "Povratne informacije i prijedlozi",
 		"description": "Feedback row title"
 	},
 	"supportUsTitle": {
@@ -112,11 +112,11 @@
 		"description": "Hold the right mouse button and move the mouse to easily perform gestures"
 	},
 	"gestureTriggerButtons": {
-		"message": "Gumbi za okidanje",
+		"message": "Tipke za pokretanje",
 		"description": "Gesture trigger buttons setting title"
 	},
 	"gestureTriggerButtonsDesc": {
-		"message": "Odaberite koji gumbi miša mogu pokrenuti geste",
+		"message": "Odaberite koje tipke miša mogu pokrenuti geste",
 		"description": "Gesture trigger buttons setting description"
 	},
 	"btnRightMouse": {
@@ -140,11 +140,11 @@
 		"description": "The secondary (right-click) button on a stylus / digital pen"
 	},
 	"triggerButtonDriverWarning": {
-		"message": "Neki gumbi za okidanje možda neće ispravno raditi ovisno o vašem hardveru ili postavkama upravljačkog programa. Na primjer, Logitech miševi mogu zahtijevati onemogućavanje 'Horizontalnog pomicanja' (Horizontal Scrolling) u upravljačkom programu kako bi se koristili bočni gumbi za geste.",
+		"message": "Neke tipke za pokretanje možda neće ispravno raditi ovisno o vašem hardveru ili postavkama upravljačkog programa. Na primjer, kod Logitech miševa možda će trebati onemogućiti opciju „Horizontalno pomicanje” u upravljačkom programu kako bi se bočne tipke mogle koristiti za geste.",
 		"description": "Warning shown when side buttons or stylus right button is enabled as a gesture trigger"
 	},
 	"macLinuxContextMenuNotice": {
-		"message": "Zbog ograničenja sustava, kada su omogućene geste desnom tipkom miša, na macOS / Linuxu potreban je dvostruki klik desnom tipkom za otvaranje kontekstnog izbornika.",
+		"message": "Zbog ograničenja sustava, kada su omogućene geste desnom tipkom miša, na macOS-u / Linuxu potreban je dvostruki klik desnom tipkom za otvaranje kontekstnog izbornika.",
 		"description": "Notice for macOS / Linux users about double right-click for context menu"
 	},
 	"macLinuxDoubleClickHint": {
@@ -152,11 +152,11 @@
 		"description": "Short toast hint shown on first right-click on macOS/Linux explaining double-click requirement"
 	},
 	"edgeGestureConflictHint": {
-		"message": "Otkriven je sukob između ugrađenih gesti preglednika Edge i gesti proširenja FlowMouse. (Saznaj više)",
+		"message": "Otkriven je sukob između ugrađenih gesta preglednika Edge i gesta proširenja FlowMouse. (Saznajte više)",
 		"description": "Clickable toast shown on Edge when its built-in mouse gestures repeatedly interrupt FlowMouse gestures; opens the settings notice"
 	},
 	"edgeGestureConflictNotice": {
-		"message": "%browserName% ima ugrađene značajke gesta. Da biste koristili geste FlowMouse-a, <a href=\"#\" class=\"edge-gesture-link\">onemogućite ugrađene geste</a> u postavkama %browserName%-a.",
+		"message": "%browserName% ima ugrađene značajke gesta. Da biste koristili geste FlowMousea, <a href=\"#\" class=\"edge-gesture-link\">onemogućite ugrađene geste</a> u postavkama preglednika %browserName%.",
 		"description": "Notice for Edge users about built-in gesture conflict"
 	},
 	"macTextDragNotice": {
@@ -192,7 +192,7 @@
 		"description": "Background"
 	},
 	"opacity": {
-		"message": "Prozirnost",
+		"message": "Neprozirnost",
 		"description": "Opacity"
 	},
 	"blur": {
@@ -204,7 +204,7 @@
 		"description": "HUD shadow toggle"
 	},
 	"showSuggestedGestures": {
-		"message": "Upute za geste",
+		"message": "Prijedlozi gesta",
 		"description": "Show suggested gestures at bottom of screen"
 	},
 	"userScale": {
@@ -212,7 +212,7 @@
 		"description": "UI scaling setting for FlowMouse's own interface"
 	},
 	"userScaleDesc": {
-		"message": "Skaliranje elemenata sučelja FlowMouse-a poput savjeta za akciju i HUD-a",
+		"message": "Skaliranje elemenata sučelja FlowMousea poput savjeta za akciju i HUD-a",
 		"description": "Description for the UI scaling setting"
 	},
 	"scale": {
@@ -224,7 +224,7 @@
 		"description": "Advanced setting: user-provided CSS injected into extension-created Shadow DOMs"
 	},
 	"customCssDesc": {
-		"message": "Postavite prilagođeni CSS za podešavanje vlastitog korisničkog sučelja FlowMousea",
+		"message": "Postavite prilagođeni CSS za uređivanje izgleda korisničkog sučelja FlowMousea",
 		"description": "Description for the Custom CSS advanced setting"
 	},
 	"customCssConfigure": {
@@ -264,7 +264,7 @@
 		"description": "Status message shown briefly after the user saves the custom CSS"
 	},
 	"customCssEditorDiscardConfirm": {
-		"message": "Odbaci nespremljene promjene i vrati se na zadnji spremljeni CSS?",
+		"message": "Odbaciti nespremljene promjene i vratiti se na zadnji spremljeni CSS?",
 		"description": "Confirmation dialog shown before reverting unsaved edits"
 	},
 	"text": {
@@ -272,19 +272,19 @@
 		"description": "Text"
 	},
 	"scrollAmount": {
-		"message": "Udaljenost skrolanja",
+		"message": "Udaljenost pomicanja",
 		"description": "Scroll amount"
 	},
 	"scrollAmountDesc": {
-		"message": "Udaljenost skrolanja za geste gore/dolje (% visine prozora)",
+		"message": "Udaljenost pomicanja za geste gore/dolje (% visine prozora)",
 		"description": "Scroll distance for up/down gestures"
 	},
 	"scrollSmoothness": {
-		"message": "Glatkost skrolanja",
+		"message": "Glatkoća pomicanja",
 		"description": "Scroll smoothness"
 	},
 	"scrollSmoothnessDesc": {
-		"message": "Efekt animacije skrolanja za geste gore/dolje",
+		"message": "Efekt animacije pomicanja za geste gore/dolje",
 		"description": "Scroll smoothness description"
 	},
 	"smoothnessAuto": {
@@ -292,7 +292,7 @@
 		"description": "Auto scroll smoothness - uses system if animation enabled, otherwise smooth"
 	},
 	"smoothnessSystem": {
-		"message": "Sustav (Visoke performanse)",
+		"message": "Zadano u sustavu (visoke performanse)",
 		"description": "System scroll smoothness"
 	},
 	"smoothnessCustom": {
@@ -308,7 +308,7 @@
 		"description": "Duration of the custom smooth scroll animation"
 	},
 	"scrollDurationDisabledTooltip": {
-		"message": "Nije dostupno prilikom korištenja pomicanja sustava",
+		"message": "Nije dostupno pri korištenju pomicanja sustava",
 		"description": "Tooltip explaining why the animation duration slider is disabled"
 	},
 	"scrollAccel": {
@@ -340,7 +340,7 @@
 		"description": "Option to disable text drag inside input boxes and textareas"
 	},
 	"textDragIgnoreInputDesc": {
-		"message": "Nemojte aktivirati povlačenje teksta u područjima za uređivanje poput polja za unos i uređivača teksta",
+		"message": "Ne aktivira povlačenje teksta u područjima za uređivanje poput polja za unos i uređivača teksta",
 		"description": "Description for text drag ignore input option"
 	},
 	"dragDropOnInput": {
@@ -348,7 +348,7 @@
 		"description": "Option to suppress drag gesture when dropping onto an input field or editable area"
 	},
 	"dragDropOnInputDesc": {
-		"message": "Nemoj pokretati gestu prilikom ispuštanja u polja za unos ili područja za uređivanje",
+		"message": "Ne pokreće gestu prilikom ispuštanja u polja za unos ili područja za uređivanje",
 		"description": "Description for drag drop on input option"
 	},
 	"searchEngine": {
@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Prilagođeno",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Mora sadržavati protokol (npr. https://). Dostupna rezervirana mjesta: %placeholders%. Dodajte :raw za preskakanje URL kodiranja, npr. %example%",
@@ -420,7 +420,7 @@
 		"description": "View and customize each gesture action"
 	},
 	"blacklist": {
-		"message": "Crna lista web stranica",
+		"message": "Crna lista web-stranica",
 		"description": "Website blacklist"
 	},
 	"blacklistPlaceholder": {
@@ -516,7 +516,7 @@
 		"description": "Domain already in blacklist"
 	},
 	"about": {
-		"message": "O programu",
+		"message": "O proširenju",
 		"description": "About section"
 	},
 	"language": {
@@ -616,35 +616,35 @@
 		"description": "Navigate to the root of the current site"
 	},
 	"actionScrollUp": {
-		"message": "Skrolaj gore",
+		"message": "Pomakni gore",
 		"description": "Scroll up"
 	},
 	"actionScrollDown": {
-		"message": "Skrolaj dolje",
+		"message": "Pomakni dolje",
 		"description": "Scroll down"
 	},
 	"actionScrollLeft": {
-		"message": "Skrolaj lijevo",
+		"message": "Pomakni lijevo",
 		"description": "Scroll left"
 	},
 	"actionScrollRight": {
-		"message": "Skrolaj desno",
+		"message": "Pomakni desno",
 		"description": "Scroll right"
 	},
 	"actionScrollToTop": {
-		"message": "Skrolaj na vrh",
+		"message": "Pomakni na vrh",
 		"description": "Scroll to top"
 	},
 	"actionScrollToBottom": {
-		"message": "Skrolaj na dno",
+		"message": "Pomakni na dno",
 		"description": "Scroll to bottom"
 	},
 	"actionScrollToLeftEdge": {
-		"message": "Skrolaj do lijevog ruba",
+		"message": "Pomakni do lijevog ruba",
 		"description": "Scroll to the leftmost position"
 	},
 	"actionScrollToRightEdge": {
-		"message": "Skrolaj do desnog ruba",
+		"message": "Pomakni do desnog ruba",
 		"description": "Scroll to the rightmost position"
 	},
 	"actionCloseTab": {
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Prebaci na desnu karticu",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Prebaci na zadnju aktivnu karticu",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Bez kružnog prebacivanja",
@@ -780,7 +784,7 @@
 		"description": "Toggle fullscreen"
 	},
 	"actionToggleMaximize": {
-		"message": "Maksimiziraj/Vrati prozor",
+		"message": "Maksimiziraj/vrati prozor",
 		"description": "Toggle window maximize"
 	},
 	"actionMinimize": {
@@ -832,15 +836,15 @@
 		"description": "Duplicate current tab"
 	},
 	"actionToggleMuteTab": {
-		"message": "Utišaj/Oduzmi zvuk trenutnoj kartici",
+		"message": "Isključi/uključi zvuk trenutne kartice",
 		"description": "Toggle mute current tab"
 	},
 	"actionToggleMuteAllTabs": {
-		"message": "Utišaj/Oduzmi zvuk svim karticama",
+		"message": "Isključi/uključi zvuk svih kartica",
 		"description": "Toggle mute all tabs"
 	},
 	"actionTogglePinTab": {
-		"message": "Prikvači/Otkvači trenutnu karticu",
+		"message": "Prikvači/otkvači trenutnu karticu",
 		"description": "Toggle pin current tab"
 	},
 	"actionMoveTabToNewWindow": {
@@ -868,7 +872,7 @@
 		"description": "Description for gesture recognition distance"
 	},
 	"distanceThresholdNotice": {
-		"message": "Savjet: Preporučuje se vrijednost između 15-30 za najbolje prepoznavanje.",
+		"message": "Savjet: Preporučuje se vrijednost između 15 i 30 za najbolje prepoznavanje.",
 		"description": "Warning when distance threshold is too small or too large"
 	},
 	"gestureTurnTolerance": {
@@ -928,7 +932,7 @@
 		"description": "Gesture recorder full-screen title"
 	},
 	"gestureRecorderDesc": {
-		"message": "Držite tipku „%button%” i nacrtajte uzorak geste",
+		"message": "Držite %button% i nacrtajte uzorak geste",
 		"description": "Gesture recorder instruction, %button% is replaced with the mouse button name"
 	},
 	"gestureRecorderEsc": {
@@ -964,11 +968,11 @@
 		"description": "Tooltip explaining what the * fallback gesture does"
 	},
 	"rightButton": {
-		"message": "Desna tipka miša",
+		"message": "desnu tipku miša",
 		"description": "Right mouse button name"
 	},
 	"leftButton": {
-		"message": "Lijeva tipka miša",
+		"message": "lijevu tipku miša",
 		"description": "Left mouse button name"
 	},
 	"customGesture": {
@@ -1080,7 +1084,7 @@
 		"description": "Switch Right Tab - short"
 	},
 	"aboutTitle": {
-		"message": "O FlowMouse-u",
+		"message": "O FlowMouseu",
 		"description": "About title"
 	},
 	"aboutTitleShort": {
@@ -1092,7 +1096,7 @@
 		"description": "Author"
 	},
 	"aboutWebsite": {
-		"message": "Web stranica",
+		"message": "Web-stranica",
 		"description": "Website"
 	},
 	"aboutOpenSource": {
@@ -1108,7 +1112,7 @@
 		"description": "Privacy statement"
 	},
 	"aboutPrivacyText": {
-		"message": "Ovo proširenje je projekt otvorenog koda, a kod je smješten na GitHub-u. Doprinosi i pregledi koda su dobrodošli. Svi podaci se obrađuju lokalno na vašem uređaju. Samo proširenje ne uspostavlja nikakve mrežne veze i nema poslužitelje u pozadini, tako da ne prikuplja niti prenosi korisničke podatke na vanjske poslužitelje. Vaše spremljene postavke šifrirane su i sinkronizirane između vaših prijavljenih uređaja putem ugrađene usluge sinkronizacije preglednika %browserName%. Ovaj proces u potpunosti kontrolira preglednik i slijedi postavke privatnosti i sinkronizacije vašeg preglednika.",
+		"message": "Ovo proširenje je projekt otvorenog koda, a kod je smješten na GitHubu. Doprinosi i pregledi koda su dobrodošli. Svi podaci se obrađuju lokalno na vašem uređaju. Samo proširenje ne uspostavlja nikakve mrežne veze i nema poslužitelje u pozadini, tako da ne prikuplja niti prenosi korisničke podatke na vanjske poslužitelje. Vaše spremljene postavke šifrirane su i sinkronizirane između vaših prijavljenih uređaja putem ugrađene usluge sinkronizacije preglednika %browserName%. Ovaj proces u potpunosti kontrolira preglednik i slijedi postavke privatnosti i sinkronizacije vašeg preglednika.",
 		"description": "Privacy statement text"
 	},
 	"aboutCredits": {
@@ -1124,7 +1128,7 @@
 		"description": "Features"
 	},
 	"aboutFeature1": {
-		"message": "16 zadanih gesta + Prilagođene geste",
+		"message": "16 zadanih gesta + prilagođene geste",
 		"description": "Feature 1"
 	},
 	"aboutFeature2": {
@@ -1132,11 +1136,11 @@
 		"description": "Feature 2"
 	},
 	"aboutFeature3": {
-		"message": "Super Drag teksta/slike/linka",
+		"message": "Super povlačenje teksta/slike/poveznice",
 		"description": "Feature 3"
 	},
 	"aboutFeature4": {
-		"message": "Crna lista web stranica",
+		"message": "Crna lista web-stranica",
 		"description": "Feature 4"
 	},
 	"aboutFeature5": {
@@ -1152,7 +1156,7 @@
 		"description": "Tutorial link"
 	},
 	"learnMore": {
-		"message": "Saznaj više",
+		"message": "Saznajte više",
 		"description": "Learn more link"
 	},
 	"badgeNoNetwork": {
@@ -1200,11 +1204,11 @@
 		"description": "Open in a new browser window"
 	},
 	"newTabActive": {
-		"message": "Otvori u prednjem planu",
+		"message": "Otvori u prvom planu",
 		"description": "Open tab in foreground"
 	},
 	"newWindowFocused": {
-		"message": "Otvori u prednjem planu",
+		"message": "Otvori u prvom planu",
 		"description": "Open window in foreground"
 	},
 	"openInIncognito": {
@@ -1216,7 +1220,7 @@
 		"description": "Text drag gestures"
 	},
 	"linkDragGestures": {
-		"message": "Geste povlačenja linkova",
+		"message": "Geste povlačenja poveznica",
 		"description": "Link drag gestures"
 	},
 	"imageDragGestures": {
@@ -1248,7 +1252,7 @@
 		"description": "Copy action"
 	},
 	"dragActionOpenLink": {
-		"message": "Otvori link",
+		"message": "Otvori poveznicu",
 		"description": "Open link in new tab"
 	},
 	"dragActionOpenImage": {
@@ -1256,19 +1260,19 @@
 		"description": "Open image in new tab"
 	},
 	"dragActionTryOpenLink": {
-		"message": "Pokušaj otvoriti link",
+		"message": "Otvori poveznicu (ako postoji)",
 		"description": "Open the image's link in new tab, if any"
 	},
 	"dragActionCopyLink": {
-		"message": "Kopiraj link",
+		"message": "Kopiraj poveznicu",
 		"description": "Copy link"
 	},
 	"dragActionCopyLinkText": {
-		"message": "Kopiraj tekst linka",
+		"message": "Kopiraj tekst poveznice",
 		"description": "Copy link text"
 	},
 	"dragActionCopyLinkAndText": {
-		"message": "Kopiraj tekst i vezu",
+		"message": "Kopiraj tekst i poveznicu",
 		"description": "Copy link text and URL"
 	},
 	"dragActionBookmarkLink": {
@@ -1292,7 +1296,7 @@
 		"description": "Image search"
 	},
 	"reducedMotionWarning": {
-		"message": "%OS% sistemska animacija je onemogućena, animacija pomicanja možda neće raditi ispravno. Možete omogućiti animaciju u postavkama sustava %OS%.",
+		"message": "Animacija sustava %OS% je onemogućena, pa animacija pomicanja možda neće raditi ispravno. Možete je omogućiti u postavkama sustava %OS%.",
 		"description": "Warning message when system reduced motion is enabled"
 	},
 	"autoDetectUrl": {
@@ -1300,7 +1304,7 @@
 		"description": "Auto detect URL checkbox label"
 	},
 	"autoDetectUrlTooltip": {
-		"message": "Ako je tekst u formatu poveznice, otvori je izravno umjesto pretraživanja",
+		"message": "Ako je tekst u formatu poveznice, otvara je izravno umjesto pretraživanja",
 		"description": "Tooltip for the auto detect URL checkbox"
 	},
 	"preferLink": {
@@ -1320,7 +1324,7 @@
 		"description": "Placeholder shown in the action picker's detail panel when the selected action has no configurable settings"
 	},
 	"actionRequiredBadge": {
-		"message": "Obavezno",
+		"message": "Obvezno",
 		"description": "Badge shown next to fields that must be filled in (e.g., URL for Open URL)"
 	},
 	"menuNeedRefresh": {
@@ -1352,7 +1356,7 @@
 		"description": "New tab page title"
 	},
 	"restrictedNewTabDesc": {
-		"message": "Zadana nova kartica preglednika zaštićena je sistemska stranica. Proširenja ne mogu ovdje ubacivati skripte ili mijenjati sadržaj.",
+		"message": "Zadana nova kartica preglednika zaštićena je stranica sustava. Proširenja ovdje ne mogu ubacivati skripte niti mijenjati sadržaj.",
 		"description": "New tab page description"
 	},
 	"restrictedStore": {
@@ -1360,7 +1364,7 @@
 		"description": "Store page title"
 	},
 	"restrictedStoreDesc": {
-		"message": "Na primjer %storeInfo%, itd. Preglednici sprječavaju rad proširenja na ovim stranicama radi zaštite normalnog rada trgovine.",
+		"message": "Na primjer, %storeInfo% itd. Preglednici sprječavaju rad proširenja na ovim stranicama radi zaštite normalnog rada trgovine.",
 		"description": "Store page description"
 	},
 	"restrictedInternal": {
@@ -1376,7 +1380,7 @@
 		"description": "File page title"
 	},
 	"restrictedFileDesc": {
-		"message": "Lokalne html, pdf itd. datoteke otvorene putem file:// protokola. Zbog sigurnosnih ograničenja (kako bi se spriječilo zlonamjerne ekstenzije da pristupaju lokalnom datotečnom sustavu), proširenja ne mogu raditi na ovim stranicama.",
+		"message": "Lokalne HTML, PDF i druge datoteke otvorene putem file:// protokola. Zbog sigurnosnih ograničenja (kako bi se zlonamjernim proširenjima onemogućio pristup lokalnom datotečnom sustavu) proširenja ne mogu raditi na ovim stranicama.",
 		"description": "File page description"
 	},
 	"restrictedViewSource": {
@@ -1384,7 +1388,7 @@
 		"description": "View source page title"
 	},
 	"restrictedViewSourceDesc": {
-		"message": "Preglednik izvornog koda preglednika također je zaštićena sistemska stranica. Proširenja ovdje ne mogu raditi.",
+		"message": "Preglednik izvornog koda preglednika također je zaštićena stranica sustava. Proširenja ovdje ne mogu raditi.",
 		"description": "View source page description"
 	},
 	"restrictedOther": {
@@ -1412,11 +1416,11 @@
 		"description": "Popup description for restricted pages"
 	},
 	"popupLearnMore": {
-		"message": "Saznaj više",
+		"message": "Saznajte više",
 		"description": "Popup learn more button text"
 	},
 	"tutorialPending": {
-		"message": "Probaj sada",
+		"message": "Isprobajte sada",
 		"description": "Tutorial pending status"
 	},
 	"tutorialCompleted": {
@@ -1424,7 +1428,7 @@
 		"description": "Tutorial completed status"
 	},
 	"tutorialClickToStart": {
-		"message": "Kliknite <span class=\"text-highlight\">Desnu tipku miša</span> za početak",
+		"message": "Kliknite <span class=\"text-highlight\">desnu tipku miša</span> za početak",
 		"description": "Tutorial Step 0 instruction"
 	},
 	"tutorialWelcomeTitle": {
@@ -1444,15 +1448,15 @@
 		"description": "Tutorial Step 1 subtitle"
 	},
 	"tutorialStep1InstructionIdle": {
-		"message": "Pritisnite i <strong>držite</strong> <span class=\"text-highlight\">Desnu tipku miša</span>",
+		"message": "Pritisnite i <strong>držite</strong> <span class=\"text-highlight\">desnu tipku miša</span>",
 		"description": "Tutorial Step 1 instruction idle"
 	},
 	"tutorialStep1InstructionStart": {
-		"message": "Pritisnite i <strong>držite</strong> <span class=\"text-highlight\">Desnu tipku miša</span> za početak",
+		"message": "Pritisnite i <strong>držite</strong> <span class=\"text-highlight\">desnu tipku miša</span> za početak",
 		"description": "Tutorial first page instruction, before the first press"
 	},
 	"tutorialStep1InstructionPressing": {
-		"message": "<strong>Odlično!</strong> Sada povucite <strong>%arrow% Desno</strong>",
+		"message": "<strong>Odlično!</strong> Sada povucite <strong>%arrow% desno</strong>",
 		"description": "Tutorial Step 1 instruction pressing"
 	},
 	"tutorialStep1InstructionDragging": {
@@ -1464,11 +1468,11 @@
 		"description": "Tutorial Step 1 instruction releasing"
 	},
 	"tutorialStep2Title": {
-		"message": "FlowMouse Geste",
+		"message": "FlowMouse geste",
 		"description": "Tutorial Step 2 title"
 	},
 	"tutorialStep2Subtitle": {
-		"message": "Držite <span class=\"text-highlight\">Desnu tipku miša</span> za izvođenje gesta",
+		"message": "Držite <span class=\"text-highlight\">desnu tipku miša</span> za izvođenje gesta",
 		"description": "Tutorial Step 2 subtitle"
 	},
 	"tutorialStep2Footer": {
@@ -1488,7 +1492,7 @@
 		"description": "Text drag search discovery item"
 	},
 	"tutorialStep3LinkOpen": {
-		"message": "Link <span class=\"svg-arrow\">→</span> Otvori u novoj kartici",
+		"message": "Poveznica <span class=\"svg-arrow\">→</span> Otvori u novoj kartici",
 		"description": "Link drag open discovery item"
 	},
 	"tutorialStep3ImageOpen": {
@@ -1508,7 +1512,7 @@
 		"description": "Tutorial Step 3 title"
 	},
 	"tutorialStep3Subtitle": {
-		"message": "Držite <span class=\"text-highlight\">Lijevu tipku miša</span> i povucite <span class=\"svg-arrow\">→</span> za brze akcije",
+		"message": "Držite <span class=\"text-highlight\">lijevu tipku miša</span> i povucite <span class=\"svg-arrow\">→</span> za brze akcije",
 		"description": "Tutorial Step 3 subtitle"
 	},
 	"tutorialStep3HintTitle": {
@@ -1516,7 +1520,7 @@
 		"description": "Tutorial Step 3 hint title"
 	},
 	"tutorialStep3HintDesc": {
-		"message": "Odaberite tekst, zatim koristite <span class=\"text-highlight\">Lijevu tipku miša</span> za povlačenje <span class=\"svg-arrow\">→</span> za pretragu",
+		"message": "Odaberite tekst, zatim koristite <span class=\"text-highlight\">lijevu tipku miša</span> za povlačenje <span class=\"svg-arrow\">→</span> za pretraživanje",
 		"description": "Tutorial Step 3 hint description. Note: Must drag to right. Use SVG arrow instead of text for direction."
 	},
 	"tutorialStep3TextBoxLabel": {
@@ -1536,11 +1540,11 @@
 		"description": "Tutorial Step 4 subtitle"
 	},
 	"tutorialStep4Instruction": {
-		"message": "Koristite <span class=\"text-highlight\">Super Drag <span class=\"svg-arrow\">→</span></span> na ovom linku za otvaranje u <span class=\"text-highlight\">Novoj kartici</span>",
+		"message": "Koristite <span class=\"text-highlight\">Super Drag <span class=\"svg-arrow\">→</span></span> na ovoj poveznici za otvaranje u <span class=\"text-highlight\">novoj kartici</span>",
 		"description": "Tutorial Step 4 instruction. Note: Must drag to right. Use SVG arrow instead of text for direction."
 	},
 	"tutorialSettingsLink": {
-		"message": "FlowMouse Postavke",
+		"message": "FlowMouse postavke",
 		"description": "Tutorial settings link"
 	},
 	"tutorialSettingsHint": {
@@ -1548,7 +1552,7 @@
 		"description": "Tutorial settings hint"
 	},
 	"tutorialWrongDirection": {
-		"message": "Pogrešan smjer! Povucite %arrow% Desno",
+		"message": "Pogrešan smjer! Povucite %arrow% desno",
 		"description": "Tutorial wrong direction error"
 	},
 	"tutorialEarlyRelease": {
@@ -1556,7 +1560,7 @@
 		"description": "Tutorial early release error"
 	},
 	"tutorialDragWrongButton": {
-		"message": "Koristite <span class=\"text-highlight\">Lijevu tipku miša</span> za povlačenje",
+		"message": "Koristite <span class=\"text-highlight\">lijevu tipku miša</span> za povlačenje",
 		"description": "Tutorial drag wrong button error"
 	},
 	"permissionBookmarksTitle": {
@@ -1564,7 +1568,7 @@
 		"description": "Permission popup title for bookmarks"
 	},
 	"permissionBookmarksDesc": {
-		"message": "Za dodavanje stranica u oznake, FlowMouse treba pristup vašim oznakama.",
+		"message": "Za upravljanje vašim oznakama FlowMouse treba pristup vašim oznakama.",
 		"description": "Permission popup description for bookmarks"
 	},
 	"permissionDownloadsTitle": {
@@ -1584,11 +1588,11 @@
 		"description": "Permission popup description for downloads and page capture"
 	},
 	"permissionIncognitoTitle": {
-		"message": "Dopusti anonimno",
+		"message": "Dopusti u anonimnom načinu",
 		"description": "Permission popup title for incognito"
 	},
 	"permissionIncognitoDesc": {
-		"message": "Da bi radio u anonimnim prozorima, morate ručno omogućiti \"Dopusti anonimno\" za FlowMouse.",
+		"message": "Da bi radio u anonimnim prozorima, morate ručno omogućiti „Dopusti u anonimnom načinu” za FlowMouse.",
 		"description": "Permission popup description for incognito"
 	},
 	"permissionClipboardReadTitle": {
@@ -1604,15 +1608,15 @@
 		"description": "Button to open extension details page"
 	},
 	"permissionFirefoxIncognitoTitle": {
-		"message": "Pokreći u privatnim prozorima",
+		"message": "Pokreni u privatnim prozorima",
 		"description": "Permission popup title for Firefox private browsing"
 	},
 	"permissionFirefoxIncognitoDesc": {
-		"message": "Da bi radio u privatnim prozorima, morate ručno omogućiti \"Pokreći u privatnim prozorima\" za FlowMouse u Upravitelju dodacima.",
+		"message": "Da bi radio u privatnim prozorima, morate ručno omogućiti „Pokreni u privatnim prozorima” za FlowMouse u Upravitelju dodataka.",
 		"description": "Permission popup description for Firefox private browsing"
 	},
 	"grantPermission": {
-		"message": "Dodijeli dozvolu",
+		"message": "Dodijeli dopuštenje",
 		"description": "Grant permission button"
 	},
 	"grantPermissionCancel": {
@@ -1620,15 +1624,15 @@
 		"description": "Cancel button"
 	},
 	"permissionTitle": {
-		"message": "Dozvola za FlowMouse",
+		"message": "Dopuštenje za FlowMouse",
 		"description": "Generic permission window title"
 	},
 	"tutorialPinHint": {
-		"message": "Kliknite<span class='icon-ext'></span><b>Proširenja</b>, i<span class='icon-pin'></span><b>Prikvači</b> FlowMouse za lakši pristup!",
+		"message": "Kliknite<span class='icon-ext'></span><b>Proširenja</b> i<span class='icon-pin'></span><b>prikvačite</b> FlowMouse za lakši pristup!",
 		"description": "Hint to pin the extension in tutorial step 4. Do not add space around icon."
 	},
 	"downloadErrorHotlink": {
-		"message": "Spremanje slike nije uspjelo. Web stranica možda ima zaštitu od hotlinkanja. Desnom tipkom miša kliknite sliku i odaberite \"Spremi sliku kao...\"",
+		"message": "Spremanje slike nije uspjelo. Web-stranica možda ima zaštitu od izravnog povezivanja (hotlinking). Desnom tipkom miša kliknite sliku i odaberite „Spremi sliku kao...”",
 		"description": "Toast message when image download fails due to hotlink protection"
 	},
 	"saveImageLoadError": {
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "Podmapa",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "Zbog sigurnosnih ograničenja preglednika podržane su samo podmape (relativne putanje) unutar zadane mape preuzimanja preglednika. Apsolutne putanje (npr. D:\\Images) ne mogu se koristiti.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "U redu",
@@ -1724,11 +1732,11 @@
 		"description": "Description for the wheel gesture scroll distance threshold"
 	},
 	"wheelGesture_scrollUpHoldingRight": {
-		"message": "Pomaknite se gore dok držite desnu tipku",
+		"message": "Okrenite kotačić prema gore dok držite desnu tipku",
 		"description": "Wheel gesture: scroll up while holding right button"
 	},
 	"wheelGesture_scrollDownHoldingRight": {
-		"message": "Pomaknite se dolje dok držite desnu tipku",
+		"message": "Okrenite kotačić prema dolje dok držite desnu tipku",
 		"description": "Wheel gesture: scroll down while holding right button"
 	},
 	"wheelGesture_wheelClickHoldingRight": {
@@ -1780,7 +1788,7 @@
 		"description": "Menu name input placeholder"
 	},
 	"menuItemCount": {
-		"message": "%count% stavki",
+		"message": "broj stavki: %count%",
 		"description": "Item count for menus, e.g. '3 items'"
 	},
 	"menuItemCountOne": {
@@ -1796,7 +1804,7 @@
 		"description": "Add separator to menu button"
 	},
 	"emptyMenuItems": {
-		"message": "Nema dodanih stavki. Kliknite \"Dodaj stavku\" za početak.",
+		"message": "Nema dodanih stavki. Kliknite „Dodaj stavku” za početak.",
 		"description": "Empty menu items message"
 	},
 	"menuNotFound": {
@@ -1804,7 +1812,7 @@
 		"description": "Menu not found label"
 	},
 	"deleteMenuConfirm": {
-		"message": "Izbrisati izbornik \"%name%\"?",
+		"message": "Izbrisati izbornik „%name%”?",
 		"description": "Delete menu confirmation"
 	},
 	"menuItemNumber": {
@@ -1828,7 +1836,7 @@
 		"description": "Add step button"
 	},
 	"emptyChainSteps": {
-		"message": "Nisu dodani koraci. Kliknite \"Dodaj korak\" za početak.",
+		"message": "Nisu dodani koraci. Kliknite „Dodaj korak” za početak.",
 		"description": "Empty chain steps message in expanded body"
 	},
 	"chainStopOnSuccess": {
@@ -1840,7 +1848,7 @@
 		"description": "Short empty chain steps message for summary"
 	},
 	"noChains": {
-		"message": "Još nema lanaca naredbi. Kliknite na \"Dodaj lanac\" da biste ga stvorili.",
+		"message": "Još nema lanaca naredbi. Kliknite „Dodaj lanac” za stvaranje novog.",
 		"description": "No chains message"
 	},
 	"chainNotFound": {
@@ -1848,7 +1856,7 @@
 		"description": "Chain not found label"
 	},
 	"deleteChainConfirm": {
-		"message": "Izbrisati lanac \"%name%\"?",
+		"message": "Izbrisati lanac „%name%”?",
 		"description": "Delete chain confirmation"
 	},
 	"stepNumber": {
@@ -1924,7 +1932,7 @@
 		"description": "Label for current key display in simulate key config"
 	},
 	"simulateKeyHint": {
-		"message": "Ova značajka šalje događaje tipkovnice samo trenutnoj stranici, a obično se koristi za navigaciju stranicom (← prethodno / → sljedeće). NEĆE pokrenuti prečace preglednika (npr. Ctrl+R neće osvježiti stranicu). Osim toga, zbog ograničenja okvira web stranice, simulirane događaje možda neće zabilježiti sve prilagođene komponente ili polja za unos.",
+		"message": "Ova značajka šalje događaje tipkovnice samo trenutnoj stranici, a obično se koristi za navigaciju stranicama (← prethodna / → sljedeća). NEĆE pokrenuti prečace preglednika (npr. Ctrl+R neće osvježiti stranicu). Osim toga, zbog ograničenja razvojnog okvira (frameworka) web-stranice, simulirane događaje možda neće zabilježiti sve prilagođene komponente ili polja za unos.",
 		"description": "Hint text for simulate key feature"
 	},
 	"customEventInvalidJson": {
@@ -1932,7 +1940,7 @@
 		"description": "Error message when event detail is not valid JSON"
 	},
 	"customEventIncludeGestureInfo": {
-		"message": "Uključi informacije o gestama u %code%",
+		"message": "Uključi informacije o gesti u %code%",
 		"description": "Checkbox label for including gesture context in custom event detail. %code% = detail.gesture"
 	},
 	"customEventConfigureBtn": {
@@ -1952,11 +1960,11 @@
 		"description": "Delay duration label"
 	},
 	"chainStepCount": {
-		"message": "Broj koraka: %count%",
+		"message": "broj koraka: %count%",
 		"description": "Step count for unnamed chains, e.g. '3 steps'"
 	},
 	"chainStepCountOne": {
-		"message": "Broj koraka: %count%",
+		"message": "%count% korak",
 		"description": "Step count for unnamed chains with exactly 1 step"
 	},
 	"actionZoomIn": {
@@ -1980,7 +1988,7 @@
 		"description": "Open the source code of the frame (iframe) where the gesture was performed in a new tab"
 	},
 	"actionPauseGesture": {
-		"message": "Pauza gesti do osvježavanja",
+		"message": "Pauziraj geste do osvježavanja",
 		"description": "Temporarily disable all gestures on the current tab until page refresh"
 	},
 	"actionAreaSelect": {
@@ -1996,7 +2004,7 @@
 		"description": "Label for the modifier key dropdown in area select settings"
 	},
 	"areaSelectModifierKeyDesc": {
-		"message": "Držite tipku modifikatora, zatim kliknite lijevom tipkom miša i povucite kako biste brzo odabrali poveznice na stranici za grupne operacije",
+		"message": "Držite tipku modifikatora, zatim kliknite lijevom tipkom miša i povucite kako biste brzo odabrali poveznice na stranici za skupne operacije",
 		"description": "Description for the modifier key setting"
 	},
 	"areaSelectDisabled": {
@@ -2012,15 +2020,15 @@
 		"description": "Label for the text URL recognition toggle"
 	},
 	"areaSelectTextUrlDesc": {
-		"message": "Također izvucite URL-ove u običnom tekstu (ne-hiperveze) pri odabiru",
+		"message": "Pri odabiru izdvaja i URL-ove u običnom tekstu (koji nisu hiperpoveznice)",
 		"description": "Description for the text URL recognition toggle"
 	},
 	"areaSelectWarnThreshold": {
-		"message": "Upozorenje za grupnu operaciju",
+		"message": "Upozorenje za skupnu operaciju",
 		"description": "Label for the batch operation alert threshold input"
 	},
 	"areaSelectWarnThresholdDesc": {
-		"message": "Prikaži potvrdu pri grupnoj obradi više od ovog broja stavki, 0 za isključivanje",
+		"message": "Prikaži potvrdu pri skupnoj obradi više od ovog broja stavki, 0 za isključivanje",
 		"description": "Description for the batch operation alert threshold"
 	},
 	"areaSelectDelay": {
@@ -2028,7 +2036,7 @@
 		"description": "Label for the operation interval input"
 	},
 	"areaSelectDelayDesc": {
-		"message": "Odgoda između svakog otvaranja u skupnim operacijama (sekunde)",
+		"message": "Odgoda između otvaranja u skupnim operacijama (u sekundama)",
 		"description": "Description for the operation interval setting"
 	},
 	"areaSelectAutoAction": {
@@ -2036,7 +2044,7 @@
 		"description": "Label for automatically executing an action after area select"
 	},
 	"areaSelectAutoActionDesc": {
-		"message": "Automatski otvori ili kopiraj odabrane veze po završetku odabira",
+		"message": "Automatski otvori ili kopiraj odabrane poveznice po završetku odabira",
 		"description": "Description for the auto-execute after area select setting"
 	},
 	"areaSelectUseGlobal": {
@@ -2056,7 +2064,7 @@
 		"description": "Area select: opens all selected links"
 	},
 	"areaSelectOpenCount": {
-		"message": "Otvori %count% poveznica",
+		"message": "Otvori poveznice (%count%)",
 		"description": "Button text in the area select toolbar to batch open selected links"
 	},
 	"areaSelectOpenOne": {
@@ -2068,7 +2076,7 @@
 		"description": "Area select: copies all selected links to clipboard"
 	},
 	"areaSelectCopyCount": {
-		"message": "Kopiraj %count% poveznica",
+		"message": "Kopiraj poveznice (%count%)",
 		"description": "Status text in the area select toolbar when auto-copying multiple links"
 	},
 	"areaSelectCopyOne": {
@@ -2088,7 +2096,7 @@
 		"description": "Title of the warning modal when opening many links"
 	},
 	"areaSelectWarnMessage": {
-		"message": "Spremate se otvoriti %count% poveznica. To bi moglo usporiti vaš preglednik. Nastaviti?",
+		"message": "Broj poveznica za otvaranje: %count%. To bi moglo usporiti vaš preglednik. Nastaviti?",
 		"description": "Body text of the warning modal"
 	},
 	"start": {
@@ -2136,7 +2144,7 @@
 		"description": "Option: reset zoom to a user-specified custom zoom level"
 	},
 	"actionMenuShowBookmarks": {
-		"message": "Prikaži knjižne oznake",
+		"message": "Prikaži oznake",
 		"description": "Show a context menu listing bookmarks from a selected folder"
 	},
 	"bookmarkFolder": {
@@ -2148,11 +2156,11 @@
 		"description": "Option label for using the browser's default bookmark location"
 	},
 	"bookmarkGrantPermission": {
-		"message": "(Dodijeli dopuštenje za knjižne oznake)",
+		"message": "(Dodijeli dopuštenje za oznake)",
 		"description": "Button label to request bookmarks permission"
 	},
 	"ctxMenuSortOrder": {
-		"message": "Poredaj po",
+		"message": "Sortiranje",
 		"description": "Label for context menu sort order dropdown"
 	},
 	"ctxMenuSortDefault": {

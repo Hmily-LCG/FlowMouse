@@ -156,7 +156,7 @@
 		"description": "Clickable toast shown on Edge when its built-in mouse gestures repeatedly interrupt FlowMouse gestures; opens the settings notice"
 	},
 	"edgeGestureConflictNotice": {
-		"message": "%browserName%에는 내장 제스처 기능이 있습니다. FlowMouse의 제스처를 사용하려면 %browserName% 설정에서 <a href=\"#\" class=\"edge-gesture-link\">내장 제스처를 비활성화하십시오</a>.",
+		"message": "%browserName%에는 내장 제스처 기능이 있습니다. FlowMouse의 제스처를 사용하려면 %browserName% 설정에서 <a href=\"#\" class=\"edge-gesture-link\">내장 제스처를 비활성화하세요</a>.",
 		"description": "Notice for Edge users about built-in gesture conflict"
 	},
 	"macTextDragNotice": {
@@ -244,7 +244,7 @@
 		"description": "Hint shown above the editor textarea."
 	},
 	"customCssEditorPlaceholder": {
-		"message": "/* 여기에 맞춤형 CSS를 입력하세요… */",
+		"message": "/* 여기에 사용자 지정 CSS를 입력하세요… */",
 		"description": "Placeholder inside the Custom CSS editor textarea"
 	},
 	"customCssEditorInsertSnippet": {
@@ -252,7 +252,7 @@
 		"description": "Button to append an example/starter CSS snippet to the editor"
 	},
 	"customCssEditorRevert": {
-		"message": "변경사항 실행 취소",
+		"message": "변경 내용 되돌리기",
 		"description": "Button that reverts the editor content back to the last saved value"
 	},
 	"customCssEditorSave": {
@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "사용자 정의",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "프로토콜(예: https://)을 포함해야 합니다. 사용 가능한 자리 표시자: %placeholders%. URL 인코딩을 건너뛰려면 :raw를 추가하세요. (예: %example%)",
@@ -488,19 +488,19 @@
 		"description": "Reset done message"
 	},
 	"exportDone": {
-		"message": "설정이 내보내졌습니다.",
+		"message": "설정을 내보냈습니다.",
 		"description": "Export done message"
 	},
 	"importDone": {
-		"message": "설정이 가져와졌습니다.",
+		"message": "설정을 가져왔습니다.",
 		"description": "Import done message"
 	},
 	"importConfirm": {
-		"message": "가져오면 현재 설정이 덮어쓰입니다. 신뢰할 수 있는 출처의 구성 파일만 가져오세요.\n\n계속하시겠습니까?",
+		"message": "가져오면 현재 설정을 덮어씁니다. 신뢰할 수 있는 출처의 설정 파일만 가져오세요.\n\n계속하시겠습니까?",
 		"description": "Import confirmation warning"
 	},
 	"importFailed": {
-		"message": "가져오기 실패: 유효하지 않은 구성 파일",
+		"message": "가져오기 실패: 유효하지 않은 설정 파일",
 		"description": "Import failed message"
 	},
 	"importFailedSyncError": {
@@ -671,6 +671,10 @@
 		"message": "오른쪽 탭으로 전환",
 		"description": "Option for closeTab afterClose config - switch to right tab"
 	},
+	"closeTabAfterClosePrevious": {
+		"message": "이전 활성 탭으로 전환",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
+	},
 	"switchTabNoWrap": {
 		"message": "탭 순환하지 않음",
 		"description": "Checkbox label for switchLeftTab/switchRightTab action config"
@@ -744,11 +748,11 @@
 		"description": "Switch to the most recently active tab"
 	},
 	"actionRefresh": {
-		"message": "현재 탭 새로 고침",
+		"message": "현재 탭 새로고침",
 		"description": "Refresh current tab"
 	},
 	"actionRefreshAllTabs": {
-		"message": "모든 탭 새로 고침",
+		"message": "모든 탭 새로고침",
 		"description": "Refresh all tabs"
 	},
 	"actionReloadFrame": {
@@ -772,7 +776,7 @@
 		"description": "New incognito window"
 	},
 	"actionAddToBookmarks": {
-		"message": "즐겨찾기에 추가",
+		"message": "북마크에 추가",
 		"description": "Add to bookmarks"
 	},
 	"actionToggleFullscreen": {
@@ -856,7 +860,7 @@
 		"description": "Show trail origin point"
 	},
 	"enableTrailSmooth": {
-		"message": "트레일 평활화",
+		"message": "부드러운 궤적",
 		"description": "Enable trail smoothing for gesture visualization"
 	},
 	"distanceThreshold": {
@@ -908,7 +912,7 @@
 		"description": "Reset gesture to default action"
 	},
 	"resetToDefaultConfirm": {
-		"message": "이 설정을 기본값으로 재설정하시겠습니까?",
+		"message": "이 설정을 기본값으로 복원하시겠습니까?",
 		"description": "Confirmation dialog for resetting settings"
 	},
 	"addCustomGesture": {
@@ -936,11 +940,11 @@
 		"description": "Gesture recorder cancel button label"
 	},
 	"gestureRecorderRecording": {
-		"message": "녹화 중…",
+		"message": "기록 중…",
 		"description": "Gesture recorder recording indicator"
 	},
 	"gestureRecorderResult": {
-		"message": "녹화된 제스처",
+		"message": "기록된 제스처",
 		"description": "Gesture recorder result label"
 	},
 	"gestureRecorderConfirm": {
@@ -1108,7 +1112,7 @@
 		"description": "Privacy statement"
 	},
 	"aboutPrivacyText": {
-		"message": "이 확장 프로그램은 코드가 GitHub에 호스팅된 오픈 소스 프로젝트입니다. 검토 및 기여를 환영합니다. 확장 프로그램의 모든 데이터 처리는 기기 로컬에서 완료되며, 자체적으로 네트워크 연결을 수립하거나 백엔드 서버가 없으므로 사용자 데이터를 외부 서버로 수집하거나 업로드하지 않습니다. 저장된 설정은 로그인된 기기 간에 %browserName% 브라우저의 내장 동기화 서비스를 통해 암호화되어 동기화됩니다. 이 과정은 전적으로 브라우저에 의해 제어되며 브라우저의 개인 정보 보호 및 동기화 설정을 따릅니다.",
+		"message": "이 확장 프로그램은 코드가 GitHub에 호스팅된 오픈 소스 프로젝트입니다. 검토 및 기여를 환영합니다. 확장 프로그램의 모든 데이터는 기기에서 로컬로 처리되며, 자체적으로 네트워크에 연결하지 않고 백엔드 서버도 없으므로 사용자 데이터를 외부 서버로 수집하거나 업로드하지 않습니다. 저장된 설정은 로그인된 기기 간에 %browserName% 브라우저의 내장 동기화 서비스를 통해 암호화되어 동기화됩니다. 이 과정은 전적으로 브라우저에 의해 제어되며 브라우저의 개인 정보 보호 및 동기화 설정을 따릅니다.",
 		"description": "Privacy statement text"
 	},
 	"aboutCredits": {
@@ -1144,7 +1148,7 @@
 		"description": "Feature 5"
 	},
 	"aboutFeature6": {
-		"message": "로컬 완전 실행, 동기화 외 네트워크 없음",
+		"message": "완전 로컬 실행, 동기화 외 네트워크 연결 없음",
 		"description": "Feature 6"
 	},
 	"tutorial": {
@@ -1200,11 +1204,11 @@
 		"description": "Open in a new browser window"
 	},
 	"newTabActive": {
-		"message": "전경에서 열기",
+		"message": "활성 탭으로 열기",
 		"description": "Open tab in foreground"
 	},
 	"newWindowFocused": {
-		"message": "전경에서 열기",
+		"message": "활성 창으로 열기",
 		"description": "Open window in foreground"
 	},
 	"openInIncognito": {
@@ -1256,7 +1260,7 @@
 		"description": "Open image in new tab"
 	},
 	"dragActionTryOpenLink": {
-		"message": "링크 열기 시도",
+		"message": "링크가 있으면 열기",
 		"description": "Open the image's link in new tab, if any"
 	},
 	"dragActionCopyLink": {
@@ -1272,7 +1276,7 @@
 		"description": "Copy link text and URL"
 	},
 	"dragActionBookmarkLink": {
-		"message": "링크를 즐겨찾기에 추가",
+		"message": "링크를 북마크에 추가",
 		"description": "Add dragged link to bookmarks"
 	},
 	"dragActionSaveImage": {
@@ -1324,7 +1328,7 @@
 		"description": "Badge shown next to fields that must be filled in (e.g., URL for Open URL)"
 	},
 	"menuNeedRefresh": {
-		"message": "FlowMouse 미로드, 클릭하여 새로고침",
+		"message": "FlowMouse 로드되지 않음, 클릭하여 새로고침",
 		"description": "Context menu title for pages needing refresh"
 	},
 	"menuRestricted": {
@@ -1360,7 +1364,7 @@
 		"description": "Store page title"
 	},
 	"restrictedStoreDesc": {
-		"message": "예를 들어 %storeInfo% 등. 브라우저는 악성 확장이 스토어의 정상적인 액세스 및 설치 절차를 방해하는 것을 방지하기 위해 이러한 페이지에서 확장 프로그램의 실행을 금지합니다.",
+		"message": "%storeInfo% 등이 해당됩니다. 브라우저는 악성 확장 프로그램이 스토어의 정상적인 액세스 및 설치 절차를 방해하는 것을 방지하기 위해 이러한 페이지에서 확장 프로그램의 실행을 금지합니다.",
 		"description": "Store page description"
 	},
 	"restrictedInternal": {
@@ -1376,7 +1380,7 @@
 		"description": "File page title"
 	},
 	"restrictedFileDesc": {
-		"message": "file:// 프로토콜을 통해 열린 로컬 html, pdf 등의 파일은 보안 제한(악성 확장이 로컬 파일 시스템에 액세스하는 것을 방지)으로 인해 확장 프로그램이 실행될 수 없습니다.",
+		"message": "file:// 프로토콜로 열린 로컬 HTML, PDF 등의 파일에서는 보안 제한(악성 확장 프로그램의 로컬 파일 시스템 접근 방지)으로 인해 확장 프로그램을 실행할 수 없습니다.",
 		"description": "File page description"
 	},
 	"restrictedViewSource": {
@@ -1388,11 +1392,11 @@
 		"description": "View source page description"
 	},
 	"restrictedOther": {
-		"message": "기타 영향을 받는 덜 일반적인 페이지는 따로 나열하지 않습니다.",
+		"message": "그 밖에 영향을 받는 일부 특수 페이지는 별도로 나열하지 않습니다.",
 		"description": "Other restricted pages note"
 	},
 	"popupNeedRefresh": {
-		"message": "확장 프로그램 미로드",
+		"message": "확장 프로그램이 로드되지 않음",
 		"description": "Popup title when content script not loaded"
 	},
 	"popupNeedRefreshDesc": {
@@ -1596,7 +1600,7 @@
 		"description": "Permission popup title for clipboard read"
 	},
 	"permissionClipboardReadDesc": {
-		"message": "클립보드 내용을 붙여넣기 위해 FlowMouse가 클립보드를 읽을 수 있는 권한이 필요합니다.",
+		"message": "클립보드 내용을 붙여넣으려면 FlowMouse에 클립보드 읽기 권한이 필요합니다.",
 		"description": "Permission popup description for clipboard read"
 	},
 	"openExtensionsSettings": {
@@ -1640,8 +1644,12 @@
 		"description": "Toast message when image loading times out"
 	},
 	"saveImageSubdirLabel": {
-		"message": "하위 디렉터리",
+		"message": "하위 폴더",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "브라우저 보안 제한으로 인해 '브라우저 기본 다운로드 폴더' 내의 하위 폴더(상대 경로)만 지정할 수 있으며, 드라이브 문자나 절대 경로(예: D:\\Images)는 사용할 수 없습니다.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "확인",
@@ -1744,15 +1752,15 @@
 		"description": "Enable special gestures"
 	},
 	"enableSpecialGesturesDesc": {
-		"message": "다른 마우스 버튼을 누른 상태에서 마우스 버튼을 클릭하여 작업을 실행합니다",
+		"message": "한 마우스 버튼을 누른 상태에서 다른 버튼을 클릭하여 작업을 실행합니다",
 		"description": "Enable special gestures description"
 	},
 	"specialGesture_leftClickHoldingRight": {
-		"message": "우클릭을 누른 상태에서 좌클릭",
+		"message": "오른쪽 버튼을 누른 채 왼쪽 클릭",
 		"description": "Special gesture: left click while holding right button"
 	},
 	"specialGesture_rightClickHoldingLeft": {
-		"message": "좌클릭을 누른 상태에서 우클릭",
+		"message": "왼쪽 버튼을 누른 채 오른쪽 클릭",
 		"description": "Special gesture: right click while holding left button"
 	},
 	"actionChainsDesc": {
@@ -1768,7 +1776,7 @@
 		"description": "Custom popup menu action name"
 	},
 	"customMenuDesc": {
-		"message": "여러 작업이 포함된 맞춤형 팝업 메뉴를 만듭니다.",
+		"message": "여러 명령이 포함된 맞춤 팝업 메뉴를 만듭니다.",
 		"description": "Custom menu section description"
 	},
 	"addMenu": {
@@ -1876,7 +1884,7 @@
 		"description": "Action to paste clipboard text at the gesture start position"
 	},
 	"pasteClipboardHint": {
-		"message": "클립보드 내용이 <b>제스처 시작 위치</b>의 입력 필드에 붙여넣기됩니다.",
+		"message": "클립보드 내용을 <b>제스처 시작 위치</b>의 입력 필드에 붙여넣습니다.",
 		"description": "Hint shown in action config when paste clipboard is selected. Contains HTML."
 	},
 	"actionPasteContent": {
@@ -1912,7 +1920,7 @@
 		"description": "Preset: Custom key option"
 	},
 	"simulateKeyRecordBtn": {
-		"message": "키 녹화",
+		"message": "키 기록",
 		"description": "Button to start recording a key press"
 	},
 	"simulateKeyRecording": {
@@ -1948,7 +1956,7 @@
 		"description": "Hint explaining how send-message-to-extension works. %code% = <code>chrome.runtime.sendMessage(...)</code>"
 	},
 	"delayDuration": {
-		"message": "지속 시간",
+		"message": "대기 시간",
 		"description": "Delay duration label"
 	},
 	"chainStepCount": {
@@ -1980,7 +1988,7 @@
 		"description": "Open the source code of the frame (iframe) where the gesture was performed in a new tab"
 	},
 	"actionPauseGesture": {
-		"message": "새로고침 시까지 제스처 일시정지",
+		"message": "새로고침할 때까지 제스처 일시 중지",
 		"description": "Temporarily disable all gestures on the current tab until page refresh"
 	},
 	"actionAreaSelect": {
@@ -1996,7 +2004,7 @@
 		"description": "Label for the modifier key dropdown in area select settings"
 	},
 	"areaSelectModifierKeyDesc": {
-		"message": "수정자 키를 누른 상태에서 마우스 왼쪽 버튼을 클릭하고 드래그하여 페이지의 링크를 빠르게 선택하여 일괄 작업을 수행합니다",
+		"message": "보조 키를 누른 상태에서 마우스 왼쪽 버튼으로 드래그하여 페이지의 링크를 빠르게 선택하고 일괄 작업을 수행합니다",
 		"description": "Description for the modifier key setting"
 	},
 	"areaSelectDisabled": {
@@ -2028,7 +2036,7 @@
 		"description": "Label for the operation interval input"
 	},
 	"areaSelectDelayDesc": {
-		"message": "일괄 작업에서 각각 열기 사이의 지연 (초)",
+		"message": "일괄 열기 시 각 항목 사이의 지연 시간(초)",
 		"description": "Description for the operation interval setting"
 	},
 	"areaSelectAutoAction": {
@@ -2044,7 +2052,7 @@
 		"description": "Gesture config option to inherit area select settings from global options"
 	},
 	"areaSelectOverrideGlobal": {
-		"message": "전역 설정 재정의",
+		"message": "전역 설정 덮어쓰기",
 		"description": "Gesture config option to override global area select settings"
 	},
 	"areaSelectHint": {
@@ -2068,11 +2076,11 @@
 		"description": "Area select: copies all selected links to clipboard"
 	},
 	"areaSelectCopyCount": {
-		"message": "%count%개의 링크 복사",
+		"message": "링크 %count%개 복사",
 		"description": "Status text in the area select toolbar when auto-copying multiple links"
 	},
 	"areaSelectCopyOne": {
-		"message": "%count%개의 링크 복사",
+		"message": "링크 %count%개 복사",
 		"description": "Status text in the area select toolbar when auto-copying a single link"
 	},
 	"areaSelectCancel": {
@@ -2084,7 +2092,7 @@
 		"description": "Button text to confirm opening many links"
 	},
 	"areaSelectWarnTitle": {
-		"message": "많은 링크 열기",
+		"message": "많은 링크를 여시겠습니까?",
 		"description": "Title of the warning modal when opening many links"
 	},
 	"areaSelectWarnMessage": {
@@ -2124,7 +2132,7 @@
 		"description": "Label for the zoom increment/decrement slider"
 	},
 	"resetZoomLevel": {
-		"message": "다음으로 재설정",
+		"message": "초기화 값",
 		"description": "Label for the target zoom level when resetting zoom"
 	},
 	"resetZoomDefault": {
@@ -2180,11 +2188,11 @@
 		"description": "Sort option: alphabetical descending"
 	},
 	"ctxMenuSortLastAccessAsc": {
-		"message": "최근 액세스(오래된 순)",
+		"message": "마지막 액세스(오래된 순)",
 		"description": "Sort option: by last access time ascending"
 	},
 	"ctxMenuSortLastAccessDesc": {
-		"message": "최근 액세스(최신순)",
+		"message": "마지막 액세스(최신순)",
 		"description": "Sort option: by last access time descending"
 	},
 	"ctxMenuMaxItems": {
@@ -2216,7 +2224,7 @@
 		"description": "Time display option: hide time column"
 	},
 	"ctxMenuTimeLastAccess": {
-		"message": "최근 액세스",
+		"message": "마지막 액세스",
 		"description": "Time display option: show last access time"
 	},
 	"ctxMenuTimeClosedTime": {
@@ -2224,7 +2232,7 @@
 		"description": "Time display option: show when the tab was closed"
 	},
 	"ctxMenuTimeDateAdded": {
-		"message": "추가한 날짜",
+		"message": "추가된 날짜",
 		"description": "Time display option: show when the bookmark was added"
 	}
 }

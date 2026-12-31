@@ -108,7 +108,7 @@
 		"description": "Enable gesture feature"
 	},
 	"enableGestureDesc": {
-		"message": "右クリックを押したままマウスを動かすことで、ジェスチャー操作を簡単に実行できます",
+		"message": "右ボタンを押したままマウスを動かすと、ジェスチャー操作を簡単に実行できます",
 		"description": "Hold the right mouse button and move the mouse to easily perform gestures"
 	},
 	"gestureTriggerButtons": {
@@ -140,7 +140,7 @@
 		"description": "The secondary (right-click) button on a stylus / digital pen"
 	},
 	"triggerButtonDriverWarning": {
-		"message": "お使いのハードウェアやドライバの設定によっては、一部のトリガーボタンが正しく機能しない場合があります。例えば、Logicool（Logitech）のマウスでは、サイドボタンをジェスチャーに使用するためにドライバの「水平スクロール」を無効にする必要がある場合があります。",
+		"message": "お使いのハードウェアやドライバーの設定によっては、一部のトリガーボタンが正しく機能しない場合があります。例えば、Logicool（Logitech）のマウスでは、サイドボタンをジェスチャーに使用するためにドライバーの「水平スクロール」を無効にする必要がある場合があります。",
 		"description": "Warning shown when side buttons or stylus right button is enabled as a gesture trigger"
 	},
 	"macLinuxContextMenuNotice": {
@@ -148,7 +148,7 @@
 		"description": "Notice for macOS / Linux users about double right-click for context menu"
 	},
 	"macLinuxDoubleClickHint": {
-		"message": "コンテキストメニューを開くには、右ボタンをダブルクリックしてください。（詳細）",
+		"message": "コンテキストメニューを開くには、右ボタンをダブルクリックしてください。（詳細を見る）",
 		"description": "Short toast hint shown on first right-click on macOS/Linux explaining double-click requirement"
 	},
 	"edgeGestureConflictHint": {
@@ -156,7 +156,7 @@
 		"description": "Clickable toast shown on Edge when its built-in mouse gestures repeatedly interrupt FlowMouse gestures; opens the settings notice"
 	},
 	"edgeGestureConflictNotice": {
-		"message": "%browserName% にはジェスチャ機能が組み込まれています。FlowMouse のジェスチャを使用するには、%browserName% の設定で<a href=\"#\" class=\"edge-gesture-link\">組み込みジェスチャを無効にしてください</a>。",
+		"message": "%browserName% にはジェスチャー機能が組み込まれています。FlowMouse のジェスチャーを使用するには、%browserName% の設定で<a href=\"#\" class=\"edge-gesture-link\">組み込みジェスチャーを無効にしてください</a>。",
 		"description": "Notice for Edge users about built-in gesture conflict"
 	},
 	"macTextDragNotice": {
@@ -204,7 +204,7 @@
 		"description": "HUD shadow toggle"
 	},
 	"showSuggestedGestures": {
-		"message": "ジェスチャープロンプト",
+		"message": "ジェスチャーヒント",
 		"description": "Show suggested gestures at bottom of screen"
 	},
 	"userScale": {
@@ -248,7 +248,7 @@
 		"description": "Placeholder inside the Custom CSS editor textarea"
 	},
 	"customCssEditorInsertSnippet": {
-		"message": "例",
+		"message": "サンプル",
 		"description": "Button to append an example/starter CSS snippet to the editor"
 	},
 	"customCssEditorRevert": {
@@ -292,7 +292,7 @@
 		"description": "Auto scroll smoothness - uses system if animation enabled, otherwise smooth"
 	},
 	"smoothnessSystem": {
-		"message": "システム (高性能)",
+		"message": "システム（高性能）",
 		"description": "System scroll smoothness"
 	},
 	"smoothnessCustom": {
@@ -340,7 +340,7 @@
 		"description": "Option to disable text drag inside input boxes and textareas"
 	},
 	"textDragIgnoreInputDesc": {
-		"message": "入力フィールドやテキストエディタなどの編集可能な領域でテキストのドラッグをトリガーしない",
+		"message": "入力フィールドやテキストエディターなどの編集可能な領域ではテキストのドラッグをトリガーしません",
 		"description": "Description for text drag ignore input option"
 	},
 	"dragDropOnInput": {
@@ -348,7 +348,7 @@
 		"description": "Option to suppress drag gesture when dropping onto an input field or editable area"
 	},
 	"dragDropOnInputDesc": {
-		"message": "入力フィールドや編集可能な領域にドロップしたときはジェスチャーをトリガーしない",
+		"message": "入力フィールドや編集可能な領域にドロップしたときはジェスチャーをトリガーしません",
 		"description": "Description for drag drop on input option"
 	},
 	"searchEngine": {
@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "カスタム",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "プロトコル（例: https://）を含める必要があります。使用可能なプレースホルダー: %placeholders%。URLエンコードをスキップするには :raw を追加します（例: %example%）。",
@@ -500,7 +500,7 @@
 		"description": "Import confirmation warning"
 	},
 	"importFailed": {
-		"message": "インポート失敗：無効な設定ファイルです",
+		"message": "インポートに失敗しました：無効な設定ファイルです",
 		"description": "Import failed message"
 	},
 	"importFailedSyncError": {
@@ -516,7 +516,7 @@
 		"description": "Domain already in blacklist"
 	},
 	"about": {
-		"message": "について",
+		"message": "概要",
 		"description": "About section"
 	},
 	"language": {
@@ -671,6 +671,10 @@
 		"message": "右のタブに切り替え",
 		"description": "Option for closeTab afterClose config - switch to right tab"
 	},
+	"closeTabAfterClosePrevious": {
+		"message": "直前のタブに切り替え",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
+	},
 	"switchTabNoWrap": {
 		"message": "タブ移動をループさせない",
 		"description": "Checkbox label for switchLeftTab/switchRightTab action config"
@@ -680,7 +684,7 @@
 		"description": "Checkbox label for switchLeftTab/switchRightTab/switchFirstTab/switchLastTab action config"
 	},
 	"refreshHardReload": {
-		"message": "ハードリロード（キャッシュをバイパス）",
+		"message": "ハードリロード（キャッシュを無視）",
 		"description": "Checkbox label for refresh hard reload option"
 	},
 	"actionCloseBrowser": {
@@ -872,7 +876,7 @@
 		"description": "Warning when distance threshold is too small or too large"
 	},
 	"gestureTurnTolerance": {
-		"message": "ジェスチャーのターン許容度",
+		"message": "ジェスチャーの方向転換許容度",
 		"description": "Turn tolerance for detecting direction changes in long gestures"
 	},
 	"gestureTurnToleranceDesc": {
@@ -944,7 +948,7 @@
 		"description": "Gesture recorder result label"
 	},
 	"gestureRecorderConfirm": {
-		"message": "確認",
+		"message": "決定",
 		"description": "Gesture recorder confirm button"
 	},
 	"gestureRecorderRedraw": {
@@ -1232,7 +1236,7 @@
 		"description": "Action column header"
 	},
 	"imageSearchUrl": {
-		"message": "画像検索URL (%s は画像アドレス)",
+		"message": "画像検索URL（%s は画像アドレス）",
 		"description": "Image search URL input"
 	},
 	"dragActionNone": {
@@ -1256,7 +1260,7 @@
 		"description": "Open image in new tab"
 	},
 	"dragActionTryOpenLink": {
-		"message": "リンクを開いてみる",
+		"message": "リンクがあれば開く",
 		"description": "Open the image's link in new tab, if any"
 	},
 	"dragActionCopyLink": {
@@ -1300,7 +1304,7 @@
 		"description": "Auto detect URL checkbox label"
 	},
 	"autoDetectUrlTooltip": {
-		"message": "テキストがリンク形式の場合、検索せずに直接開く",
+		"message": "テキストがリンク形式の場合、検索せずに直接開きます",
 		"description": "Tooltip for the auto detect URL checkbox"
 	},
 	"preferLink": {
@@ -1324,7 +1328,7 @@
 		"description": "Badge shown next to fields that must be filled in (e.g., URL for Open URL)"
 	},
 	"menuNeedRefresh": {
-		"message": "FlowMouse未ロード、クリックして更新",
+		"message": "FlowMouse 未読み込み、クリックして更新",
 		"description": "Context menu title for pages needing refresh"
 	},
 	"menuRestricted": {
@@ -1360,7 +1364,7 @@
 		"description": "Store page title"
 	},
 	"restrictedStoreDesc": {
-		"message": "例えば %storeInfo% など。悪意のある拡張機能がストアの正常なアクセスやインストールプロセスを妨害するのを防ぐため、ブラウザはこれらのページでの拡張機能の実行を禁止しています。",
+		"message": "%storeInfo% などが該当します。悪意のある拡張機能がストアへの正常なアクセスやインストールを妨害するのを防ぐため、ブラウザはこれらのページでの拡張機能の実行を禁止しています。",
 		"description": "Store page description"
 	},
 	"restrictedInternal": {
@@ -1376,7 +1380,7 @@
 		"description": "File page title"
 	},
 	"restrictedFileDesc": {
-		"message": "file:// プロトコルを通じて開かれるローカルの html、pdf などのファイルは、セキュリティ制限（悪意のある拡張機能がローカルファイルシステムにアクセスするのを防ぐため）により、拡張機能はこれらのページで動作できません。",
+		"message": "file:// プロトコルで開いたローカルの HTML や PDF などのファイルでは、セキュリティ制限（悪意のある拡張機能によるローカルファイルシステムへのアクセス防止）により、拡張機能は動作できません。",
 		"description": "File page description"
 	},
 	"restrictedViewSource": {
@@ -1388,11 +1392,11 @@
 		"description": "View source page description"
 	},
 	"restrictedOther": {
-		"message": "その他の一般的でない影響を受けるページは個別に記載しません。",
+		"message": "その他、影響を受ける一部の特殊なページについては個別に記載していません。",
 		"description": "Other restricted pages note"
 	},
 	"popupNeedRefresh": {
-		"message": "拡張機能がロードされていません",
+		"message": "拡張機能が読み込まれていません",
 		"description": "Popup title when content script not loaded"
 	},
 	"popupNeedRefreshDesc": {
@@ -1408,7 +1412,7 @@
 		"description": "Popup title for restricted pages"
 	},
 	"popupRestrictedDesc": {
-		"message": "ブラウザのセキュリティ制限により、このページでは拡張機能がロードできません",
+		"message": "ブラウザのセキュリティ制限により、このページでは拡張機能を読み込めません",
 		"description": "Popup description for restricted pages"
 	},
 	"popupLearnMore": {
@@ -1440,7 +1444,7 @@
 		"description": "Tutorial Step 1 title"
 	},
 	"tutorialStep1Subtitle": {
-		"message": "中核となるジェスチャーの仕組みを学ぶ",
+		"message": "基本的なジェスチャーの仕組みを学ぶ",
 		"description": "Tutorial Step 1 subtitle"
 	},
 	"tutorialStep1InstructionIdle": {
@@ -1544,7 +1548,7 @@
 		"description": "Tutorial settings link"
 	},
 	"tutorialSettingsHint": {
-		"message": "さらなる強力な機能があなたを待っています！",
+		"message": "他にも便利な機能がたくさんあります！",
 		"description": "Tutorial settings hint"
 	},
 	"tutorialWrongDirection": {
@@ -1552,7 +1556,7 @@
 		"description": "Tutorial wrong direction error"
 	},
 	"tutorialEarlyRelease": {
-		"message": "放すのが早すぎます！もう一度試してください。",
+		"message": "離すのが早すぎます！もう一度試してください。",
 		"description": "Tutorial early release error"
 	},
 	"tutorialDragWrongButton": {
@@ -1640,15 +1644,19 @@
 		"description": "Toast message when image loading times out"
 	},
 	"saveImageSubdirLabel": {
-		"message": "サブディレクトリ",
+		"message": "サブフォルダ",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "ブラウザのセキュリティ制限により、設定できるのは「ブラウザのデフォルトのダウンロード先」配下のサブフォルダ（相対パス）のみです。ドライブ文字や絶対パス（例：D:\\Images）は指定できません。",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "OK",
 		"description": "Generic OK button"
 	},
 	"buttonConfirm": {
-		"message": "確認",
+		"message": "決定",
 		"description": "Generic Confirm button"
 	},
 	"buttonCancel": {
@@ -1736,15 +1744,15 @@
 		"description": "Wheel gesture: wheel (middle) click while holding right button"
 	},
 	"specialGestures": {
-		"message": "特別なジェスチャー",
+		"message": "特殊ジェスチャー",
 		"description": "Special gestures section title"
 	},
 	"enableSpecialGestures": {
-		"message": "特別なジェスチャーを有効にする",
+		"message": "特殊ジェスチャーを有効にする",
 		"description": "Enable special gestures"
 	},
 	"enableSpecialGesturesDesc": {
-		"message": "いずれかのマウスボタンを押したまま、もう一方のボタンをクリックしてアクションを実行します",
+		"message": "いずれかのマウスボタンを押したまま、もう一方のボタンをクリックして操作を実行します",
 		"description": "Enable special gestures description"
 	},
 	"specialGesture_leftClickHoldingRight": {
@@ -1768,7 +1776,7 @@
 		"description": "Custom popup menu action name"
 	},
 	"customMenuDesc": {
-		"message": "複数のアクションを含むカスタムポップアップメニューを作成します。",
+		"message": "複数のコマンドを含むカスタムポップアップメニューを作成します。",
 		"description": "Custom menu section description"
 	},
 	"addMenu": {
@@ -1844,7 +1852,7 @@
 		"description": "No chains message"
 	},
 	"chainNotFound": {
-		"message": "(チェーンが見つかりません)",
+		"message": "（チェーンが見つかりません）",
 		"description": "Chain not found label"
 	},
 	"deleteChainConfirm": {
@@ -1948,7 +1956,7 @@
 		"description": "Hint explaining how send-message-to-extension works. %code% = <code>chrome.runtime.sendMessage(...)</code>"
 	},
 	"delayDuration": {
-		"message": "期間",
+		"message": "待機時間",
 		"description": "Delay duration label"
 	},
 	"chainStepCount": {
@@ -2012,7 +2020,7 @@
 		"description": "Label for the text URL recognition toggle"
 	},
 	"areaSelectTextUrlDesc": {
-		"message": "範囲選択時にプレーンテキストのURL（ハイパーリンク以外）も抽出します",
+		"message": "エリア選択時にプレーンテキストのURL（ハイパーリンク以外）も抽出します",
 		"description": "Description for the text URL recognition toggle"
 	},
 	"areaSelectWarnThreshold": {
@@ -2036,7 +2044,7 @@
 		"description": "Label for automatically executing an action after area select"
 	},
 	"areaSelectAutoActionDesc": {
-		"message": "範囲選択が完了した後、選択したリンクを自動的に開くかコピーします",
+		"message": "エリア選択が完了した後、選択したリンクを自動的に開くかコピーします",
 		"description": "Description for the auto-execute after area select setting"
 	},
 	"areaSelectUseGlobal": {
@@ -2080,7 +2088,7 @@
 		"description": "Button text to cancel area select mode"
 	},
 	"areaSelectConfirm": {
-		"message": "確認",
+		"message": "続行",
 		"description": "Button text to confirm opening many links"
 	},
 	"areaSelectWarnTitle": {
@@ -2180,11 +2188,11 @@
 		"description": "Sort option: alphabetical descending"
 	},
 	"ctxMenuSortLastAccessAsc": {
-		"message": "最近のアクセス（古い順）",
+		"message": "最終アクセス（古い順）",
 		"description": "Sort option: by last access time ascending"
 	},
 	"ctxMenuSortLastAccessDesc": {
-		"message": "最近のアクセス（新しい順）",
+		"message": "最終アクセス（新しい順）",
 		"description": "Sort option: by last access time descending"
 	},
 	"ctxMenuMaxItems": {
@@ -2208,7 +2216,7 @@
 		"description": "Tooltip explaining quick wheel navigation for wheel-gesture menus"
 	},
 	"ctxMenuTimeDisplay": {
-		"message": "時間を表示",
+		"message": "日時を表示",
 		"description": "Label for time display mode dropdown in context menu"
 	},
 	"ctxMenuTimeNone": {
@@ -2220,7 +2228,7 @@
 		"description": "Time display option: show last access time"
 	},
 	"ctxMenuTimeClosedTime": {
-		"message": "閉じた時間",
+		"message": "閉じた日時",
 		"description": "Time display option: show when the tab was closed"
 	},
 	"ctxMenuTimeDateAdded": {

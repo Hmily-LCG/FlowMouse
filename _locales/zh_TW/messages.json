@@ -24,7 +24,7 @@
 		"description": "Light theme"
 	},
 	"themeAuto": {
-		"message": "跟隨系統",
+		"message": "依系統設定",
 		"description": "Auto theme - follow system"
 	},
 	"syncStatus": {
@@ -128,11 +128,11 @@
 		"description": "Middle mouse button (wheel click)"
 	},
 	"btnSide1Mouse": {
-		"message": "側鍵（後退）",
+		"message": "側鍵（上一頁）",
 		"description": "Mouse button 4 - the side button typically used for navigating back"
 	},
 	"btnSide2Mouse": {
-		"message": "側鍵（前進）",
+		"message": "側鍵（下一頁）",
 		"description": "Mouse button 5 - the side button typically used for navigating forward"
 	},
 	"btnPenRight": {
@@ -140,7 +140,7 @@
 		"description": "The secondary (right-click) button on a stylus / digital pen"
 	},
 	"triggerButtonDriverWarning": {
-		"message": "部分觸發按鍵可能因硬體或驅動設定而無法生效。例如，羅技滑鼠可能需要在驅動中停用「水平捲動」才能將側鍵用於手勢。",
+		"message": "部分觸發按鍵可能因硬體或驅動程式設定而無法生效。例如，羅技滑鼠可能需要在驅動程式中停用「水平捲動」才能將側鍵用於手勢。",
 		"description": "Warning shown when side buttons or stylus right button is enabled as a gesture trigger"
 	},
 	"macLinuxContextMenuNotice": {
@@ -292,7 +292,7 @@
 		"description": "Auto scroll smoothness - uses system if animation enabled, otherwise smooth"
 	},
 	"smoothnessSystem": {
-		"message": "系統 (高效能)",
+		"message": "系統（高效能）",
 		"description": "System scroll smoothness"
 	},
 	"smoothnessCustom": {
@@ -357,14 +357,14 @@
 	},
 	"custom": {
 		"message": "自訂",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "須包含通訊協定（如 https://）。可用的預留位置：%placeholders%。加上 :raw 可跳過 URL 編碼，如：%example%",
 		"description": "Hint for open custom URL action, %placeholders% and %example% are replaced with code elements"
 	},
 	"urlPlaceholderText": {
-		"message": "%s=搜尋詞",
+		"message": "%s=搜尋關鍵字",
 		"description": "Placeholder for text drag custom URL"
 	},
 	"urlPlaceholderImage": {
@@ -432,7 +432,7 @@
 		"description": "Add button"
 	},
 	"emptyBlacklist": {
-		"message": "暫無黑名單，在上方輸入網域新增",
+		"message": "目前沒有黑名單，在上方輸入網域新增",
 		"description": "Empty blacklist message"
 	},
 	"enableBlacklistContextMenu": {
@@ -524,7 +524,7 @@
 		"description": "Language"
 	},
 	"languageAuto": {
-		"message": "跟隨系統",
+		"message": "依系統設定",
 		"description": "Follow system language"
 	},
 	"gestureDesc_L": {
@@ -608,11 +608,11 @@
 		"description": "Go forward"
 	},
 	"actionUrlLevelUp": {
-		"message": "上一層網址",
+		"message": "上一層 URL",
 		"description": "Navigate to the parent directory of the current URL"
 	},
 	"actionUrlToRoot": {
-		"message": "網站首頁",
+		"message": "回到根 URL",
 		"description": "Navigate to the root of the current site"
 	},
 	"actionScrollUp": {
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "切換至右側分頁",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "切換至上一個使用的分頁",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "不循環切換",
@@ -768,7 +772,7 @@
 		"description": "New window"
 	},
 	"actionNewIncognito": {
-		"message": "新增無痕視窗",
+		"message": "新增無痕式視窗",
 		"description": "New incognito window"
 	},
 	"actionAddToBookmarks": {
@@ -908,7 +912,7 @@
 		"description": "Reset gesture to default action"
 	},
 	"resetToDefaultConfirm": {
-		"message": "確定要將這些設定恢復為預設值嗎？",
+		"message": "確定要將這些設定還原為預設值嗎？",
 		"description": "Confirmation dialog for resetting settings"
 	},
 	"addCustomGesture": {
@@ -960,7 +964,7 @@
 		"description": "Button in the gesture recorder to select the * fallback that matches any unmatched gesture"
 	},
 	"fallbackGestureTip": {
-		"message": "當繪製的軌跡未匹配到其他手勢時觸發",
+		"message": "當繪製的軌跡未符合其他手勢時觸發",
 		"description": "Tooltip explaining what the * fallback gesture does"
 	},
 	"rightButton": {
@@ -1104,7 +1108,7 @@
 		"description": "Email"
 	},
 	"aboutPrivacy": {
-		"message": "隱私聲明",
+		"message": "隱私權聲明",
 		"description": "Privacy statement"
 	},
 	"aboutPrivacyText": {
@@ -1120,7 +1124,7 @@
 		"description": "Credits text"
 	},
 	"aboutFeatures": {
-		"message": "特性",
+		"message": "功能特色",
 		"description": "Features"
 	},
 	"aboutFeature1": {
@@ -1232,7 +1236,7 @@
 		"description": "Action column header"
 	},
 	"imageSearchUrl": {
-		"message": "圖片搜尋 URL (%s 為圖片地址)",
+		"message": "圖片搜尋 URL（%s 為圖片網址）",
 		"description": "Image search URL input"
 	},
 	"dragActionNone": {
@@ -1340,7 +1344,7 @@
 		"description": "Setting description for restricted page notice"
 	},
 	"restrictedPagesDetailsTitle": {
-		"message": "由於瀏覽器的安全策略限制，擴充功能無法在特定類型的頁面中執行",
+		"message": "由於瀏覽器的安全性原則限制，擴充功能無法在特定類型的頁面中執行",
 		"description": "Collapsible details title"
 	},
 	"showMoreHint": {
@@ -1624,11 +1628,11 @@
 		"description": "Generic permission window title"
 	},
 	"tutorialPinHint": {
-		"message": "點擊<span class='icon-ext'></span><b>擴充功能</b>，並<span class='icon-pin'></span><b>釘選</b> FlowMouse，讓設定更便捷！",
+		"message": "點擊<span class='icon-ext'></span><b>擴充功能</b>，並<span class='icon-pin'></span><b>釘選</b> FlowMouse，讓設定更方便！",
 		"description": "Hint to pin the extension in tutorial step 4. Do not add space around icon."
 	},
 	"downloadErrorHotlink": {
-		"message": "圖片儲存失敗，該網站可能有防盜鏈保護，請按滑鼠右鍵並選擇「另存圖片...」進行儲存",
+		"message": "圖片儲存失敗，該網站可能有防盜連保護，請按滑鼠右鍵並選擇「另存圖片...」進行儲存",
 		"description": "Toast message when image download fails due to hotlink protection"
 	},
 	"saveImageLoadError": {
@@ -1640,8 +1644,12 @@
 		"description": "Toast message when image loading times out"
 	},
 	"saveImageSubdirLabel": {
-		"message": "子目錄",
+		"message": "子資料夾",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "受瀏覽器安全限制，僅支援在「瀏覽器預設下載資料夾」下設定子資料夾（相對路徑），無法指定磁碟機代號或絕對路徑（如 D:\\Images）。",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "確定",
@@ -1768,7 +1776,7 @@
 		"description": "Custom popup menu action name"
 	},
 	"customMenuDesc": {
-		"message": "建立包含多個動作的自訂彈出選單。",
+		"message": "建立包含多個命令的自訂彈出選單。",
 		"description": "Custom menu section description"
 	},
 	"addMenu": {
@@ -1796,7 +1804,7 @@
 		"description": "Add separator to menu button"
 	},
 	"emptyMenuItems": {
-		"message": "暫無項目，點擊「新增項目」開始。",
+		"message": "目前沒有項目，點擊「新增項目」開始。",
 		"description": "Empty menu items message"
 	},
 	"menuNotFound": {
@@ -1828,7 +1836,7 @@
 		"description": "Add step button"
 	},
 	"emptyChainSteps": {
-		"message": "暫無步驟。點擊「新增步驟」開始。",
+		"message": "目前沒有步驟。點擊「新增步驟」開始。",
 		"description": "Empty chain steps message in expanded body"
 	},
 	"chainStopOnSuccess": {
@@ -1836,15 +1844,15 @@
 		"description": "Checkbox: skip remaining command-chain steps after the first successful action"
 	},
 	"emptyChainStepsShort": {
-		"message": "暫無步驟",
+		"message": "尚無步驟",
 		"description": "Short empty chain steps message for summary"
 	},
 	"noChains": {
-		"message": "暫無命令鏈。點擊「新增命令鏈」建立。",
+		"message": "目前沒有命令鏈。點擊「新增命令鏈」建立。",
 		"description": "No chains message"
 	},
 	"chainNotFound": {
-		"message": "(找不到命令鏈)",
+		"message": "（找不到命令鏈）",
 		"description": "Chain not found label"
 	},
 	"deleteChainConfirm": {
@@ -1860,7 +1868,7 @@
 		"description": "Delay action name for chain steps"
 	},
 	"actionSendCustomEvent": {
-		"message": "發送自訂事件",
+		"message": "傳送自訂事件",
 		"description": "Action to dispatch a custom DOM event"
 	},
 	"actionSendExtensionMessage": {
@@ -1900,11 +1908,11 @@
 		"description": "Label for preset key dropdown in simulate key config"
 	},
 	"simulateKeyPresetLeft": {
-		"message": "← 左方向鍵",
+		"message": "← 左方向鍵（上一頁）",
 		"description": "Preset: ArrowLeft key"
 	},
 	"simulateKeyPresetRight": {
-		"message": "→ 右方向鍵",
+		"message": "→ 右方向鍵（下一頁）",
 		"description": "Preset: ArrowRight key"
 	},
 	"simulateKeyPresetCustom": {
@@ -1924,7 +1932,7 @@
 		"description": "Label for current key display in simulate key config"
 	},
 	"simulateKeyHint": {
-		"message": "此功能僅向目前頁面發送鍵盤事件，常用於網站翻頁（← 上一頁 / → 下一頁），與瀏覽器本身的上一頁/下一頁不同。不會觸發瀏覽器快速鍵（例如：設定 Ctrl+R 不會重新整理頁面），並且受限於頁面本身的程式架構，某些輸入框或特殊元件可能無法接收到該模擬事件。",
+		"message": "此功能僅向目前頁面傳送鍵盤事件，常用於網站翻頁（← 上一頁 / → 下一頁），與瀏覽器本身的上一頁/下一頁不同。不會觸發瀏覽器快速鍵（例如：設定 Ctrl+R 不會重新整理頁面），並且受限於頁面本身的程式架構，某些輸入框或特殊元件可能無法接收到該模擬事件。",
 		"description": "Hint text for simulate key feature"
 	},
 	"customEventInvalidJson": {
@@ -2008,11 +2016,11 @@
 		"description": "Suffix label next to the modifier key dropdown"
 	},
 	"areaSelectTextUrl": {
-		"message": "文字URL辨識",
+		"message": "文字 URL 辨識",
 		"description": "Label for the text URL recognition toggle"
 	},
 	"areaSelectTextUrlDesc": {
-		"message": "框選時同時提取純文字URL（非超連結）",
+		"message": "框選時同時擷取純文字 URL（非超連結）",
 		"description": "Description for the text URL recognition toggle"
 	},
 	"areaSelectWarnThreshold": {
@@ -2116,11 +2124,11 @@
 		"description": "Option: follow Chrome's built-in zoom steps (25%, 33%, 50%, …, 500%)"
 	},
 	"zoomStepModeFixed": {
-		"message": "固定步進",
+		"message": "固定幅度",
 		"description": "Option: zoom in/out by a configurable fixed percentage each time"
 	},
 	"zoomDelta": {
-		"message": "步進大小",
+		"message": "縮放幅度",
 		"description": "Label for the zoom increment/decrement slider"
 	},
 	"resetZoomLevel": {
@@ -2160,7 +2168,7 @@
 		"description": "Sort option: original API/insertion order"
 	},
 	"ctxMenuSortDefaultDesc": {
-		"message": "預設（倒序）",
+		"message": "預設（反向）",
 		"description": "Sort option: reverse of original API order"
 	},
 	"ctxMenuSortDateAddedAsc": {
@@ -2196,11 +2204,11 @@
 		"description": "Placeholder shown when max items is 0 (no limit)"
 	},
 	"ctxMenuScrollToBottom": {
-		"message": "捲動到底部",
+		"message": "捲動至底端",
 		"description": "Checkbox: auto-scroll context menu to the last item when opened"
 	},
 	"ctxMenuWheelNav": {
-		"message": "滾輪快速導航",
+		"message": "滾輪快速導覽",
 		"description": "Checkbox: navigate a wheel-gesture menu with the wheel while holding the right button"
 	},
 	"ctxMenuWheelNavTooltip": {

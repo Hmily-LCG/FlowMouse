@@ -16,6 +16,7 @@ class PopupPage extends LitElement {
 		_displayDomain: { state: true },
 		_blacklist: { state: true },
 		_isRestrictedPage: { state: true },
+		_isOwnPage: { state: true },
 		_needRefresh: { state: true },
 		_ready: { state: true },
 		_gesturesCollapsed: { state: true },
@@ -309,6 +310,7 @@ class PopupPage extends LitElement {
 		this._displayDomain = '';
 		this._blacklist = [];
 		this._isRestrictedPage = false;
+		this._isOwnPage = false;
 		this._needRefresh = false;
 		this._ready = false;
 		this._gesturesCollapsed = false;
@@ -371,24 +373,26 @@ class PopupPage extends LitElement {
 				</button>
 			</div>
 
-			<div class="site-bar">
-				<div class="site-info">
-					<span class="site-icon">${unsafeHTML(isBlacklisted || this._isRestrictedPage ? icons.mouseOff : icons.mouse)}</span>
-					${this._isRestrictedPage
-						? html`<span class="site-domain restricted">${i18n.getMessage('popupRestricted')}</span>`
-						: html`<span class="site-domain ${isBlacklisted ? 'blacklisted' : ''}">${this._displayDomain || '-'}</span>`
+			${!this._isOwnPage ? html`
+				<div class="site-bar">
+					<div class="site-info">
+						<span class="site-icon">${unsafeHTML(isBlacklisted || this._isRestrictedPage ? icons.mouseOff : icons.mouse)}</span>
+						${this._isRestrictedPage
+							? html`<span class="site-domain restricted">${i18n.getMessage('popupRestricted')}</span>`
+							: html`<span class="site-domain ${isBlacklisted ? 'blacklisted' : ''}">${this._displayDomain || '-'}</span>`
+						}
+					</div>
+					${canToggleBlacklist
+						? html`
+							<label class="toggle" title="${isBlacklisted ? i18n.getMessage('popupRemoveBlacklist') : i18n.getMessage('popupAddBlacklist')}">
+								<input type="checkbox" .checked=${!isBlacklisted} @change=${this.#toggleBlacklist}>
+								<span class="slider"></span>
+							</label>
+						`
+						: ''
 					}
 				</div>
-				${canToggleBlacklist
-					? html`
-						<label class="toggle" title="${isBlacklisted ? i18n.getMessage('popupRemoveBlacklist') : i18n.getMessage('popupAddBlacklist')}">
-							<input type="checkbox" .checked=${!isBlacklisted} @change=${this.#toggleBlacklist}>
-							<span class="slider"></span>
-						</label>
-					`
-					: ''
-				}
-			</div>
+			` : ''}
 
 			<div class="status-row">
 				<span class="status-label">${i18n.getMessage('popupTrail')}</span>
@@ -549,10 +553,9 @@ class PopupPage extends LitElement {
 		let hostname = '';
 		try {
 			const urlObj = new URL(url);
-			hostname = urlObj.hostname;
-			if (url.startsWith(chrome.runtime.getURL(''))) {
-				this._displayDomain = window.i18n.getMessage('extNameShort');
-			} else {
+			this._isOwnPage = url.startsWith(chrome.runtime.getURL(''));
+			if (!this._isOwnPage) {
+				hostname = urlObj.hostname;
 				this._displayDomain = hostname;
 			}
 		} catch (e) {

@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Tilpasset",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Skal inkludere protokol (f.eks. https://). Tilgængelige pladsholdere: %placeholders%. Tilføj :raw for at springe URL-kodning over, f.eks. %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Skift til højre fane",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Skift til senest aktive fane",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Skift ikke cyklisk",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "Undermappe",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "På grund af browsersikkerhedsbegrænsninger understøttes kun undermapper (relative stier) i browserens standardoverførselsmappe. Absolutte stier (f.eks. D:\\Images) kan ikke bruges.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "OK",

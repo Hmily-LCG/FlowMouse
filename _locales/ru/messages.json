@@ -8,7 +8,7 @@
 		"description": "Short extension name for popup"
 	},
 	"extDescription": {
-		"message": "Расширение для жестов мышью с открытым исходным кодом, ориентированное на конфиденциальность и плавность работы. Плавные и отзывчивые жесты, Super Drag.",
+		"message": "Расширение для жестов мышью с открытым исходным кодом: конфиденциальность, плавные и отзывчивые жесты, поддержка Super Drag.",
 		"description": "Extension description"
 	},
 	"theme": {
@@ -48,7 +48,7 @@
 		"description": "Privacy note in footer"
 	},
 	"supportUsText": {
-		"message": "Нравится FlowMouse? Пожалуйста, поставьте нам 5 звезд в %appStoreInfo% для поддержки!",
+		"message": "Нравится FlowMouse? Поддержите нас, поставив 5 звезд на странице «%appStoreInfo%»!",
 		"description": "Rating text"
 	},
 	"storeNameChrome": {
@@ -112,7 +112,7 @@
 		"description": "Hold the right mouse button and move the mouse to easily perform gestures"
 	},
 	"gestureTriggerButtons": {
-		"message": "Кнопки триггера",
+		"message": "Кнопки запуска",
 		"description": "Gesture trigger buttons setting title"
 	},
 	"gestureTriggerButtonsDesc": {
@@ -128,11 +128,11 @@
 		"description": "Middle mouse button (wheel click)"
 	},
 	"btnSide1Mouse": {
-		"message": "Боковая кнопка (Назад)",
+		"message": "Боковая кнопка (назад)",
 		"description": "Mouse button 4 - the side button typically used for navigating back"
 	},
 	"btnSide2Mouse": {
-		"message": "Боковая кнопка (Вперед)",
+		"message": "Боковая кнопка (вперед)",
 		"description": "Mouse button 5 - the side button typically used for navigating forward"
 	},
 	"btnPenRight": {
@@ -160,7 +160,7 @@
 		"description": "Notice for Edge users about built-in gesture conflict"
 	},
 	"macTextDragNotice": {
-		"message": "Из-за особенностей macOS, при перетаскивании текста сначала выделите текст, затем зажмите левую кнопку внутри выделенной области и сделайте короткую паузу перед перетаскиванием. Иначе функция перетаскивания может не сработать.",
+		"message": "Из-за особенностей macOS при перетаскивании текста сначала выделите текст, затем зажмите левую кнопку внутри выделенной области и сделайте короткую паузу перед перетаскиванием. Иначе функция перетаскивания может не сработать.",
 		"description": "Notice for macOS users about text drag behavior"
 	},
 	"showTrail": {
@@ -192,7 +192,7 @@
 		"description": "Background"
 	},
 	"opacity": {
-		"message": "Прозрачность",
+		"message": "Непрозрачность",
 		"description": "Opacity"
 	},
 	"blur": {
@@ -204,7 +204,7 @@
 		"description": "HUD shadow toggle"
 	},
 	"showSuggestedGestures": {
-		"message": "Подсказки жестов",
+		"message": "Варианты жестов",
 		"description": "Show suggested gestures at bottom of screen"
 	},
 	"userScale": {
@@ -212,7 +212,7 @@
 		"description": "UI scaling setting for FlowMouse's own interface"
 	},
 	"userScaleDesc": {
-		"message": "Изменение масштаба элементов интерфейса FlowMouse (подсказок действий, HUD и т.д.)",
+		"message": "Изменение масштаба элементов интерфейса FlowMouse (подсказок действий, HUD и т. д.)",
 		"description": "Description for the UI scaling setting"
 	},
 	"scale": {
@@ -248,7 +248,7 @@
 		"description": "Placeholder inside the Custom CSS editor textarea"
 	},
 	"customCssEditorInsertSnippet": {
-		"message": "Пример",
+		"message": "Вставить пример",
 		"description": "Button to append an example/starter CSS snippet to the editor"
 	},
 	"customCssEditorRevert": {
@@ -272,7 +272,7 @@
 		"description": "Text"
 	},
 	"scrollAmount": {
-		"message": "Дистанция прокрутки",
+		"message": "Расстояние прокрутки",
 		"description": "Scroll amount"
 	},
 	"scrollAmountDesc": {
@@ -292,7 +292,7 @@
 		"description": "Auto scroll smoothness - uses system if animation enabled, otherwise smooth"
 	},
 	"smoothnessSystem": {
-		"message": "Системная (Быстро)",
+		"message": "Системная (высокая производительность)",
 		"description": "System scroll smoothness"
 	},
 	"smoothnessCustom": {
@@ -312,7 +312,7 @@
 		"description": "Tooltip explaining why the animation duration slider is disabled"
 	},
 	"scrollAccel": {
-		"message": "Множитель непрерывной прокрутки",
+		"message": "Множитель последовательной прокрутки",
 		"description": "Speed multiplier applied when scrolling consecutively"
 	},
 	"scrollAccelOff": {
@@ -348,7 +348,7 @@
 		"description": "Option to suppress drag gesture when dropping onto an input field or editable area"
 	},
 	"dragDropOnInputDesc": {
-		"message": "Не запускать жест при перетаскивании в поля ввода или редактируемие области",
+		"message": "Не запускать жест при перетаскивании в поля ввода или редактируемые области",
 		"description": "Description for drag drop on input option"
 	},
 	"searchEngine": {
@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Пользовательская",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Должен включать протокол (например, https://). Доступные заполнители: %placeholders%. Добавьте :raw, чтобы пропустить URL-кодирование, например: %example%",
@@ -500,11 +500,11 @@
 		"description": "Import confirmation warning"
 	},
 	"importFailed": {
-		"message": "Ошибка импорта: Неверный файл конфигурации",
+		"message": "Ошибка импорта: неверный файл конфигурации",
 		"description": "Import failed message"
 	},
 	"importFailedSyncError": {
-		"message": "Ошибка импорта: Ошибка синхронизации, проверьте статус браузера",
+		"message": "Ошибка импорта: сбой синхронизации, проверьте статус браузера",
 		"description": "Import failed sync error message"
 	},
 	"invalidDomain": {
@@ -516,7 +516,7 @@
 		"description": "Domain already in blacklist"
 	},
 	"about": {
-		"message": "О программе",
+		"message": "О расширении",
 		"description": "About section"
 	},
 	"language": {
@@ -544,51 +544,51 @@
 		"description": "Gesture description for ↓"
 	},
 	"gestureDesc_DR": {
-		"message": "Вниз, затем Вправо",
+		"message": "Вниз, затем вправо",
 		"description": "Gesture description for ↓→"
 	},
 	"gestureDesc_LU": {
-		"message": "Влево, затем Вверх",
+		"message": "Влево, затем вверх",
 		"description": "Gesture description for ←↑"
 	},
 	"gestureDesc_RU": {
-		"message": "Вправо, затем Вверх",
+		"message": "Вправо, затем вверх",
 		"description": "Gesture description for →↑"
 	},
 	"gestureDesc_RD": {
-		"message": "Вправо, затем Вниз",
+		"message": "Вправо, затем вниз",
 		"description": "Gesture description for →↓"
 	},
 	"gestureDesc_UL": {
-		"message": "Вверх, затем Влево",
+		"message": "Вверх, затем влево",
 		"description": "Gesture description for ↑←"
 	},
 	"gestureDesc_UR": {
-		"message": "Вверх, затем Вправо",
+		"message": "Вверх, затем вправо",
 		"description": "Gesture description for ↑→"
 	},
 	"gestureDesc_DL": {
-		"message": "Вниз, затем Влево",
+		"message": "Вниз, затем влево",
 		"description": "Gesture description for ↓←"
 	},
 	"gestureDesc_LD": {
-		"message": "Влево, затем Вниз",
+		"message": "Влево, затем вниз",
 		"description": "Gesture description for ←↓"
 	},
 	"gestureDesc_UD": {
-		"message": "Вверх, затем Вниз",
+		"message": "Вверх, затем вниз",
 		"description": "Gesture description for ↑↓"
 	},
 	"gestureDesc_DU": {
-		"message": "Вниз, затем Вверх",
+		"message": "Вниз, затем вверх",
 		"description": "Gesture description for ↓↑"
 	},
 	"gestureDesc_LR": {
-		"message": "Влево, затем Вправо",
+		"message": "Влево, затем вправо",
 		"description": "Gesture description for ←→"
 	},
 	"gestureDesc_RL": {
-		"message": "Вправо, затем Влево",
+		"message": "Вправо, затем влево",
 		"description": "Gesture description for →←"
 	},
 	"gestureDesc_Any": {
@@ -652,7 +652,7 @@
 		"description": "Close tab"
 	},
 	"closeTabKeepWindow": {
-		"message": "Если это последняя вкладка, сохранить окно открытым",
+		"message": "Если это последняя вкладка, оставлять окно открытым",
 		"description": "Checkbox label for closeTab action config"
 	},
 	"closeTabAfterClose": {
@@ -664,15 +664,19 @@
 		"description": "Option for closeTab afterClose config - let browser decide"
 	},
 	"closeTabAfterCloseLeft": {
-		"message": "Переключить на вкладку слева",
+		"message": "Переключиться на вкладку слева",
 		"description": "Option for closeTab afterClose config - switch to left tab"
 	},
 	"closeTabAfterCloseRight": {
-		"message": "Переключить на вкладку справа",
+		"message": "Переключиться на вкладку справа",
 		"description": "Option for closeTab afterClose config - switch to right tab"
 	},
+	"closeTabAfterClosePrevious": {
+		"message": "Переключиться на предыдущую активную вкладку",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
+	},
 	"switchTabNoWrap": {
-		"message": "Не переключать циклично",
+		"message": "Не переключаться циклично",
 		"description": "Checkbox label for switchLeftTab/switchRightTab action config"
 	},
 	"switchTabMoveTab": {
@@ -704,7 +708,7 @@
 		"description": "Checkbox label for batch close tab actions to skip pinned tabs"
 	},
 	"closeTabsPreserveTab": {
-		"message": "Сохранять вкладки (выгружать содержимое страницы)",
+		"message": "Оставлять вкладки (выгружать содержимое страницы)",
 		"description": "Checkbox label for batch close tab actions to discard tabs instead of closing them"
 	},
 	"actionCloseOtherTabs": {
@@ -724,23 +728,23 @@
 		"description": "Close all tabs"
 	},
 	"actionSwitchLeftTab": {
-		"message": "Переключить на вкладку слева",
+		"message": "Переключиться на вкладку слева",
 		"description": "Switch to left tab"
 	},
 	"actionSwitchRightTab": {
-		"message": "Переключить на вкладку справа",
+		"message": "Переключиться на вкладку справа",
 		"description": "Switch to right tab"
 	},
 	"actionSwitchFirstTab": {
-		"message": "Переключить на первую вкладку",
+		"message": "Переключиться на первую вкладку",
 		"description": "Switch to first tab"
 	},
 	"actionSwitchLastTab": {
-		"message": "Переключить на последнюю вкладку",
+		"message": "Переключиться на последнюю вкладку",
 		"description": "Switch to last tab"
 	},
 	"actionSwitchLastActiveTab": {
-		"message": "Переключиться на последнюю активную вкладку",
+		"message": "Переключиться на предыдущую активную вкладку",
 		"description": "Switch to the most recently active tab"
 	},
 	"actionRefresh": {
@@ -780,7 +784,7 @@
 		"description": "Toggle fullscreen"
 	},
 	"actionToggleMaximize": {
-		"message": "Развернуть/Восстановить окно",
+		"message": "Развернуть/восстановить окно",
 		"description": "Toggle window maximize"
 	},
 	"actionMinimize": {
@@ -832,15 +836,15 @@
 		"description": "Duplicate current tab"
 	},
 	"actionToggleMuteTab": {
-		"message": "Включить/Выключить звук вкладки",
+		"message": "Включить/выключить звук вкладки",
 		"description": "Toggle mute current tab"
 	},
 	"actionToggleMuteAllTabs": {
-		"message": "Включить/Выключить звук всех вкладок",
+		"message": "Включить/выключить звук всех вкладок",
 		"description": "Toggle mute all tabs"
 	},
 	"actionTogglePinTab": {
-		"message": "Закрепить/Открепить текущую вкладку",
+		"message": "Закрепить/открепить текущую вкладку",
 		"description": "Toggle pin current tab"
 	},
 	"actionMoveTabToNewWindow": {
@@ -860,7 +864,7 @@
 		"description": "Enable trail smoothing for gesture visualization"
 	},
 	"distanceThreshold": {
-		"message": "Дистанция обнаружения жеста",
+		"message": "Расстояние обнаружения жеста",
 		"description": "Gesture recognition distance"
 	},
 	"distanceThresholdDesc": {
@@ -868,7 +872,7 @@
 		"description": "Description for gesture recognition distance"
 	},
 	"distanceThresholdNotice": {
-		"message": "Совет: Для лучшего распознавания рекомендуется значение от 15 до 30.",
+		"message": "Совет: для лучшего распознавания рекомендуется значение от 15 до 30.",
 		"description": "Warning when distance threshold is too small or too large"
 	},
 	"gestureTurnTolerance": {
@@ -928,7 +932,7 @@
 		"description": "Gesture recorder full-screen title"
 	},
 	"gestureRecorderDesc": {
-		"message": "Удерживайте кнопку «%button%» и нарисуйте узор жеста",
+		"message": "Зажмите %button% и нарисуйте жест",
 		"description": "Gesture recorder instruction, %button% is replaced with the mouse button name"
 	},
 	"gestureRecorderEsc": {
@@ -944,7 +948,7 @@
 		"description": "Gesture recorder result label"
 	},
 	"gestureRecorderConfirm": {
-		"message": "Подтвердить",
+		"message": "Готово",
 		"description": "Gesture recorder confirm button"
 	},
 	"gestureRecorderRedraw": {
@@ -956,7 +960,7 @@
 		"description": "Gesture recorder message when user draws a banned/existing gesture pattern"
 	},
 	"gestureRecorderAny": {
-		"message": "Добавить жест для несовпадающих шаблонов",
+		"message": "Добавить резервный жест",
 		"description": "Button in the gesture recorder to select the * fallback that matches any unmatched gesture"
 	},
 	"fallbackGestureTip": {
@@ -964,11 +968,11 @@
 		"description": "Tooltip explaining what the * fallback gesture does"
 	},
 	"rightButton": {
-		"message": "Правая кнопка мыши",
+		"message": "правую кнопку мыши",
 		"description": "Right mouse button name"
 	},
 	"leftButton": {
-		"message": "Левая кнопка мыши",
+		"message": "левую кнопку мыши",
 		"description": "Left mouse button name"
 	},
 	"customGesture": {
@@ -1020,7 +1024,7 @@
 		"description": "Action hint in popup"
 	},
 	"popupCommonGestures": {
-		"message": "Обычные жесты",
+		"message": "Частые жесты",
 		"description": "Common gestures"
 	},
 	"popupCurrentSite": {
@@ -1108,7 +1112,7 @@
 		"description": "Privacy statement"
 	},
 	"aboutPrivacyText": {
-		"message": "Это расширение является проектом с открытым исходным кодом, размещенным на GitHub. Мы приветствуем проверки кода и вклад сообщества. Вся обработка данных происходит локально на вашем устройстве. Само расширение не устанавливает сетевых подключений и не имеет бэкенд-серверов, поэтому не собирает и не загружает никаких пользовательских данных на внешние серверы. Ваши настройки шифруются и синхронизируются между вашими устройствами через встроенный сервис синхронизации браузера %browserName%. Этот процесс полностью контролируется браузером и следует вашим настройкам конфиденциальности и синхронизации.",
+		"message": "Это расширение является проектом с открытым исходным кодом, размещенным на GitHub. Мы приветствуем проверки кода и вклад сообщества. Вся обработка данных происходит локально на вашем устройстве. Само расширение не устанавливает сетевых подключений и не имеет бэкенд-серверов, поэтому не собирает и не передает пользовательские данные на внешние серверы. Ваши настройки шифруются и синхронизируются между вашими устройствами через встроенный сервис синхронизации браузера %browserName%. Этот процесс полностью контролируется браузером и следует вашим настройкам конфиденциальности и синхронизации.",
 		"description": "Privacy statement text"
 	},
 	"aboutCredits": {
@@ -1124,7 +1128,7 @@
 		"description": "Features"
 	},
 	"aboutFeature1": {
-		"message": "16 стандартных жестов + Пользовательские жесты",
+		"message": "16 стандартных жестов + пользовательские жесты",
 		"description": "Feature 1"
 	},
 	"aboutFeature2": {
@@ -1132,7 +1136,7 @@
 		"description": "Feature 2"
 	},
 	"aboutFeature3": {
-		"message": "Super Drag текста/картинок/ссылок",
+		"message": "Super Drag текста/изображений/ссылок",
 		"description": "Feature 3"
 	},
 	"aboutFeature4": {
@@ -1184,11 +1188,11 @@
 		"description": "Left of current tab"
 	},
 	"tabPositionFirst": {
-		"message": "Первая вкладка (Слева)",
+		"message": "Первая вкладка (слева)",
 		"description": "First tab (leftmost)"
 	},
 	"tabPositionLast": {
-		"message": "Последняя вкладка (Справа)",
+		"message": "Последняя вкладка (справа)",
 		"description": "Last tab (rightmost)"
 	},
 	"tabPositionCurrent": {
@@ -1200,11 +1204,11 @@
 		"description": "Open in a new browser window"
 	},
 	"newTabActive": {
-		"message": "Открыть на переднем плане",
+		"message": "Открывать на переднем плане",
 		"description": "Open tab in foreground"
 	},
 	"newWindowFocused": {
-		"message": "Открыть на переднем плане",
+		"message": "Сделать окно активным",
 		"description": "Open window in foreground"
 	},
 	"openInIncognito": {
@@ -1232,7 +1236,7 @@
 		"description": "Action column header"
 	},
 	"imageSearchUrl": {
-		"message": "URL поиска картинок (%s = URL картинки)",
+		"message": "URL поиска изображений (%s = URL изображения)",
 		"description": "Image search URL input"
 	},
 	"dragActionNone": {
@@ -1256,7 +1260,7 @@
 		"description": "Open image in new tab"
 	},
 	"dragActionTryOpenLink": {
-		"message": "Попытаться открыть ссылку",
+		"message": "Открыть ссылку (если есть)",
 		"description": "Open the image's link in new tab, if any"
 	},
 	"dragActionCopyLink": {
@@ -1300,11 +1304,11 @@
 		"description": "Auto detect URL checkbox label"
 	},
 	"autoDetectUrlTooltip": {
-		"message": "Если текст имеет формат ссылки, открыть её напрямую вместо поиска",
+		"message": "Если текст имеет формат ссылки, открыть ее напрямую вместо поиска",
 		"description": "Tooltip for the auto detect URL checkbox"
 	},
 	"preferLink": {
-		"message": "Предпочитать ссылку",
+		"message": "Открывать ссылку, если есть",
 		"description": "Prefer link checkbox label"
 	},
 	"customHudName": {
@@ -1312,7 +1316,7 @@
 		"description": "Placeholder for custom action name shown on HUD"
 	},
 	"customHudNameTooltip": {
-		"message": "Пользовательское имя, отображаемое на экране при выполнении жеста",
+		"message": "Пользовательское название, отображаемое на экране при выполнении жеста",
 		"description": "Tooltip for the custom HUD name field"
 	},
 	"actionNoOptions": {
@@ -1376,7 +1380,7 @@
 		"description": "File page title"
 	},
 	"restrictedFileDesc": {
-		"message": "Локальные файлы html, pdf и т. д., открытые через протокол file://. Из-за ограничений безопасности (доступ к файловая системе), расширения здесь не работают.",
+		"message": "Локальные файлы HTML, PDF и т. д., открытые по протоколу file://. Из-за ограничений безопасности (защиты от доступа вредоносных расширений к локальной файловой системе) расширения здесь не работают.",
 		"description": "File page description"
 	},
 	"restrictedViewSource": {
@@ -1424,7 +1428,7 @@
 		"description": "Tutorial completed status"
 	},
 	"tutorialClickToStart": {
-		"message": "Нажмите <span class=\"text-highlight\">правую кнопку мыши</span> чтобы начать",
+		"message": "Нажмите <span class=\"text-highlight\">правую кнопку мыши</span>, чтобы начать",
 		"description": "Tutorial Step 0 instruction"
 	},
 	"tutorialWelcomeTitle": {
@@ -1444,11 +1448,11 @@
 		"description": "Tutorial Step 1 subtitle"
 	},
 	"tutorialStep1InstructionIdle": {
-		"message": "Зажмите <span class=\"text-highlight\">правую кнопку мыши</span>",
+		"message": "<strong>Зажмите</strong> <span class=\"text-highlight\">правую кнопку мыши</span>",
 		"description": "Tutorial Step 1 instruction idle"
 	},
 	"tutorialStep1InstructionStart": {
-		"message": "Зажмите <span class=\"text-highlight\">правую кнопку мыши</span>, чтобы начать",
+		"message": "<strong>Зажмите</strong> <span class=\"text-highlight\">правую кнопку мыши</span>, чтобы начать",
 		"description": "Tutorial first page instruction, before the first press"
 	},
 	"tutorialStep1InstructionPressing": {
@@ -1496,7 +1500,7 @@
 		"description": "Image drag open discovery item"
 	},
 	"tutorialStep3Footer": {
-		"message": "<strong>Больше действий перетаскивания</strong> доступны в настройках",
+		"message": "<strong>Больше действий перетаскивания</strong> и <strong>полная настройка</strong> доступны в настройках",
 		"description": "Footer for step 3 discovery banner"
 	},
 	"tutorialContinue": {
@@ -1532,7 +1536,7 @@
 		"description": "Tutorial Step 4 title"
 	},
 	"tutorialStep4Subtitle": {
-		"message": "Ваши жесты входят в состояние потока.",
+		"message": "Одно движение, и вы в потоке.",
 		"description": "Tutorial Step 4 subtitle"
 	},
 	"tutorialStep4Instruction": {
@@ -1544,7 +1548,7 @@
 		"description": "Tutorial settings link"
 	},
 	"tutorialSettingsHint": {
-		"message": "Множество мощных функций ждут вашего исследования!",
+		"message": "Вас ждет еще множество полезных функций!",
 		"description": "Tutorial settings hint"
 	},
 	"tutorialWrongDirection": {
@@ -1564,7 +1568,7 @@
 		"description": "Permission popup title for bookmarks"
 	},
 	"permissionBookmarksDesc": {
-		"message": "Чтобы добавлять страницы в закладки, FlowMouse нужен доступ к закладкам.",
+		"message": "Для работы с закладками расширению FlowMouse требуется доступ к ним.",
 		"description": "Permission popup description for bookmarks"
 	},
 	"permissionDownloadsTitle": {
@@ -1624,11 +1628,11 @@
 		"description": "Generic permission window title"
 	},
 	"tutorialPinHint": {
-		"message": "Нажмите<span class='icon-ext'></span><b>Расширения</b>, и<span class='icon-pin'></span><b>закрепить</b> FlowMouse для быстрого доступа!",
+		"message": "Нажмите<span class='icon-ext'></span><b>Расширения</b> и<span class='icon-pin'></span><b>закрепите</b> FlowMouse для быстрого доступа!",
 		"description": "Hint to pin the extension in tutorial step 4. Do not add space around icon."
 	},
 	"downloadErrorHotlink": {
-		"message": "Не удалось сохранить изображение. Возможно, на сайте включена защита от хотлинкинга. Щелкните правой кнопкой мыши по изображению и выберите «Сохранить изображение как...»",
+		"message": "Не удалось сохранить изображение. Возможно, на сайте включена защита от прямого скачивания. Щелкните правой кнопкой мыши по изображению и выберите «Сохранить изображение как...»",
 		"description": "Toast message when image download fails due to hotlink protection"
 	},
 	"saveImageLoadError": {
@@ -1640,15 +1644,19 @@
 		"description": "Toast message when image loading times out"
 	},
 	"saveImageSubdirLabel": {
-		"message": "Подкаталог",
+		"message": "Подпапка",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "Из-за ограничений безопасности браузера поддерживаются только подпапки (относительные пути) внутри стандартной папки загрузок браузера. Использование абсолютных путей (например, D:\\Images) невозможно.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "ОК",
 		"description": "Generic OK button"
 	},
 	"buttonConfirm": {
-		"message": "Подтвердить",
+		"message": "Применить",
 		"description": "Generic Confirm button"
 	},
 	"buttonCancel": {
@@ -1716,11 +1724,11 @@
 		"description": "Enable mouse wheel gestures description"
 	},
 	"wheelThreshold": {
-		"message": "Дистанция срабатывания колесика",
+		"message": "Расстояние срабатывания колесика",
 		"description": "Label for the wheel gesture scroll distance threshold"
 	},
 	"wheelThresholdDesc": {
-		"message": "Прокрутка колесиком мыши должна достичь этой дистанции для многократного срабатывания жестов колесиком",
+		"message": "Прокрутка колесиком мыши должна достичь этого расстояния для многократного срабатывания жестов колесиком",
 		"description": "Description for the wheel gesture scroll distance threshold"
 	},
 	"wheelGesture_scrollUpHoldingRight": {
@@ -1744,7 +1752,7 @@
 		"description": "Enable special gestures"
 	},
 	"enableSpecialGesturesDesc": {
-		"message": "Выполняйте действия, щелкая одну кнопку мыши, удерживая другую",
+		"message": "Выполняйте действия, нажимая одну кнопку мыши при удержании другой",
 		"description": "Enable special gestures description"
 	},
 	"specialGesture_leftClickHoldingRight": {
@@ -1780,15 +1788,15 @@
 		"description": "Menu name input placeholder"
 	},
 	"menuItemCount": {
-		"message": "%count% элементов",
+		"message": "пунктов: %count%",
 		"description": "Item count for menus, e.g. '3 items'"
 	},
 	"menuItemCountOne": {
-		"message": "%count% элемент",
+		"message": "пунктов: %count%",
 		"description": "Item count for menus with exactly 1 item"
 	},
 	"addMenuItem": {
-		"message": "Добавить элемент",
+		"message": "Добавить пункт",
 		"description": "Add menu item button"
 	},
 	"addMenuSeparator": {
@@ -1796,7 +1804,7 @@
 		"description": "Add separator to menu button"
 	},
 	"emptyMenuItems": {
-		"message": "Элементы не добавлены. Нажмите «Добавить элемент», чтобы начать.",
+		"message": "Пункты не добавлены. Нажмите «Добавить пункт», чтобы начать.",
 		"description": "Empty menu items message"
 	},
 	"menuNotFound": {
@@ -1808,7 +1816,7 @@
 		"description": "Delete menu confirmation"
 	},
 	"menuItemNumber": {
-		"message": "Элемент %n%",
+		"message": "Пункт %n%",
 		"description": "Menu item number label"
 	},
 	"addChain": {
@@ -1848,7 +1856,7 @@
 		"description": "Chain not found label"
 	},
 	"deleteChainConfirm": {
-		"message": "Удалить цепочку \"%name%\"?",
+		"message": "Удалить цепочку «%name%»?",
 		"description": "Delete chain confirmation"
 	},
 	"stepNumber": {
@@ -1900,11 +1908,11 @@
 		"description": "Label for preset key dropdown in simulate key config"
 	},
 	"simulateKeyPresetLeft": {
-		"message": "← Стрелка влево (Предыдущая страница)",
+		"message": "← Стрелка влево (предыдущая страница)",
 		"description": "Preset: ArrowLeft key"
 	},
 	"simulateKeyPresetRight": {
-		"message": "→ Стрелка вправо (Следующая страница)",
+		"message": "→ Стрелка вправо (следующая страница)",
 		"description": "Preset: ArrowRight key"
 	},
 	"simulateKeyPresetCustom": {
@@ -1924,7 +1932,7 @@
 		"description": "Label for current key display in simulate key config"
 	},
 	"simulateKeyHint": {
-		"message": "Эта функция отправляет события клавиатуры только на текущую страницу, обычно используется для навигации по странице (← назад / → вперед). Она НЕ вызывает сочетания клавиш браузера (например, Ctrl+R не будет обновлять страницу). Кроме того, из-за ограничений структуры веб-сайта смоделированные события могут перехватываться не всеми пользовательскими компонентами или полями ввода.",
+		"message": "Эта функция отправляет события клавиатуры только на текущую страницу и обычно используется для переключения страниц (← предыдущая / → следующая). Она НЕ вызывает сочетания клавиш браузера (например, Ctrl+R не обновит страницу). Кроме того, из-за ограничений веб-фреймворков имитируемые события могут перехватываться не всеми пользовательскими компонентами и полями ввода.",
 		"description": "Hint text for simulate key feature"
 	},
 	"customEventInvalidJson": {
@@ -1932,7 +1940,7 @@
 		"description": "Error message when event detail is not valid JSON"
 	},
 	"customEventIncludeGestureInfo": {
-		"message": "Включить информацию о жестах в %code%",
+		"message": "Включать информацию о жесте в %code%",
 		"description": "Checkbox label for including gesture context in custom event detail. %code% = detail.gesture"
 	},
 	"customEventConfigureBtn": {
@@ -1952,11 +1960,11 @@
 		"description": "Delay duration label"
 	},
 	"chainStepCount": {
-		"message": "Шагов: %count%",
+		"message": "шагов: %count%",
 		"description": "Step count for unnamed chains, e.g. '3 steps'"
 	},
 	"chainStepCountOne": {
-		"message": "Шагов: %count%",
+		"message": "шагов: %count%",
 		"description": "Step count for unnamed chains with exactly 1 step"
 	},
 	"actionZoomIn": {
@@ -1984,19 +1992,19 @@
 		"description": "Temporarily disable all gestures on the current tab until page refresh"
 	},
 	"actionAreaSelect": {
-		"message": "Выбор области",
+		"message": "Выделение области",
 		"description": "Enter area select mode to drag-select links on the page and batch open them"
 	},
 	"areaSelectTitle": {
-		"message": "Выбор области",
+		"message": "Выделение области",
 		"description": "Label for the area select row in the popup"
 	},
 	"areaSelectModifierKey": {
-		"message": "Быстрый выбор области",
+		"message": "Быстрое выделение области",
 		"description": "Label for the modifier key dropdown in area select settings"
 	},
 	"areaSelectModifierKeyDesc": {
-		"message": "Удерживайте клавишу-модификатор, затем нажмите левую кнопку мыши и потяните, чтобы быстро выбрать ссылки на странице для пакетных операций",
+		"message": "Удерживайте клавишу-модификатор, затем нажмите левую кнопку мыши и потяните, чтобы быстро выделить ссылки на странице для пакетных операций",
 		"description": "Description for the modifier key setting"
 	},
 	"areaSelectDisabled": {
@@ -2028,7 +2036,7 @@
 		"description": "Label for the operation interval input"
 	},
 	"areaSelectDelayDesc": {
-		"message": "Задержка между каждым открытием при пакетных операциях (секунды)",
+		"message": "Задержка между открытиями вкладок при пакетных операциях (в секундах)",
 		"description": "Description for the operation interval setting"
 	},
 	"areaSelectAutoAction": {
@@ -2048,7 +2056,7 @@
 		"description": "Gesture config option to override global area select settings"
 	},
 	"areaSelectHint": {
-		"message": "Перетащите, чтобы выбрать ссылки",
+		"message": "Потяните, чтобы выделить ссылки",
 		"description": "Hint text shown in the area select overlay"
 	},
 	"areaSelectOpen": {
@@ -2056,7 +2064,7 @@
 		"description": "Area select: opens all selected links"
 	},
 	"areaSelectOpenCount": {
-		"message": "Открыть %count% ссылок",
+		"message": "Открыть ссылки (%count%)",
 		"description": "Button text in the area select toolbar to batch open selected links"
 	},
 	"areaSelectOpenOne": {
@@ -2068,7 +2076,7 @@
 		"description": "Area select: copies all selected links to clipboard"
 	},
 	"areaSelectCopyCount": {
-		"message": "Копировать %count% ссылок",
+		"message": "Копировать ссылки (%count%)",
 		"description": "Status text in the area select toolbar when auto-copying multiple links"
 	},
 	"areaSelectCopyOne": {
@@ -2080,7 +2088,7 @@
 		"description": "Button text to cancel area select mode"
 	},
 	"areaSelectConfirm": {
-		"message": "Подтвердить",
+		"message": "Продолжить",
 		"description": "Button text to confirm opening many links"
 	},
 	"areaSelectWarnTitle": {
@@ -2088,7 +2096,7 @@
 		"description": "Title of the warning modal when opening many links"
 	},
 	"areaSelectWarnMessage": {
-		"message": "Вы собираетесь открыть %count% ссылок. Это может замедлить работу браузера. Продолжить?",
+		"message": "Будет открыто ссылок: %count%. Это может замедлить работу браузера. Продолжить?",
 		"description": "Body text of the warning modal"
 	},
 	"start": {
@@ -2152,7 +2160,7 @@
 		"description": "Button label to request bookmarks permission"
 	},
 	"ctxMenuSortOrder": {
-		"message": "Сортировать по",
+		"message": "Сортировка",
 		"description": "Label for context menu sort order dropdown"
 	},
 	"ctxMenuSortDefault": {
@@ -2164,27 +2172,27 @@
 		"description": "Sort option: reverse of original API order"
 	},
 	"ctxMenuSortDateAddedAsc": {
-		"message": "Дата добавления (сначала старые)",
+		"message": "По дате добавления (сначала старые)",
 		"description": "Sort option: by date added ascending"
 	},
 	"ctxMenuSortDateAddedDesc": {
-		"message": "Дата добавления (сначала новые)",
+		"message": "По дате добавления (сначала новые)",
 		"description": "Sort option: by date added descending"
 	},
 	"ctxMenuSortNameAsc": {
-		"message": "Имя (по возрастанию)",
+		"message": "По названию (А–Я)",
 		"description": "Sort option: alphabetical ascending"
 	},
 	"ctxMenuSortNameDesc": {
-		"message": "Имя (по убыванию)",
+		"message": "По названию (Я–А)",
 		"description": "Sort option: alphabetical descending"
 	},
 	"ctxMenuSortLastAccessAsc": {
-		"message": "Последний доступ (сначала старые)",
+		"message": "По последнему посещению (сначала старые)",
 		"description": "Sort option: by last access time ascending"
 	},
 	"ctxMenuSortLastAccessDesc": {
-		"message": "Последний доступ (сначала новые)",
+		"message": "По последнему посещению (сначала новые)",
 		"description": "Sort option: by last access time descending"
 	},
 	"ctxMenuMaxItems": {
@@ -2196,7 +2204,7 @@
 		"description": "Placeholder shown when max items is 0 (no limit)"
 	},
 	"ctxMenuScrollToBottom": {
-		"message": "Прокрутить вниз",
+		"message": "Прокручивать в конец",
 		"description": "Checkbox: auto-scroll context menu to the last item when opened"
 	},
 	"ctxMenuWheelNav": {
@@ -2216,7 +2224,7 @@
 		"description": "Time display option: hide time column"
 	},
 	"ctxMenuTimeLastAccess": {
-		"message": "Последний визит",
+		"message": "Последнее посещение",
 		"description": "Time display option: show last access time"
 	},
 	"ctxMenuTimeClosedTime": {

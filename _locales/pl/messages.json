@@ -1,6 +1,6 @@
 {
 	"extName": {
-		"message": "FlowMouse - Gesty Myszy",
+		"message": "FlowMouse - Gesty myszy",
 		"description": "Extension name"
 	},
 	"extNameShort": {
@@ -8,7 +8,7 @@
 		"description": "Short extension name for popup"
 	},
 	"extDescription": {
-		"message": "Rozszerzenie gestów myszy o otwartym kodzie źródłowym, skupiające się na prywatności i płynności działania. Płynne i responsywne gesty, wsparcie dla super przeciągania.",
+		"message": "Otwartoźródłowe rozszerzenie gestów myszy stawiające na prywatność i płynność. Responsywne gesty i obsługa super przeciągania.",
 		"description": "Extension description"
 	},
 	"theme": {
@@ -48,7 +48,7 @@
 		"description": "Privacy note in footer"
 	},
 	"supportUsText": {
-		"message": "Podoba Ci się FlowMouse? Oceń nas na %appStoreInfo% na 5 gwiazdek, aby nas wesprzeć!",
+		"message": "Podoba Ci się FlowMouse? Wesprzyj nas, wystawiając ocenę 5 gwiazdek w serwisie %appStoreInfo%!",
 		"description": "Rating text"
 	},
 	"storeNameChrome": {
@@ -60,7 +60,7 @@
 		"description": "Edge Add-ons name"
 	},
 	"storeNameFirefox": {
-		"message": "Dodatki do Firefox",
+		"message": "Dodatki do Firefoksa",
 		"description": "Firefox Add-ons name"
 	},
 	"feedbackText": {
@@ -192,7 +192,7 @@
 		"description": "Background"
 	},
 	"opacity": {
-		"message": "Przezroczystość",
+		"message": "Nieprzezroczystość",
 		"description": "Opacity"
 	},
 	"blur": {
@@ -204,7 +204,7 @@
 		"description": "HUD shadow toggle"
 	},
 	"showSuggestedGestures": {
-		"message": "Podpowiedzi gestów",
+		"message": "Sugerowane gesty",
 		"description": "Show suggested gestures at bottom of screen"
 	},
 	"userScale": {
@@ -288,11 +288,11 @@
 		"description": "Scroll smoothness description"
 	},
 	"smoothnessAuto": {
-		"message": "Automatycznie",
+		"message": "Automatyczne",
 		"description": "Auto scroll smoothness - uses system if animation enabled, otherwise smooth"
 	},
 	"smoothnessSystem": {
-		"message": "Systemowe (Wysoka wydajność)",
+		"message": "Systemowe (wysoka wydajność)",
 		"description": "System scroll smoothness"
 	},
 	"smoothnessCustom": {
@@ -316,7 +316,7 @@
 		"description": "Speed multiplier applied when scrolling consecutively"
 	},
 	"scrollAccelOff": {
-		"message": "Wyłączone",
+		"message": "Wyłączony",
 		"description": "Scroll acceleration disabled"
 	},
 	"scrollAccelWindow": {
@@ -336,7 +336,7 @@
 		"description": "Drag selected text to search"
 	},
 	"textDragIgnoreInput": {
-		"message": "Wyłącz w polach wprowadzania",
+		"message": "Wyłącz w polach tekstowych",
 		"description": "Option to disable text drag inside input boxes and textareas"
 	},
 	"textDragIgnoreInputDesc": {
@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Niestandardowe",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Musi zawierać protokół (np. https://). Dostępne zmienne: %placeholders%. Dodaj :raw, aby pominąć kodowanie URL, np. %example%",
@@ -516,7 +516,7 @@
 		"description": "Domain already in blacklist"
 	},
 	"about": {
-		"message": "O programie",
+		"message": "O rozszerzeniu",
 		"description": "About section"
 	},
 	"language": {
@@ -632,11 +632,11 @@
 		"description": "Scroll right"
 	},
 	"actionScrollToTop": {
-		"message": "Przewiń na górę",
+		"message": "Przewiń na samą górę",
 		"description": "Scroll to top"
 	},
 	"actionScrollToBottom": {
-		"message": "Przewiń na dół",
+		"message": "Przewiń na sam dół",
 		"description": "Scroll to bottom"
 	},
 	"actionScrollToLeftEdge": {
@@ -660,7 +660,7 @@
 		"description": "Label for closeTab afterClose config"
 	},
 	"closeTabAfterCloseDefault": {
-		"message": "Domyślna przeglądarki",
+		"message": "Domyślne zachowanie przeglądarki",
 		"description": "Option for closeTab afterClose config - let browser decide"
 	},
 	"closeTabAfterCloseLeft": {
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Przełącz na kartę po prawej",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Przełącz na ostatnio aktywną kartę",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Nie przełączaj cyklicznie",
@@ -832,15 +836,15 @@
 		"description": "Duplicate current tab"
 	},
 	"actionToggleMuteTab": {
-		"message": "Wycisz/Anuluj wyciszenie karty",
+		"message": "Wycisz/wyłącz wyciszenie bieżącej karty",
 		"description": "Toggle mute current tab"
 	},
 	"actionToggleMuteAllTabs": {
-		"message": "Wycisz/Anuluj wyciszenie wszystkich kart",
+		"message": "Wycisz/wyłącz wyciszenie wszystkich kart",
 		"description": "Toggle mute all tabs"
 	},
 	"actionTogglePinTab": {
-		"message": "Przypnij/Odepnij bieżącą kartę",
+		"message": "Przypnij/odepnij bieżącą kartę",
 		"description": "Toggle pin current tab"
 	},
 	"actionMoveTabToNewWindow": {
@@ -876,7 +880,7 @@
 		"description": "Turn tolerance for detecting direction changes in long gestures"
 	},
 	"gestureTurnToleranceDesc": {
-		"message": "Wyższe wartości redukują przypadkowe skręty, ale wymagają w celu zmiany kierunku dłuższych ruchów",
+		"message": "Wyższe wartości redukują przypadkowe skręty, ale wymagają dłuższych ruchów, aby zmienić kierunek",
 		"description": "Description for gesture turn tolerance setting"
 	},
 	"advanced": {
@@ -928,7 +932,7 @@
 		"description": "Gesture recorder full-screen title"
 	},
 	"gestureRecorderDesc": {
-		"message": "Przytrzymaj przycisk „%button%” i narysuj wzór gestu",
+		"message": "Przytrzymaj %button% i narysuj wzór gestu",
 		"description": "Gesture recorder instruction, %button% is replaced with the mouse button name"
 	},
 	"gestureRecorderEsc": {
@@ -956,7 +960,7 @@
 		"description": "Gesture recorder message when user draws a banned/existing gesture pattern"
 	},
 	"gestureRecorderAny": {
-		"message": "Dodaj gest wieloznaczny",
+		"message": "Dodaj gest zastępczy",
 		"description": "Button in the gesture recorder to select the * fallback that matches any unmatched gesture"
 	},
 	"fallbackGestureTip": {
@@ -964,11 +968,11 @@
 		"description": "Tooltip explaining what the * fallback gesture does"
 	},
 	"rightButton": {
-		"message": "Prawy przycisk myszy",
+		"message": "prawy przycisk myszy",
 		"description": "Right mouse button name"
 	},
 	"leftButton": {
-		"message": "Lewy przycisk myszy",
+		"message": "lewy przycisk myszy",
 		"description": "Left mouse button name"
 	},
 	"customGesture": {
@@ -1100,7 +1104,7 @@
 		"description": "GitHub link"
 	},
 	"aboutEmail": {
-		"message": "Email",
+		"message": "E-mail",
 		"description": "Email"
 	},
 	"aboutPrivacy": {
@@ -1108,7 +1112,7 @@
 		"description": "Privacy statement"
 	},
 	"aboutPrivacyText": {
-		"message": "To rozszerzenie jest projektem typu open-source, którego kod jest hostowany na GitHub. Wszelkie przetwarzanie danych odbywa się lokalnie na Twoim urządzeniu. Rozszerzenie samo w sobie nie nawiązuje żadnych połączeń sieciowych ani nie posiada serwerów backendowych, więc nie zbiera ani nie przesyła żadnych danych użytkownika na zewnętrzne serwery. Twoje zapisane ustawienia są szyfrowane i synchronizowane między zalogowanymi urządzeniami za pośrednictwem wbudowanej usługi synchronizacji przeglądarki %browserName%. Proces ten jest całkowicie kontrolowany przez przeglądarkę i podlega ustawieniom prywatności i synchronizacji Twojej przeglądarki.",
+		"message": "To rozszerzenie jest projektem open source, którego kod jest hostowany na GitHubie. Wkład w rozwój projektu i przegląd kodu są mile widziane. Wszelkie przetwarzanie danych odbywa się lokalnie na Twoim urządzeniu. Rozszerzenie samo w sobie nie nawiązuje żadnych połączeń sieciowych ani nie posiada serwerów backendowych, więc nie zbiera ani nie przesyła żadnych danych użytkownika na zewnętrzne serwery. Twoje zapisane ustawienia są szyfrowane i synchronizowane między zalogowanymi urządzeniami za pośrednictwem wbudowanej usługi synchronizacji przeglądarki %browserName%. Proces ten jest całkowicie kontrolowany przez przeglądarkę i podlega ustawieniom prywatności i synchronizacji Twojej przeglądarki.",
 		"description": "Privacy statement text"
 	},
 	"aboutCredits": {
@@ -1256,7 +1260,7 @@
 		"description": "Open image in new tab"
 	},
 	"dragActionTryOpenLink": {
-		"message": "Spróbuj otworzyć link",
+		"message": "Otwórz link (jeśli istnieje)",
 		"description": "Open the image's link in new tab, if any"
 	},
 	"dragActionCopyLink": {
@@ -1324,7 +1328,7 @@
 		"description": "Badge shown next to fields that must be filled in (e.g., URL for Open URL)"
 	},
 	"menuNeedRefresh": {
-		"message": "FlowMouse nie załadowany, kliknij aby odświeżyć",
+		"message": "FlowMouse niezaładowany. Kliknij, aby odświeżyć",
 		"description": "Context menu title for pages needing refresh"
 	},
 	"menuRestricted": {
@@ -1392,7 +1396,7 @@
 		"description": "Other restricted pages note"
 	},
 	"popupNeedRefresh": {
-		"message": "Rozszerzenie nie załadowane",
+		"message": "Rozszerzenie niezaładowane",
 		"description": "Popup title when content script not loaded"
 	},
 	"popupNeedRefreshDesc": {
@@ -1424,7 +1428,7 @@
 		"description": "Tutorial completed status"
 	},
 	"tutorialClickToStart": {
-		"message": "Kliknij <span class=\"text-highlight\">Prawy Przycisk Myszy</span>, aby rozpocząć",
+		"message": "Kliknij <span class=\"text-highlight\">prawym przyciskiem myszy</span>, aby rozpocząć",
 		"description": "Tutorial Step 0 instruction"
 	},
 	"tutorialWelcomeTitle": {
@@ -1444,15 +1448,15 @@
 		"description": "Tutorial Step 1 subtitle"
 	},
 	"tutorialStep1InstructionIdle": {
-		"message": "Naciśnij i <strong>Przytrzymaj</strong> <span class=\"text-highlight\">Prawy Przycisk Myszy</span>",
+		"message": "Naciśnij i <strong>przytrzymaj</strong> <span class=\"text-highlight\">prawy przycisk myszy</span>",
 		"description": "Tutorial Step 1 instruction idle"
 	},
 	"tutorialStep1InstructionStart": {
-		"message": "Naciśnij i <strong>Przytrzymaj</strong> <span class=\"text-highlight\">Prawy Przycisk Myszy</span>, aby rozpocząć",
+		"message": "Naciśnij i <strong>przytrzymaj</strong> <span class=\"text-highlight\">prawy przycisk myszy</span>, aby rozpocząć",
 		"description": "Tutorial first page instruction, before the first press"
 	},
 	"tutorialStep1InstructionPressing": {
-		"message": "<strong>Doskonale!</strong> Teraz przeciągnij <strong>%arrow% w Prawo</strong>",
+		"message": "<strong>Doskonale!</strong> Teraz przeciągnij <strong>%arrow% w prawo</strong>",
 		"description": "Tutorial Step 1 instruction pressing"
 	},
 	"tutorialStep1InstructionDragging": {
@@ -1468,7 +1472,7 @@
 		"description": "Tutorial Step 2 title"
 	},
 	"tutorialStep2Subtitle": {
-		"message": "Przytrzymaj <span class=\"text-highlight\">Prawy Przycisk Myszy</span>, aby wykonać gesty",
+		"message": "Przytrzymaj <span class=\"text-highlight\">prawy przycisk myszy</span>, aby wykonać gesty",
 		"description": "Tutorial Step 2 subtitle"
 	},
 	"tutorialStep2Footer": {
@@ -1480,7 +1484,7 @@
 		"description": "Header for step 2 discovery banner"
 	},
 	"tutorialStep3DiscoveryHeader": {
-		"message": "Więcej funkcji Super Przeciągania",
+		"message": "Więcej funkcji super przeciągania",
 		"description": "Header for step 3 discovery banner"
 	},
 	"tutorialStep3TextSearch": {
@@ -1504,11 +1508,11 @@
 		"description": "Tutorial continue button"
 	},
 	"tutorialStep3Title": {
-		"message": "Super Przeciąganie",
+		"message": "Super przeciąganie",
 		"description": "Tutorial Step 3 title"
 	},
 	"tutorialStep3Subtitle": {
-		"message": "Przytrzymaj <span class=\"text-highlight\">Lewy Przycisk Myszy</span> i przeciągnij <span class=\"svg-arrow\">→</span>, aby szybko wykonać akcje",
+		"message": "Przytrzymaj <span class=\"text-highlight\">lewy przycisk myszy</span> i przeciągnij <span class=\"svg-arrow\">→</span>, aby szybko wykonać akcje",
 		"description": "Tutorial Step 3 subtitle"
 	},
 	"tutorialStep3HintTitle": {
@@ -1516,7 +1520,7 @@
 		"description": "Tutorial Step 3 hint title"
 	},
 	"tutorialStep3HintDesc": {
-		"message": "Zaznacz tekst, a następnie użyj <span class=\"text-highlight\">Lewego Przycisku Myszy</span>, aby przeciągnąć <span class=\"svg-arrow\">→</span> i wyszukać",
+		"message": "Zaznacz tekst, a następnie użyj <span class=\"text-highlight\">lewego przycisku myszy</span>, aby przeciągnąć <span class=\"svg-arrow\">→</span> i wyszukać",
 		"description": "Tutorial Step 3 hint description. Note: Must drag to right. Use SVG arrow instead of text for direction."
 	},
 	"tutorialStep3TextBoxLabel": {
@@ -1524,7 +1528,7 @@
 		"description": "Tutorial Step 3 text box label"
 	},
 	"tutorialStep3SelectableText": {
-		"message": "FlowMouse Super Przeciąganie",
+		"message": "FlowMouse super przeciąganie",
 		"description": "Tutorial Step 3 selectable text"
 	},
 	"tutorialStep4Title": {
@@ -1536,7 +1540,7 @@
 		"description": "Tutorial Step 4 subtitle"
 	},
 	"tutorialStep4Instruction": {
-		"message": "Użyj <span class=\"text-highlight\">Super Przeciągania <span class=\"svg-arrow\">→</span></span> na tym linku, aby otworzyć w <span class=\"text-highlight\">Nowej Karcie</span>",
+		"message": "Użyj <span class=\"text-highlight\">super przeciągania <span class=\"svg-arrow\">→</span></span> na tym linku, aby otworzyć w <span class=\"text-highlight\">nowej karcie</span>",
 		"description": "Tutorial Step 4 instruction. Note: Must drag to right. Use SVG arrow instead of text for direction."
 	},
 	"tutorialSettingsLink": {
@@ -1548,7 +1552,7 @@
 		"description": "Tutorial settings hint"
 	},
 	"tutorialWrongDirection": {
-		"message": "Zły kierunek! Przeciągnij %arrow% w Prawo",
+		"message": "Zły kierunek! Przeciągnij %arrow% w prawo",
 		"description": "Tutorial wrong direction error"
 	},
 	"tutorialEarlyRelease": {
@@ -1556,7 +1560,7 @@
 		"description": "Tutorial early release error"
 	},
 	"tutorialDragWrongButton": {
-		"message": "Użyj <span class=\"text-highlight\">Lewego Przycisku Myszy</span>, aby przeciągnąć",
+		"message": "Użyj <span class=\"text-highlight\">lewego przycisku myszy</span>, aby przeciągnąć",
 		"description": "Tutorial drag wrong button error"
 	},
 	"permissionBookmarksTitle": {
@@ -1564,7 +1568,7 @@
 		"description": "Permission popup title for bookmarks"
 	},
 	"permissionBookmarksDesc": {
-		"message": "Aby dodawać strony do zakładek, FlowMouse potrzebuje dostępu do twoich zakładek.",
+		"message": "Aby zarządzać zakładkami, FlowMouse potrzebuje dostępu do Twoich zakładek.",
 		"description": "Permission popup description for bookmarks"
 	},
 	"permissionDownloadsTitle": {
@@ -1588,7 +1592,7 @@
 		"description": "Permission popup title for incognito"
 	},
 	"permissionIncognitoDesc": {
-		"message": "Aby działać w oknach incognito, musisz ręcznie włączyć „Zezwalaj w trybie incognito” dla FlowMouse.",
+		"message": "Aby rozszerzenie działało w oknach incognito, musisz ręcznie włączyć opcję „Zezwalaj w trybie incognito” dla FlowMouse.",
 		"description": "Permission popup description for incognito"
 	},
 	"permissionClipboardReadTitle": {
@@ -1604,11 +1608,11 @@
 		"description": "Button to open extension details page"
 	},
 	"permissionFirefoxIncognitoTitle": {
-		"message": "Działaj w oknach prywatnych",
+		"message": "Uruchamianie w oknach prywatnych",
 		"description": "Permission popup title for Firefox private browsing"
 	},
 	"permissionFirefoxIncognitoDesc": {
-		"message": "Aby działać w oknach prywatnych, musisz ręcznie włączyć „Działaj w oknach prywatnych” dla FlowMouse w Menedżerze dodatków.",
+		"message": "Aby rozszerzenie działało w oknach prywatnych, musisz ręcznie włączyć opcję „Uruchamianie w oknach prywatnych” dla FlowMouse w Menedżerze dodatków.",
 		"description": "Permission popup description for Firefox private browsing"
 	},
 	"grantPermission": {
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "Podkatalog",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "Ze względu na ograniczenia bezpieczeństwa przeglądarki obsługiwane są tylko podkatalogi (ścieżki względne) w domyślnym folderze pobierania przeglądarki. Nie można używać ścieżek bezwzględnych (np. D:\\Images).",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "OK",
@@ -1724,15 +1732,15 @@
 		"description": "Description for the wheel gesture scroll distance threshold"
 	},
 	"wheelGesture_scrollUpHoldingRight": {
-		"message": "Przewiń w górę przytrzymując prawy przycisk",
+		"message": "Przewiń w górę, przytrzymując prawy przycisk",
 		"description": "Wheel gesture: scroll up while holding right button"
 	},
 	"wheelGesture_scrollDownHoldingRight": {
-		"message": "Przewiń w dół przytrzymując prawy przycisk",
+		"message": "Przewiń w dół, przytrzymując prawy przycisk",
 		"description": "Wheel gesture: scroll down while holding right button"
 	},
 	"wheelGesture_wheelClickHoldingRight": {
-		"message": "Kliknij środkowym przyciskiem przytrzymując prawy przycisk",
+		"message": "Kliknij środkowym przyciskiem, przytrzymując prawy przycisk",
 		"description": "Wheel gesture: wheel (middle) click while holding right button"
 	},
 	"specialGestures": {
@@ -1744,7 +1752,7 @@
 		"description": "Enable special gestures"
 	},
 	"enableSpecialGesturesDesc": {
-		"message": "Wykonuj akcje klikając jeden przycisk myszy przytrzymując drugi",
+		"message": "Wykonuj akcje, klikając jeden przycisk myszy podczas przytrzymywania drugiego",
 		"description": "Enable special gestures description"
 	},
 	"specialGesture_leftClickHoldingRight": {
@@ -1780,7 +1788,7 @@
 		"description": "Menu name input placeholder"
 	},
 	"menuItemCount": {
-		"message": "%count% elementów",
+		"message": "liczba elementów: %count%",
 		"description": "Item count for menus, e.g. '3 items'"
 	},
 	"menuItemCountOne": {
@@ -1828,7 +1836,7 @@
 		"description": "Add step button"
 	},
 	"emptyChainSteps": {
-		"message": "Nie dodano żadnych kroków. Kliknij \"Dodaj krok\", aby rozpocząć.",
+		"message": "Nie dodano żadnych kroków. Kliknij „Dodaj krok”, aby rozpocząć.",
 		"description": "Empty chain steps message in expanded body"
 	},
 	"chainStopOnSuccess": {
@@ -1840,7 +1848,7 @@
 		"description": "Short empty chain steps message for summary"
 	},
 	"noChains": {
-		"message": "Nie masz rekonfigurowalnych łańcuchów poleceń. Kliknij \"Dodaj łańcuch\", aby go założyć.",
+		"message": "Brak łańcuchów poleceń. Kliknij „Dodaj łańcuch”, aby utworzyć nowy.",
 		"description": "No chains message"
 	},
 	"chainNotFound": {
@@ -1848,7 +1856,7 @@
 		"description": "Chain not found label"
 	},
 	"deleteChainConfirm": {
-		"message": "Usunąć łańcuch \"%name%\"?",
+		"message": "Usunąć łańcuch „%name%”?",
 		"description": "Delete chain confirmation"
 	},
 	"stepNumber": {
@@ -1876,7 +1884,7 @@
 		"description": "Action to paste clipboard text at the gesture start position"
 	},
 	"pasteClipboardHint": {
-		"message": "Skopiowana zawartość zostanie wklejona do pola wprowadzania w <b>pozycji początkowej gestu</b>.",
+		"message": "Zawartość schowka zostanie wklejona do pola tekstowego w <b>pozycji początkowej gestu</b>.",
 		"description": "Hint shown in action config when paste clipboard is selected. Contains HTML."
 	},
 	"actionPasteContent": {
@@ -1888,7 +1896,7 @@
 		"description": "Label for the text field where the user enters the content to paste"
 	},
 	"pasteContentHint": {
-		"message": "Określony tekst zostanie wstawiony do pola wprowadzania w <b>pozycji początkowej gestu</b>.",
+		"message": "Określony tekst zostanie wstawiony do pola tekstowego w <b>pozycji początkowej gestu</b>.",
 		"description": "Hint shown in action config when paste specified content is selected. Contains HTML."
 	},
 	"pasteContentSensitiveHint": {
@@ -1924,7 +1932,7 @@
 		"description": "Label for current key display in simulate key config"
 	},
 	"simulateKeyHint": {
-		"message": "Ta funkcja wysyła zdarzenia klawiatury tylko do bieżącej strony, zazwyczaj używana do nawigacji po stronie (← poprzednia / → następna). NIE wywoła skrótów przeglądarki (np. Ctrl+R nie odświeży strony). Ponadto ze względu na ograniczenia struktury witryny, symulowane zdarzenia mogą nie zostać przechwycone przez wszystkie niestandardowe komponenty lub pola wprowadzania.",
+		"message": "Ta funkcja wysyła zdarzenia klawiatury tylko do bieżącej strony i jest zwykle używana do nawigacji po stronie (← poprzednia / → następna). NIE wywołuje skrótów przeglądarki (np. Ctrl+R nie odświeży strony). Ponadto ze względu na ograniczenia frameworków stron internetowych symulowane zdarzenia mogą nie zostać przechwycone przez wszystkie niestandardowe komponenty lub pola tekstowe.",
 		"description": "Hint text for simulate key feature"
 	},
 	"customEventInvalidJson": {
@@ -1932,7 +1940,7 @@
 		"description": "Error message when event detail is not valid JSON"
 	},
 	"customEventIncludeGestureInfo": {
-		"message": "Uwzględnij informacje o gestach w %code%",
+		"message": "Uwzględnij informacje o geście w %code%",
 		"description": "Checkbox label for including gesture context in custom event detail. %code% = detail.gesture"
 	},
 	"customEventConfigureBtn": {
@@ -1952,7 +1960,7 @@
 		"description": "Delay duration label"
 	},
 	"chainStepCount": {
-		"message": "%count% kroków",
+		"message": "liczba kroków: %count%",
 		"description": "Step count for unnamed chains, e.g. '3 steps'"
 	},
 	"chainStepCountOne": {
@@ -1996,7 +2004,7 @@
 		"description": "Label for the modifier key dropdown in area select settings"
 	},
 	"areaSelectModifierKeyDesc": {
-		"message": "Przytrzymaj klawisz modyfikujący, a następnie kliknij lewym przyciskiem myszy i przeciągnij, aby szybko zaznaczyć linki na stronie do operacji wsadowych",
+		"message": "Przytrzymaj klawisz modyfikujący, a następnie kliknij lewym przyciskiem myszy i przeciągnij, aby szybko zaznaczyć linki na stronie do operacji zbiorczych",
 		"description": "Description for the modifier key setting"
 	},
 	"areaSelectDisabled": {
@@ -2020,7 +2028,7 @@
 		"description": "Label for the batch operation alert threshold input"
 	},
 	"areaSelectWarnThresholdDesc": {
-		"message": "Pokaż potwierdzenie podczas operacji zbiorczej dla więcej niż tej liczby elementów, 0, aby wyłączyć",
+		"message": "Pokaż potwierdzenie, gdy operacja zbiorcza obejmuje więcej niż podaną liczbę elementów (0 wyłącza)",
 		"description": "Description for the batch operation alert threshold"
 	},
 	"areaSelectDelay": {
@@ -2028,7 +2036,7 @@
 		"description": "Label for the operation interval input"
 	},
 	"areaSelectDelayDesc": {
-		"message": "Opóźnienie między każdym otwarciem w operacjach wsadowych (sekundy)",
+		"message": "Opóźnienie między kolejnymi otwarciami w operacjach zbiorczych (w sekundach)",
 		"description": "Description for the operation interval setting"
 	},
 	"areaSelectAutoAction": {
@@ -2056,7 +2064,7 @@
 		"description": "Area select: opens all selected links"
 	},
 	"areaSelectOpenCount": {
-		"message": "Otwórz %count% linków",
+		"message": "Otwórz linki (%count%)",
 		"description": "Button text in the area select toolbar to batch open selected links"
 	},
 	"areaSelectOpenOne": {
@@ -2068,7 +2076,7 @@
 		"description": "Area select: copies all selected links to clipboard"
 	},
 	"areaSelectCopyCount": {
-		"message": "Kopiuj %count% linków",
+		"message": "Kopiuj linki (%count%)",
 		"description": "Status text in the area select toolbar when auto-copying multiple links"
 	},
 	"areaSelectCopyOne": {
@@ -2088,7 +2096,7 @@
 		"description": "Title of the warning modal when opening many links"
 	},
 	"areaSelectWarnMessage": {
-		"message": "Zamierzasz otworzyć %count% linków. Może to spowolnić przeglądarkę. Kontynuować?",
+		"message": "Liczba linków do otwarcia: %count%. Może to spowolnić przeglądarkę. Kontynuować?",
 		"description": "Body text of the warning modal"
 	},
 	"start": {
@@ -2196,7 +2204,7 @@
 		"description": "Placeholder shown when max items is 0 (no limit)"
 	},
 	"ctxMenuScrollToBottom": {
-		"message": "Przewiń w dół",
+		"message": "Przewiń na sam dół",
 		"description": "Checkbox: auto-scroll context menu to the last item when opened"
 	},
 	"ctxMenuWheelNav": {
@@ -2216,7 +2224,7 @@
 		"description": "Time display option: hide time column"
 	},
 	"ctxMenuTimeLastAccess": {
-		"message": "Ostatni dostęp",
+		"message": "Ostatnie użycie",
 		"description": "Time display option: show last access time"
 	},
 	"ctxMenuTimeClosedTime": {

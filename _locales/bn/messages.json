@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "কাস্টম",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "অবশ্যই প্রোটোকল অন্তর্ভুক্ত করতে হবে (যেমন https://)। উপলব্ধ স্থানধারক: %placeholders%। URL এনকোডিং এড়িয়ে যেতে :raw যোগ করুন, যেমন %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "ডান ট্যাবে যান",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "সর্বশেষ সক্রিয় ট্যাবে যান",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "চক্রাকারে স্যুইচ করবেন না",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "সাবডিরেক্টরি",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "ব্রাউজারের নিরাপত্তা বিধিনিষেধের কারণে, কেবল ব্রাউজারের ডিফল্ট ডাউনলোড ফোল্ডারের ভিতরের সাবডিরেক্টরি (আপেক্ষিক পাথ) সমর্থিত। পরম পাথ (যেমন D:\\Images) ব্যবহার করা যাবে না।",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "ঠিক আছে",

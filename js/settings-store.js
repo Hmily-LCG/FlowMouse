@@ -96,6 +96,7 @@ class SettingsStore {
 
 	async save(patch = {}) {
 		this.#assertLoaded();
+		const prev = { ...this.#current };
 		const now = new Date().toISOString();
 		Object.assign(this.#current, patch, { lastSyncTime: now, lastSyncVersion: chrome.runtime.getManifest().version });
 
@@ -103,6 +104,7 @@ class SettingsStore {
 			await chrome.storage.sync.set(this.#current);
 			return true;
 		} catch (e) {
+			this.#current = prev;
 			console.error('Settings save failed:', e);
 			return false;
 		}

@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Egendefinert",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Må inkludere protokoll (f.eks. https://). Tilgjengelige plassholdere: %placeholders%. Legg til :raw for å hoppe over URL-koding, f.eks. %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Bytt til høyre fane",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Bytt til sist aktive fane",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Ikke bytt syklisk",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "Undermappe",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "På grunn av nettleserens sikkerhetsbegrensninger støttes bare undermapper (relative baner) i nettleserens standard nedlastingsmappe. Absolutte baner (f.eks. D:\\Images) kan ikke brukes.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "OK",

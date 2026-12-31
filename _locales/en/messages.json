@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Custom",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Must include protocol (e.g. https://). Available placeholders: %placeholders%. Append :raw to skip URL encoding, e.g. %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Switch to right tab",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Switch to last active tab",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Do not wrap around",
@@ -1643,6 +1647,10 @@
 		"message": "Subdirectory",
 		"description": "Label for the optional subdirectory input in save image config"
 	},
+	"saveImageSubdirHint": {
+		"message": "Due to browser security restrictions, only subdirectories (relative paths) within the browser's default Downloads folder are supported. Absolute paths (e.g., D:\\Images) cannot be used.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
+	},
 	"buttonOkay": {
 		"message": "OK",
 		"description": "Generic OK button"
@@ -1697,7 +1705,7 @@
 	},
 	"elementActionStartHint": {
 		"message": "Executes on the element at the <b>gesture start position</b>.",
-		"description": "Notice shown in action config for link/image actions"
+		"description": "Notice shown in action config for link/image"
 	},
 	"noResults": {
 		"message": "No results",

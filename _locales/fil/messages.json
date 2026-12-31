@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Custom",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Dapat may kasamang protocol (hal. https://). Mga available na placeholder: %placeholders%. Idagdag ang :raw para lagpasan ang pag-encode ng URL, hal. %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Lumipat sa tab sa kanan",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Lumipat sa huling aktibong tab",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Huwag lumipat nang paikot",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "Subdirectory",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "Dahil sa mga paghihigpit sa seguridad ng browser, mga subdirectory (mga relatibong path) lang sa loob ng default na folder ng Mga Download ng browser ang sinusuportahan. Hindi maaaring gumamit ng mga absolute path (hal. D:\\Images).",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "OK",
