@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "מותאם אישית",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "חובה לכלול פרוטוקול (למשל https://). מצייני מיקום זמינים: %placeholders%. הוסף :raw כדי לדלג על קידוד URL, למשל %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "עבור לכרטיסייה מימין",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "עבור לכרטיסייה הפעילה האחרונה",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "ללא מעבר מחזורי",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "תת-תיקייה",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "בשל מגבלות אבטחה של הדפדפן, נתמכות רק תיקיות משנה (נתיבים יחסיים) בתוך תיקיית ההורדות המוגדרת כברירת מחדל בדפדפן. לא ניתן להשתמש בנתיבים מוחלטים (לדוגמה: D:\\Images).",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "אישור",

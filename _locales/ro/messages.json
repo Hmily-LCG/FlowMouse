@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Personalizat",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Trebuie să includă protocolul (de ex. https://). Substituenți disponibili: %placeholders%. Adăugați :raw pentru a sări peste codificarea URL-ului, de ex. %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Comută la tab-ul din dreapta",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Comută la ultimul tab activ",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Fără comutare ciclică",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "Subdirector",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "Din cauza restricțiilor de securitate ale browserului, sunt acceptate doar subdirectoarele (căi relative) din folderul de descărcări prestabilit al browserului. Nu pot fi utilizate căi absolute (de ex. D:\\Images).",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "OK",

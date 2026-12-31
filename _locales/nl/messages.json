@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Aangepast",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Moet een protocol bevatten (bijv. https://). Beschikbare tijdelijke aanduidingen: %placeholders%. Voeg :raw toe om URL-codering over te slaan, bijv. %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Wissel naar rechter tabblad",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Wissel naar laatst actieve tabblad",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Niet cyclisch schakelen",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "Submap",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "Vanwege beveiligingsbeperkingen van de browser worden alleen submappen (relatieve paden) binnen de standaard downloadmap van de browser ondersteund. Absolute paden (bijv. D:\\Images) kunnen niet worden gebruikt.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "OK",

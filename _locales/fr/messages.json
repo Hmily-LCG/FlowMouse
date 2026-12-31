@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Personnalisé",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Doit inclure le protocole (ex. https://). Espaces réservés disponibles : %placeholders%. Ajoutez :raw pour ignorer l'encodage de l'URL, ex. %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Passer à l'onglet de droite",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Passer au dernier onglet actif",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Pas de défilement cyclique",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "Sous-dossier",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "En raison des restrictions de sécurité du navigateur, seuls les sous-dossiers (chemins relatifs) situés dans le dossier Téléchargements par défaut du navigateur sont pris en charge. Les chemins absolus (ex. : D:\\Images) ne peuvent pas être utilisés.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "OK",

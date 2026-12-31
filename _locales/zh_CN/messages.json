@@ -292,7 +292,7 @@
 		"description": "Auto scroll smoothness - uses system if animation enabled, otherwise smooth"
 	},
 	"smoothnessSystem": {
-		"message": "系统 (高性能)",
+		"message": "系统（高性能）",
 		"description": "System scroll smoothness"
 	},
 	"smoothnessCustom": {
@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "自定义",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "需包含协议（如 https://）。可用占位符：%placeholders%。追加 :raw 可跳过 URL 编码，如：%example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "切换到右侧标签页",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "切换到上一个活动标签页",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "不循环切换",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "子目录",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "受浏览器安全限制，仅支持在「浏览器默认下载目录」下设置子目录（相对路径），无法指定盘符或绝对路径（如 D:\\Images）。",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "确定",

@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Προσαρμοσμένη",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Πρέπει να περιλαμβάνει πρωτόκολλο (π.χ. https://). Διαθέσιμα σύμβολα κράτησης θέσης: %placeholders%. Προσθέστε :raw για να παραλείψετε την κωδικοποίηση URL, π.χ. %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Μετάβαση στη δεξιά καρτέλα",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Μετάβαση στην τελευταία ενεργή καρτέλα",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Όχι κυκλική εναλλαγή",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "Υποκατάλογος",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "Λόγω περιορισμών ασφαλείας του προγράμματος περιήγησης, υποστηρίζονται μόνο υποφάκελοι (σχετικές διαδρομές) μέσα στον προεπιλεγμένο φάκελο λήψεων του προγράμματος περιήγησης. Δεν μπορούν να χρησιμοποιηθούν απόλυτες διαδρομές (π.χ. D:\\Images).",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "Εντάξει",

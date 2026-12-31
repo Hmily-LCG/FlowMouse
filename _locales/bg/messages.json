@@ -8,7 +8,7 @@
 		"description": "Short extension name for popup"
 	},
 	"extDescription": {
-		"message": "Разширение за жестове с мишката с отворен код, фокусирано върху поверителността и плавността. Плавни жестове, поддръжка на Супер влачене.",
+		"message": "Разширение с отворен код за жестове с мишката, фокусирано върху поверителността и плавността. Отзивчиви жестове и Супер плъзгане.",
 		"description": "Extension description"
 	},
 	"theme": {
@@ -24,7 +24,7 @@
 		"description": "Light theme"
 	},
 	"themeAuto": {
-		"message": "Следвай системата",
+		"message": "Според системата",
 		"description": "Auto theme - follow system"
 	},
 	"syncStatus": {
@@ -44,11 +44,11 @@
 		"description": "Author"
 	},
 	"privacyNote": {
-		"message": " Изцяло локално, няма достъп до мрежата освен за синхронизация, не събира данни.",
+		"message": " Работи локално, без мрежов достъп освен за синхронизация, без събиране на данни",
 		"description": "Privacy note in footer"
 	},
 	"supportUsText": {
-		"message": "Харесвате FlowMouse? Моля, дайте ни 5-звездна оценка в %appStoreInfo%, това ни мотивира да продължим!",
+		"message": "Харесвате FlowMouse? Моля, подкрепете ни с 5-звездна оценка на страницата „%appStoreInfo%“!",
 		"description": "Rating text"
 	},
 	"storeNameChrome": {
@@ -140,7 +140,7 @@
 		"description": "The secondary (right-click) button on a stylus / digital pen"
 	},
 	"triggerButtonDriverWarning": {
-		"message": "Някои бутони за задействане може да не работят правилно в зависимост от вашия хардуер или настройките на драйвера. Например, мишките Logitech може да изискват деактивиране на \"Хоризонтално превъртане\" в драйвера, за да се използват страничните бутони за жестове.",
+		"message": "Някои бутони за задействане може да не работят правилно в зависимост от вашия хардуер или настройките на драйвера. Например, мишките Logitech може да изискват деактивиране на „Хоризонтално превъртане“ в драйвера, за да се използват страничните бутони за жестове.",
 		"description": "Warning shown when side buttons or stylus right button is enabled as a gesture trigger"
 	},
 	"macLinuxContextMenuNotice": {
@@ -160,7 +160,7 @@
 		"description": "Notice for Edge users about built-in gesture conflict"
 	},
 	"macTextDragNotice": {
-		"message": "Поради особеностите на macOS, при влачене на текст първо маркирайте текста, след това натиснете и задръжте левия бутон в маркираната област за кратко, преди да го плъзнете. В противен случай функцията за влачене може да не се задейства.",
+		"message": "Поради особеностите на macOS, при плъзгане на текст първо маркирайте текста, след това натиснете и задръжте левия бутон в маркираната област за кратко, преди да го плъзнете. В противен случай функцията за плъзгане може да не се задейства.",
 		"description": "Notice for macOS users about text drag behavior"
 	},
 	"showTrail": {
@@ -172,7 +172,7 @@
 		"description": "Show trail line when performing gestures"
 	},
 	"showHint": {
-		"message": "Показване на подсказка за действие",
+		"message": "Показване на индикатор за действие",
 		"description": "Show action hint"
 	},
 	"showHintDesc": {
@@ -192,11 +192,11 @@
 		"description": "Background"
 	},
 	"opacity": {
-		"message": "Прозрачност",
+		"message": "Непрозрачност",
 		"description": "Opacity"
 	},
 	"blur": {
-		"message": "Размиване",
+		"message": "Замъгляване",
 		"description": "Blur radius"
 	},
 	"hudShadow": {
@@ -204,7 +204,7 @@
 		"description": "HUD shadow toggle"
 	},
 	"showSuggestedGestures": {
-		"message": "Подсказки за жестове",
+		"message": "Предложения за жестове",
 		"description": "Show suggested gestures at bottom of screen"
 	},
 	"userScale": {
@@ -212,7 +212,7 @@
 		"description": "UI scaling setting for FlowMouse's own interface"
 	},
 	"userScaleDesc": {
-		"message": "Мащабиране на елементите на интерфейса на FlowMouse, като подсказки за действие и HUD",
+		"message": "Мащабиране на елементите на интерфейса на FlowMouse, като индикатора за действие и HUD",
 		"description": "Description for the UI scaling setting"
 	},
 	"scale": {
@@ -292,11 +292,11 @@
 		"description": "Auto scroll smoothness - uses system if animation enabled, otherwise smooth"
 	},
 	"smoothnessSystem": {
-		"message": "Системна (висока производителност)",
+		"message": "Системно (висока производителност)",
 		"description": "System scroll smoothness"
 	},
 	"smoothnessCustom": {
-		"message": "Плавна",
+		"message": "Плавно",
 		"description": "Custom smooth scrolling"
 	},
 	"smoothnessNone": {
@@ -340,7 +340,7 @@
 		"description": "Option to disable text drag inside input boxes and textareas"
 	},
 	"textDragIgnoreInputDesc": {
-		"message": "Не задействайте плъзгане на текст в редактируеми области като полета за въвеждане и текстови редактори",
+		"message": "Да не се задейства плъзгане на текст в редактируеми области като полета за въвеждане и текстови редактори",
 		"description": "Description for text drag ignore input option"
 	},
 	"dragDropOnInput": {
@@ -348,7 +348,7 @@
 		"description": "Option to suppress drag gesture when dropping onto an input field or editable area"
 	},
 	"dragDropOnInputDesc": {
-		"message": "Не задействай жест при пускане в полета за въвеждане или редактируеми области",
+		"message": "Да не се задейства жест при пускане върху полета за въвеждане или редактируеми области",
 		"description": "Description for drag drop on input option"
 	},
 	"searchEngine": {
@@ -357,10 +357,10 @@
 	},
 	"custom": {
 		"message": "Персонализирано",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
-		"message": "Трябва да включва протокол (напр. https://). Налични контейнери: %placeholders%. Добавете :raw, за да пропуснете URL кодирането, напр. %example%",
+		"message": "Трябва да включва протокол (напр. https://). Налични заместители: %placeholders%. Добавете :raw, за да пропуснете URL кодирането, напр. %example%",
 		"description": "Hint for open custom URL action, %placeholders% and %example% are replaced with code elements"
 	},
 	"urlPlaceholderText": {
@@ -456,7 +456,7 @@
 		"description": "Data management section"
 	},
 	"export": {
-		"message": "Експортиране на настройките",
+		"message": "Експортиране",
 		"description": "Export settings"
 	},
 	"import": {
@@ -464,7 +464,7 @@
 		"description": "Import settings"
 	},
 	"reset": {
-		"message": "Нулиране на настройките",
+		"message": "Нулиране",
 		"description": "Reset to default"
 	},
 	"duplicate": {
@@ -480,11 +480,11 @@
 		"description": "Save failure message"
 	},
 	"resetConfirm": {
-		"message": "Сигурни ли сте, че искате да нулирате всички настройки по подразбиране?",
+		"message": "Сигурни ли сте, че искате да нулирате всички настройки до стойностите по подразбиране?",
 		"description": "Reset confirmation"
 	},
 	"resetDone": {
-		"message": "Настройките са нулирани по подразбиране",
+		"message": "Настройките са нулирани до стойностите по подразбиране",
 		"description": "Reset done message"
 	},
 	"exportDone": {
@@ -504,7 +504,7 @@
 		"description": "Import failed message"
 	},
 	"importFailedSyncError": {
-		"message": "Неуспешен импорт: Грешка при синхронизирането, моля, проверете състоянието на браузъра",
+		"message": "Неуспешно импортиране: Грешка при синхронизирането, моля, проверете състоянието на браузъра",
 		"description": "Import failed sync error message"
 	},
 	"invalidDomain": {
@@ -516,7 +516,7 @@
 		"description": "Domain already in blacklist"
 	},
 	"about": {
-		"message": "За програмата",
+		"message": "Относно",
 		"description": "About section"
 	},
 	"language": {
@@ -524,7 +524,7 @@
 		"description": "Language"
 	},
 	"languageAuto": {
-		"message": "Следвай системата",
+		"message": "Според системата",
 		"description": "Follow system language"
 	},
 	"gestureDesc_L": {
@@ -544,55 +544,55 @@
 		"description": "Gesture description for ↓"
 	},
 	"gestureDesc_DR": {
-		"message": "Надолу после надясно",
+		"message": "Надолу, после надясно",
 		"description": "Gesture description for ↓→"
 	},
 	"gestureDesc_LU": {
-		"message": "Наляво после нагоре",
+		"message": "Наляво, после нагоре",
 		"description": "Gesture description for ←↑"
 	},
 	"gestureDesc_RU": {
-		"message": "Надясно после нагоре",
+		"message": "Надясно, после нагоре",
 		"description": "Gesture description for →↑"
 	},
 	"gestureDesc_RD": {
-		"message": "Надясно после надолу",
+		"message": "Надясно, после надолу",
 		"description": "Gesture description for →↓"
 	},
 	"gestureDesc_UL": {
-		"message": "Нагоре после наляво",
+		"message": "Нагоре, после наляво",
 		"description": "Gesture description for ↑←"
 	},
 	"gestureDesc_UR": {
-		"message": "Нагоре после надясно",
+		"message": "Нагоре, после надясно",
 		"description": "Gesture description for ↑→"
 	},
 	"gestureDesc_DL": {
-		"message": "Надолу после наляво",
+		"message": "Надолу, после наляво",
 		"description": "Gesture description for ↓←"
 	},
 	"gestureDesc_LD": {
-		"message": "Наляво после надолу",
+		"message": "Наляво, после надолу",
 		"description": "Gesture description for ←↓"
 	},
 	"gestureDesc_UD": {
-		"message": "Нагоре после надолу",
+		"message": "Нагоре, после надолу",
 		"description": "Gesture description for ↑↓"
 	},
 	"gestureDesc_DU": {
-		"message": "Надолу после нагоре",
+		"message": "Надолу, после нагоре",
 		"description": "Gesture description for ↓↑"
 	},
 	"gestureDesc_LR": {
-		"message": "Наляво после надясно",
+		"message": "Наляво, после надясно",
 		"description": "Gesture description for ←→"
 	},
 	"gestureDesc_RL": {
-		"message": "Надясно после наляво",
+		"message": "Надясно, после наляво",
 		"description": "Gesture description for →←"
 	},
 	"gestureDesc_Any": {
-		"message": "Всяко",
+		"message": "Всеки",
 		"description": "Description for the * fallback gesture that matches any unmatched pattern"
 	},
 	"actionNone": {
@@ -648,11 +648,11 @@
 		"description": "Scroll to the rightmost position"
 	},
 	"actionCloseTab": {
-		"message": "Затвори раздела",
+		"message": "Затваряне на раздела",
 		"description": "Close tab"
 	},
 	"closeTabKeepWindow": {
-		"message": "Ако това е последният раздел, запази прозореца отворен",
+		"message": "Ако това е последният раздел, оставяне на прозореца отворен",
 		"description": "Checkbox label for closeTab action config"
 	},
 	"closeTabAfterClose": {
@@ -671,12 +671,16 @@
 		"message": "Превключване към десен раздел",
 		"description": "Option for closeTab afterClose config - switch to right tab"
 	},
+	"closeTabAfterClosePrevious": {
+		"message": "Превключване към последния активен раздел",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
+	},
 	"switchTabNoWrap": {
 		"message": "Без циклично превключване",
 		"description": "Checkbox label for switchLeftTab/switchRightTab action config"
 	},
 	"switchTabMoveTab": {
-		"message": "Премести текущия раздел",
+		"message": "Преместване на текущия раздел",
 		"description": "Checkbox label for switchLeftTab/switchRightTab/switchFirstTab/switchLastTab action config"
 	},
 	"refreshHardReload": {
@@ -684,15 +688,15 @@
 		"description": "Checkbox label for refresh hard reload option"
 	},
 	"actionCloseBrowser": {
-		"message": "Затвори браузъра",
+		"message": "Затваряне на браузъра",
 		"description": "Close browser"
 	},
 	"actionCloseWindow": {
-		"message": "Затвори прозореца",
+		"message": "Затваряне на прозореца",
 		"description": "Close current window"
 	},
 	"actionRestoreTab": {
-		"message": "Възстанови затворения раздел",
+		"message": "Възстановяване на затворен раздел",
 		"description": "Restore closed tab"
 	},
 	"actionNewTab": {
@@ -700,7 +704,7 @@
 		"description": "New tab"
 	},
 	"closeTabsSkipPinned": {
-		"message": "Не затваряйте фиксирани раздели",
+		"message": "Без затваряне на фиксирани раздели",
 		"description": "Checkbox label for batch close tab actions to skip pinned tabs"
 	},
 	"closeTabsPreserveTab": {
@@ -708,15 +712,15 @@
 		"description": "Checkbox label for batch close tab actions to discard tabs instead of closing them"
 	},
 	"actionCloseOtherTabs": {
-		"message": "Затваряне на други раздели",
+		"message": "Затваряне на другите раздели",
 		"description": "Close other tabs"
 	},
 	"actionCloseLeftTabs": {
-		"message": "Затваряне на раздели вляво",
+		"message": "Затваряне на разделите вляво",
 		"description": "Close tabs to the left"
 	},
 	"actionCloseRightTabs": {
-		"message": "Затваряне на раздели вдясно",
+		"message": "Затваряне на разделите вдясно",
 		"description": "Close tabs to the right"
 	},
 	"actionCloseAllTabs": {
@@ -744,7 +748,7 @@
 		"description": "Switch to the most recently active tab"
 	},
 	"actionRefresh": {
-		"message": "Опресни текущия раздел",
+		"message": "Опресняване на текущия раздел",
 		"description": "Refresh current tab"
 	},
 	"actionRefreshAllTabs": {
@@ -756,11 +760,11 @@
 		"description": "Reload only the frame (iframe) where the gesture was performed"
 	},
 	"actionStopLoading": {
-		"message": "Спри зареждането",
+		"message": "Спиране на зареждането",
 		"description": "Stop loading"
 	},
 	"actionStopAllLoading": {
-		"message": "Спри зареждането на всички раздели",
+		"message": "Спиране на зареждането на всички раздели",
 		"description": "Stop loading all tabs in the current window"
 	},
 	"actionNewWindow": {
@@ -768,23 +772,23 @@
 		"description": "New window"
 	},
 	"actionNewIncognito": {
-		"message": "Нов инкогнито прозорец",
+		"message": "Нов прозорец в режим „инкогнито“",
 		"description": "New incognito window"
 	},
 	"actionAddToBookmarks": {
-		"message": "Добави към отметките",
+		"message": "Добавяне към отметките",
 		"description": "Add to bookmarks"
 	},
 	"actionToggleFullscreen": {
-		"message": "Превключи на цял екран",
+		"message": "Превключване на цял екран",
 		"description": "Toggle fullscreen"
 	},
 	"actionToggleMaximize": {
-		"message": "Максимизирай/възстанови прозореца",
+		"message": "Максимизиране/възстановяване на прозореца",
 		"description": "Toggle window maximize"
 	},
 	"actionMinimize": {
-		"message": "Минимизирай прозореца",
+		"message": "Минимизиране на прозореца",
 		"description": "Minimize window"
 	},
 	"actionOpenCustomUrl": {
@@ -792,11 +796,11 @@
 		"description": "Open custom URL"
 	},
 	"actionCopyUrl": {
-		"message": "Копирай адреса на страницата",
+		"message": "Копиране на текущия URL адрес",
 		"description": "Copy current URL"
 	},
 	"actionCopyTitle": {
-		"message": "Копирай заглавието на страницата",
+		"message": "Копиране на заглавието на страницата",
 		"description": "Copy page title"
 	},
 	"actionCopyTitleAndUrl": {
@@ -804,19 +808,19 @@
 		"description": "Copy page title and URL"
 	},
 	"actionOpenDownloads": {
-		"message": "Отвори изтеглянията",
+		"message": "Отваряне на изтеглянията",
 		"description": "Open downloads page"
 	},
 	"actionOpenHistory": {
-		"message": "Отвори историята",
+		"message": "Отваряне на историята",
 		"description": "Open history page"
 	},
 	"actionOpenExtensions": {
-		"message": "Отвори разширенията",
+		"message": "Отваряне на разширенията",
 		"description": "Open extensions page"
 	},
 	"actionOpenOptions": {
-		"message": "Отвори настройките на FlowMouse",
+		"message": "Отваряне на настройките на FlowMouse",
 		"description": "Open the FlowMouse settings page"
 	},
 	"actionSaveAsMhtml": {
@@ -824,23 +828,23 @@
 		"description": "Save current page as MHTML file"
 	},
 	"actionPrintPage": {
-		"message": "Разпечатай страницата",
+		"message": "Отпечатване на страницата",
 		"description": "Print page"
 	},
 	"actionDuplicateTab": {
-		"message": "Дублирайте раздела",
+		"message": "Дублиране на раздела",
 		"description": "Duplicate current tab"
 	},
 	"actionToggleMuteTab": {
-		"message": "Заглуши/включи звука в раздела",
+		"message": "Заглушаване/включване на звука в текущия раздел",
 		"description": "Toggle mute current tab"
 	},
 	"actionToggleMuteAllTabs": {
-		"message": "Заглуши/включи звука във всички раздели",
+		"message": "Заглушаване/включване на звука във всички раздели",
 		"description": "Toggle mute all tabs"
 	},
 	"actionTogglePinTab": {
-		"message": "Фиксирай/Откачи текущия раздел",
+		"message": "Фиксиране/освобождаване на текущия раздел",
 		"description": "Toggle pin current tab"
 	},
 	"actionMoveTabToNewWindow": {
@@ -868,11 +872,11 @@
 		"description": "Description for gesture recognition distance"
 	},
 	"distanceThresholdNotice": {
-		"message": "Съвет: Препоръчва се стойност между 15-30 за най-добро разпознаване.",
+		"message": "Съвет: Препоръчва се стойност между 15 и 30 за най-добро разпознаване.",
 		"description": "Warning when distance threshold is too small or too large"
 	},
 	"gestureTurnTolerance": {
-		"message": "Допуск за завой на жеста",
+		"message": "Толеранс при завой на жеста",
 		"description": "Turn tolerance for detecting direction changes in long gestures"
 	},
 	"gestureTurnToleranceDesc": {
@@ -880,7 +884,7 @@
 		"description": "Description for gesture turn tolerance setting"
 	},
 	"advanced": {
-		"message": "Покажи разширени настройки",
+		"message": "Показване на разширени настройки",
 		"description": "Short label for per-section advanced toggle"
 	},
 	"otherSettings": {
@@ -904,7 +908,7 @@
 		"description": "URL format error message"
 	},
 	"resetToDefault": {
-		"message": "Нулиране по подразбиране",
+		"message": "Нулиране до стойностите по подразбиране",
 		"description": "Reset gesture to default action"
 	},
 	"resetToDefaultConfirm": {
@@ -928,7 +932,7 @@
 		"description": "Gesture recorder full-screen title"
 	},
 	"gestureRecorderDesc": {
-		"message": "Задръжте бутона „%button%“ и нарисувайте жест",
+		"message": "Задръжте %button% и нарисувайте жест",
 		"description": "Gesture recorder instruction, %button% is replaced with the mouse button name"
 	},
 	"gestureRecorderEsc": {
@@ -956,7 +960,7 @@
 		"description": "Gesture recorder message when user draws a banned/existing gesture pattern"
 	},
 	"gestureRecorderAny": {
-		"message": "Добави жест за неразпознати шаблони",
+		"message": "Добавяне на жест за неразпознати шаблони",
 		"description": "Button in the gesture recorder to select the * fallback that matches any unmatched gesture"
 	},
 	"fallbackGestureTip": {
@@ -964,11 +968,11 @@
 		"description": "Tooltip explaining what the * fallback gesture does"
 	},
 	"rightButton": {
-		"message": "Десен бутон на мишката",
+		"message": "десния бутон на мишката",
 		"description": "Right mouse button name"
 	},
 	"leftButton": {
-		"message": "Ляв бутон на мишката",
+		"message": "левия бутон на мишката",
 		"description": "Left mouse button name"
 	},
 	"customGesture": {
@@ -1016,7 +1020,7 @@
 		"description": "Gesture trail in popup"
 	},
 	"popupHint": {
-		"message": "Подсказка за действие",
+		"message": "Индикатор за действие",
 		"description": "Action hint in popup"
 	},
 	"popupCommonGestures": {
@@ -1064,11 +1068,11 @@
 		"description": "Scroll down - short"
 	},
 	"popupClose": {
-		"message": "Затвори",
+		"message": "Затваряне",
 		"description": "Close Tab - short"
 	},
 	"popupRestore": {
-		"message": "Възстанови",
+		"message": "Възстановяване",
 		"description": "Restore Tab - short"
 	},
 	"popupSwitchLeftTab": {
@@ -1144,7 +1148,7 @@
 		"description": "Feature 5"
 	},
 	"aboutFeature6": {
-		"message": "Работи локално, няма мрежа освен за синхронизация",
+		"message": "Работи локално, без мрежов достъп освен за синхронизация",
 		"description": "Feature 6"
 	},
 	"tutorial": {
@@ -1156,7 +1160,7 @@
 		"description": "Learn more link"
 	},
 	"badgeNoNetwork": {
-		"message": "Няма мрежа освен за синхронизация",
+		"message": "Без мрежов достъп освен за синхронизация",
 		"description": "No network privacy badge"
 	},
 	"badgeNoData": {
@@ -1184,15 +1188,15 @@
 		"description": "Left of current tab"
 	},
 	"tabPositionFirst": {
-		"message": "Първия раздел",
+		"message": "Първи раздел (най-вляво)",
 		"description": "First tab (leftmost)"
 	},
 	"tabPositionLast": {
-		"message": "Последния раздел",
+		"message": "Последен раздел (най-вдясно)",
 		"description": "Last tab (rightmost)"
 	},
 	"tabPositionCurrent": {
-		"message": "Текущия раздел",
+		"message": "Текущ раздел",
 		"description": "Open in current tab"
 	},
 	"tabPositionNewWindow": {
@@ -1256,7 +1260,7 @@
 		"description": "Open image in new tab"
 	},
 	"dragActionTryOpenLink": {
-		"message": "Опит за отваряне на връзка",
+		"message": "Отваряне на връзката (ако има)",
 		"description": "Open the image's link in new tab, if any"
 	},
 	"dragActionCopyLink": {
@@ -1272,15 +1276,15 @@
 		"description": "Copy link text and URL"
 	},
 	"dragActionBookmarkLink": {
-		"message": "Добави връзката към отметките",
+		"message": "Добавяне на връзката към отметките",
 		"description": "Add dragged link to bookmarks"
 	},
 	"dragActionSaveImage": {
-		"message": "Запази изображението",
+		"message": "Запазване на изображението",
 		"description": "Save image"
 	},
 	"dragActionCopyImage": {
-		"message": "Копирай изображението",
+		"message": "Копиране на изображението",
 		"description": "Copy image"
 	},
 	"dragActionCopyImageUrl": {
@@ -1336,7 +1340,7 @@
 		"description": "Setting title for restricted page notice"
 	},
 	"showRestrictedNoticeDesc": {
-		"message": "Показване на подсказка в контекстното меню на страници, където жестовете не могат да се използват",
+		"message": "Показване на известие в контекстното меню на страници, където жестовете не могат да се използват",
 		"description": "Setting description for restricted page notice"
 	},
 	"restrictedPagesDetailsTitle": {
@@ -1376,7 +1380,7 @@
 		"description": "File page title"
 	},
 	"restrictedFileDesc": {
-		"message": "Локални html, pdf и др. файлове, отворени чрез file:// протокол, поради ограничения за сигурност (за предотвратяване на достъпа на злонамерени разширения до локалната файлова система), разширенията не могат да работят на такива страници.",
+		"message": "Локални HTML, PDF и други файлове, отворени чрез протокола file://. Поради ограничения за сигурност (за да се предотврати достъпът на злонамерени разширения до локалната файлова система) разширенията не могат да работят на такива страници.",
 		"description": "File page description"
 	},
 	"restrictedViewSource": {
@@ -1424,7 +1428,7 @@
 		"description": "Tutorial completed status"
 	},
 	"tutorialClickToStart": {
-		"message": "Щракнете <span class=\"text-highlight\">десен бутон на мишката</span> за начало",
+		"message": "Щракнете с <span class=\"text-highlight\">десния бутон на мишката</span>, за да започнете",
 		"description": "Tutorial Step 0 instruction"
 	},
 	"tutorialWelcomeTitle": {
@@ -1444,11 +1448,11 @@
 		"description": "Tutorial Step 1 subtitle"
 	},
 	"tutorialStep1InstructionIdle": {
-		"message": "Моля, натиснете и задръжте <span class=\"text-highlight\">десен бутон на мишката</span>",
+		"message": "Моля, натиснете и <strong>задръжте</strong> <span class=\"text-highlight\">десния бутон на мишката</span>",
 		"description": "Tutorial Step 1 instruction idle"
 	},
 	"tutorialStep1InstructionStart": {
-		"message": "Моля, натиснете и задръжте <span class=\"text-highlight\">десен бутон на мишката</span>, за да започнете",
+		"message": "Моля, натиснете и <strong>задръжте</strong> <span class=\"text-highlight\">десния бутон на мишката</span>, за да започнете",
 		"description": "Tutorial first page instruction, before the first press"
 	},
 	"tutorialStep1InstructionPressing": {
@@ -1468,7 +1472,7 @@
 		"description": "Tutorial Step 2 title"
 	},
 	"tutorialStep2Subtitle": {
-		"message": "Натиснете и задръжте <span class=\"text-highlight\">десен бутон на мишката</span> за нарисуване на жест",
+		"message": "Задръжте <span class=\"text-highlight\">десния бутон на мишката</span>, за да изпълнявате жестове",
 		"description": "Tutorial Step 2 subtitle"
 	},
 	"tutorialStep2Footer": {
@@ -1500,7 +1504,7 @@
 		"description": "Footer for step 3 discovery banner"
 	},
 	"tutorialContinue": {
-		"message": "Продължи",
+		"message": "Продължаване",
 		"description": "Tutorial continue button"
 	},
 	"tutorialStep3Title": {
@@ -1508,15 +1512,15 @@
 		"description": "Tutorial Step 3 title"
 	},
 	"tutorialStep3Subtitle": {
-		"message": "Натиснете и задръжте <span class=\"text-highlight\">ляв бутон на мишката</span> и плъзнете към <span class=\"svg-arrow\">→</span>, за бързо изпълнение на действия",
+		"message": "Натиснете и задръжте <span class=\"text-highlight\">левия бутон на мишката</span> и плъзнете <span class=\"svg-arrow\">→</span>, за да изпълнявате действия бързо",
 		"description": "Tutorial Step 3 subtitle"
 	},
 	"tutorialStep3HintTitle": {
-		"message": "Търсене чрез влачене на текст",
+		"message": "Търсене чрез плъзгане на текст",
 		"description": "Tutorial Step 3 hint title"
 	},
 	"tutorialStep3HintDesc": {
-		"message": "Изберете текст, използвайте <span class=\"text-highlight\">ляв бутон на мишката</span> за плъзгане към <span class=\"svg-arrow\">→</span> за търсене",
+		"message": "Изберете текст, след което използвайте <span class=\"text-highlight\">левия бутон на мишката</span>, за да го плъзнете <span class=\"svg-arrow\">→</span> за търсене",
 		"description": "Tutorial Step 3 hint description. Note: Must drag to right. Use SVG arrow instead of text for direction."
 	},
 	"tutorialStep3TextBoxLabel": {
@@ -1524,7 +1528,7 @@
 		"description": "Tutorial Step 3 text box label"
 	},
 	"tutorialStep3SelectableText": {
-		"message": "FlowMouse Супер влачене",
+		"message": "FlowMouse Супер плъзгане",
 		"description": "Tutorial Step 3 selectable text"
 	},
 	"tutorialStep4Title": {
@@ -1556,7 +1560,7 @@
 		"description": "Tutorial early release error"
 	},
 	"tutorialDragWrongButton": {
-		"message": "Моля, използвайте <span class=\"text-highlight\">ляв бутон на мишката</span> за плъзгане",
+		"message": "Моля, използвайте <span class=\"text-highlight\">левия бутон на мишката</span> за плъзгане",
 		"description": "Tutorial drag wrong button error"
 	},
 	"permissionBookmarksTitle": {
@@ -1564,7 +1568,7 @@
 		"description": "Permission popup title for bookmarks"
 	},
 	"permissionBookmarksDesc": {
-		"message": "За да добави страницата към отметки, FlowMouse се нуждае от разрешение за отметки.",
+		"message": "За да управлява вашите отметки, FlowMouse се нуждае от достъп до отметките ви.",
 		"description": "Permission popup description for bookmarks"
 	},
 	"permissionDownloadsTitle": {
@@ -1584,11 +1588,11 @@
 		"description": "Permission popup description for downloads and page capture"
 	},
 	"permissionIncognitoTitle": {
-		"message": "Да се разрешава в режим „инкогнито“",
+		"message": "Разрешаване в режим „инкогнито“",
 		"description": "Permission popup title for incognito"
 	},
 	"permissionIncognitoDesc": {
-		"message": "За да работи в прозорци „инкогнито“, трябва ръчно да разрешите „Да се разрешава в режим „инкогнито““ за FlowMouse.",
+		"message": "За да работи в прозорци „инкогнито“, трябва ръчно да включите опцията за разрешаване в режим „инкогнито“ за FlowMouse.",
 		"description": "Permission popup description for incognito"
 	},
 	"permissionClipboardReadTitle": {
@@ -1600,15 +1604,15 @@
 		"description": "Permission popup description for clipboard read"
 	},
 	"openExtensionsSettings": {
-		"message": "Отвори подробности за разширението",
+		"message": "Отваряне на подробностите за разширението",
 		"description": "Button to open extension details page"
 	},
 	"permissionFirefoxIncognitoTitle": {
-		"message": "Изпълнение в прозорци за поверително сърфиране",
+		"message": "Изпълняване в поверителни прозорци",
 		"description": "Permission popup title for Firefox private browsing"
 	},
 	"permissionFirefoxIncognitoDesc": {
-		"message": "За да работи в прозорци за поверително сърфиране, трябва ръчно да разрешите „Изпълнение в прозорци за поверително сърфиране“ за FlowMouse в Управление на добавки.",
+		"message": "За да работи в поверителни прозорци, трябва ръчно да разрешите „Изпълняване в поверителни прозорци“ за FlowMouse в Управление на добавките.",
 		"description": "Permission popup description for Firefox private browsing"
 	},
 	"grantPermission": {
@@ -1624,7 +1628,7 @@
 		"description": "Generic permission window title"
 	},
 	"tutorialPinHint": {
-		"message": "Щракнете върху<span class='icon-ext'></span> <b>Разширения</b> и<span class='icon-pin'></span> <b>закачете</b> FlowMouse за по-бърз достъп до настройките!",
+		"message": "Щракнете върху<span class='icon-ext'></span><b>Разширения</b> и<span class='icon-pin'></span><b>закачете</b> FlowMouse за по-лесен достъп до настройките!",
 		"description": "Hint to pin the extension in tutorial step 4. Do not add space around icon."
 	},
 	"downloadErrorHotlink": {
@@ -1643,12 +1647,16 @@
 		"message": "Поддиректория",
 		"description": "Label for the optional subdirectory input in save image config"
 	},
+	"saveImageSubdirHint": {
+		"message": "Поради ограничения за сигурност на браузъра се поддържат само поддиректории (относителни пътища) в папката за изтегляния по подразбиране на браузъра. Не могат да се използват абсолютни пътища (напр. D:\\Images).",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
+	},
 	"buttonOkay": {
 		"message": "Добре",
 		"description": "Generic OK button"
 	},
 	"buttonConfirm": {
-		"message": "Потвърди",
+		"message": "Потвърждаване",
 		"description": "Generic Confirm button"
 	},
 	"buttonCancel": {
@@ -1656,7 +1664,7 @@
 		"description": "Generic Cancel button"
 	},
 	"buttonClose": {
-		"message": "Затвори",
+		"message": "Затваряне",
 		"description": "Generic Close button"
 	},
 	"searchActions": {
@@ -1748,11 +1756,11 @@
 		"description": "Enable special gestures description"
 	},
 	"specialGesture_leftClickHoldingRight": {
-		"message": "Щракнете с левия бутон, докато задържате десния",
+		"message": "Щракване с левия бутон при задържане на десния",
 		"description": "Special gesture: left click while holding right button"
 	},
 	"specialGesture_rightClickHoldingLeft": {
-		"message": "Щракнете с десния бутон, докато задържате левия",
+		"message": "Щракване с десния бутон при задържане на левия",
 		"description": "Special gesture: right click while holding left button"
 	},
 	"actionChainsDesc": {
@@ -1796,7 +1804,7 @@
 		"description": "Add separator to menu button"
 	},
 	"emptyMenuItems": {
-		"message": "Няма добавени елементи. Кликнете върху „Добавяне на елемент“, за да започнете.",
+		"message": "Няма добавени елементи. Щракнете върху „Добавяне на елемент“, за да започнете.",
 		"description": "Empty menu items message"
 	},
 	"menuNotFound": {
@@ -1828,7 +1836,7 @@
 		"description": "Add step button"
 	},
 	"emptyChainSteps": {
-		"message": "Няма добавени стъпки. Кликнете върху „Добавяне на стъпка“, за да започнете.",
+		"message": "Няма добавени стъпки. Щракнете върху „Добавяне на стъпка“, за да започнете.",
 		"description": "Empty chain steps message in expanded body"
 	},
 	"chainStopOnSuccess": {
@@ -1840,7 +1848,7 @@
 		"description": "Short empty chain steps message for summary"
 	},
 	"noChains": {
-		"message": "Все още няма вериги от команди. Кликнете върху „Добавяне на верига“, за да създадете такава.",
+		"message": "Все още няма вериги от команди. Щракнете върху „Добавяне на верига“, за да създадете такава.",
 		"description": "No chains message"
 	},
 	"chainNotFound": {
@@ -1848,7 +1856,7 @@
 		"description": "Chain not found label"
 	},
 	"deleteChainConfirm": {
-		"message": "Изтриване на веригата \"%name%\"?",
+		"message": "Изтриване на веригата „%name%“?",
 		"description": "Delete chain confirmation"
 	},
 	"stepNumber": {
@@ -1924,7 +1932,7 @@
 		"description": "Label for current key display in simulate key config"
 	},
 	"simulateKeyHint": {
-		"message": "Тази функция изпраща събития от клавиатурата само към текущата страница, обикновено се използва за навигация (← предишна / → следваща). НЯМА да задейства преки пътища на браузъра (напр. Ctrl+R няма да опресни страницата). Освен това, поради ограничения на рамката на уебсайта, симулираните събития може да не бъдат уловени от всички персонализирани компоненти или полета за въвеждане.",
+		"message": "Тази функция изпраща събития от клавиатурата само към текущата страница, обикновено се използва за навигация (← предишна / → следваща). НЯМА да задейства преки пътища на браузъра (напр. Ctrl+R няма да опресни страницата). Освен това, поради ограничения на технологиите на уебсайта, симулираните събития може да не бъдат уловени от всички персонализирани компоненти или полета за въвеждане.",
 		"description": "Hint text for simulate key feature"
 	},
 	"customEventInvalidJson": {
@@ -1932,7 +1940,7 @@
 		"description": "Error message when event detail is not valid JSON"
 	},
 	"customEventIncludeGestureInfo": {
-		"message": "Включване на информация за жестове в %code%",
+		"message": "Включване на информация за жеста в %code%",
 		"description": "Checkbox label for including gesture context in custom event detail. %code% = detail.gesture"
 	},
 	"customEventConfigureBtn": {
@@ -2004,7 +2012,7 @@
 		"description": "Disabled option for the area select modifier key dropdown"
 	},
 	"areaSelectMouseDrag": {
-		"message": "Влачене с мишката",
+		"message": "Плъзгане с мишката",
 		"description": "Suffix label next to the modifier key dropdown"
 	},
 	"areaSelectTextUrl": {
@@ -2012,7 +2020,7 @@
 		"description": "Label for the text URL recognition toggle"
 	},
 	"areaSelectTextUrlDesc": {
-		"message": "При маркиране извличай и обикновени текстови URL адреси (без хипервръзки)",
+		"message": "При маркиране да се извличат и обикновени текстови URL адреси (без хипервръзки)",
 		"description": "Description for the text URL recognition toggle"
 	},
 	"areaSelectWarnThreshold": {
@@ -2028,7 +2036,7 @@
 		"description": "Label for the operation interval input"
 	},
 	"areaSelectDelayDesc": {
-		"message": "Закъснение между всяко отваряне при пакетни операции (секунди)",
+		"message": "Закъснение между отварянията при пакетни операции (в секунди)",
 		"description": "Description for the operation interval setting"
 	},
 	"areaSelectAutoAction": {
@@ -2040,11 +2048,11 @@
 		"description": "Description for the auto-execute after area select setting"
 	},
 	"areaSelectUseGlobal": {
-		"message": "Използвай глобални настройки",
+		"message": "Използване на глобалните настройки",
 		"description": "Gesture config option to inherit area select settings from global options"
 	},
 	"areaSelectOverrideGlobal": {
-		"message": "Замести глобални настройки",
+		"message": "Заместване на глобалните настройки",
 		"description": "Gesture config option to override global area select settings"
 	},
 	"areaSelectHint": {
@@ -2136,7 +2144,7 @@
 		"description": "Option: reset zoom to a user-specified custom zoom level"
 	},
 	"actionMenuShowBookmarks": {
-		"message": "Покажи отметките",
+		"message": "Показване на отметките",
 		"description": "Show a context menu listing bookmarks from a selected folder"
 	},
 	"bookmarkFolder": {
@@ -2196,7 +2204,7 @@
 		"description": "Placeholder shown when max items is 0 (no limit)"
 	},
 	"ctxMenuScrollToBottom": {
-		"message": "Превъртане до долу",
+		"message": "Превъртане до края",
 		"description": "Checkbox: auto-scroll context menu to the last item when opened"
 	},
 	"ctxMenuWheelNav": {
@@ -2208,11 +2216,11 @@
 		"description": "Tooltip explaining quick wheel navigation for wheel-gesture menus"
 	},
 	"ctxMenuTimeDisplay": {
-		"message": "Показване на времето",
+		"message": "Показване на дата/час",
 		"description": "Label for time display mode dropdown in context menu"
 	},
 	"ctxMenuTimeNone": {
-		"message": "Не показвай",
+		"message": "Без показване",
 		"description": "Time display option: hide time column"
 	},
 	"ctxMenuTimeLastAccess": {

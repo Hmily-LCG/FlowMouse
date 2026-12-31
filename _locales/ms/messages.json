@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Tersuai",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Mesti menyertakan protokol (cth. https://). Pemegang tempat yang tersedia: %placeholders%. Tambahkan :raw untuk melangkau pengekodan URL, cth. %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Tukar ke tab kanan",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Tukar ke tab aktif terakhir",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Jangan beralih secara kitaran",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "Subdirektori",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "Disebabkan oleh sekatan keselamatan penyemak imbas, hanya subdirektori (laluan relatif) di dalam folder Muat Turun lalai penyemak imbas disokong. Laluan mutlak (cth. D:\\Images) tidak boleh digunakan.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "OK",

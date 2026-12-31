@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Tùy chỉnh",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Phải bao gồm giao thức (vd: https://). Các biến có sẵn: %placeholders%. Thêm :raw để bỏ qua mã hóa URL, vd: %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Chuyển sang tab bên phải",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Chuyển sang tab hoạt động gần nhất",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Không chuyển đổi xoay vòng",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "Thư mục con",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "Do hạn chế về bảo mật của trình duyệt, chỉ các thư mục con (đường dẫn tương đối) bên trong thư mục Tải xuống mặc định của trình duyệt mới được hỗ trợ. Không thể sử dụng đường dẫn tuyệt đối (ví dụ: D:\\Images).",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "OK",

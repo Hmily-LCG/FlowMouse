@@ -421,6 +421,41 @@
 		return null;
 	}
 
+	function referrerFor(targetUrl, policyEl) {
+		let src, dst;
+		try {
+			src = new URL(location.href);
+			dst = new URL(targetUrl);
+		} catch {
+			return null;
+		}
+		const isHttp = (u) => u.protocol === 'http:' || u.protocol === 'https:';
+		if (!isHttp(src) || !isHttp(dst)) return null;
+		if (policyEl?.relList?.contains('noreferrer')) return null;
+
+		const LEGACY = { never: 'no-referrer', default: 'strict-origin-when-cross-origin', always: 'unsafe-url', 'origin-when-crossorigin': 'origin-when-cross-origin' };
+		const meta = [...document.querySelectorAll('meta[name="referrer" i]')].at(-1)?.content.trim().toLowerCase() || '';
+		const policy = policyEl?.referrerPolicy || LEGACY[meta] || meta;
+
+		src.hash = '';
+		src.username = '';
+		src.password = '';
+		const full = src.href;
+		const origin = src.origin + '/';
+		const sameOrigin = src.origin === dst.origin;
+		const downgrade = src.protocol === 'https:' && dst.protocol === 'http:';
+		switch (policy) {
+			case 'no-referrer': return null;
+			case 'unsafe-url': return full;
+			case 'origin': return origin;
+			case 'same-origin': return sameOrigin ? full : null;
+			case 'origin-when-cross-origin': return sameOrigin ? full : origin;
+			case 'strict-origin': return downgrade ? null : origin;
+			case 'no-referrer-when-downgrade': return downgrade ? null : full;
+			default: return downgrade ? null : sameOrigin ? full : origin;
+		}
+	}
+
 	function randomId() {
 		const [a, b] = crypto.getRandomValues(new BigUint64Array(2));
 		return a.toString(36) + b.toString(36);
@@ -432,6 +467,7 @@
 		copyText,
 		isNavigableUrl,
 		tryParseAsUrl,
+		referrerFor,
 		randomId,
 	};
 })();
@@ -2223,7 +2259,7 @@ window.ContentContextMenu = ContentContextMenu;
 	function initGestures() {
 		initGesturesCalled = true;
 		const { DEFAULT_SETTINGS, ACTION_DEFAULTS, ACTION_KEYS, LOCAL_ACTIONS, CLEAR_OVERLAY_ACTIONS } = window.GestureConstants;
-		const { handleScroll, checkScrollFeasibility, copyText, tryParseAsUrl, randomId } = window.FlowMouseUtils;
+		const { handleScroll, checkScrollFeasibility, copyText, tryParseAsUrl, referrerFor, randomId } = window.FlowMouseUtils;
 		const { msg } = window.ContentI18n;
 
 		const recognizer = new window.GestureRecognizer({
@@ -3644,7 +3680,10 @@ window.ContentContextMenu = ContentContextMenu;
 						}
 						if (!url) return { success: false };
 						const { position, active, incognito } = mergedConfig;
-						return await safeSendMessage({ action: 'openTabAtPosition', url, position, active, incognito }) ?? { success: false };
+						const el = dragContext?.element ?? startTarget;
+						const policyEl = url === contentValues.linkUrl ? el?.closest?.('a[href], area[href]') : el?.closest?.('img');
+						const referrer = referrerFor(url, policyEl);
+						return await safeSendMessage({ action: 'openTabAtPosition', url, position, active, incognito, referrer }) ?? { success: false };
 					}
 					case 'bookmarkLink': {
 						if (!contentValues?.linkUrl) return { success: false };
@@ -3693,6 +3732,7 @@ window.ContentContextMenu = ContentContextMenu;
 							return { success: true };
 						}
 						const dragElement = dragContext?.element ?? startTarget;
+						const referrer = referrerFor(content, dragElement?.closest?.('img'));
 						const waitForImageLoad = (img, timeout = 60000) => {
 							return new Promise((resolve, reject) => {
 								if (!img || img.tagName !== 'IMG' || img.complete) {
@@ -3731,7 +3771,7 @@ window.ContentContextMenu = ContentContextMenu;
 								safeSendMessage({
 									action: 'saveImage',
 									url: content,
-									origin: window.location.origin,
+									referrer,
 									subdir,
 								});
 							})

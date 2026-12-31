@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Anpassad",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Måste inkludera protokoll (t.ex. https://). Tillgängliga platshållare: %placeholders%. Lägg till :raw för att hoppa över URL-kodning, t.ex. %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Växla till höger flik",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Växla till senast aktiva flik",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Ingen cyklisk växling",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "Underkatalog",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "På grund av webbläsarens säkerhetsbegränsningar stöds endast undermappar (relativa sökvägar) i webbläsarens standardmapp för nedladdningar. Absoluta sökvägar (t.ex. D:\\Images) kan inte användas.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "OK",

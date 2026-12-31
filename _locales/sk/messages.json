@@ -48,7 +48,7 @@
 		"description": "Privacy note in footer"
 	},
 	"supportUsText": {
-		"message": "Páči sa vám FlowMouse? Dajte nám 5-hviezdičkové hodnotenie v %appStoreInfo% na našu podporu!",
+		"message": "Páči sa vám FlowMouse? Podporte nás 5-hviezdičkovým hodnotením na stránke „%appStoreInfo%“!",
 		"description": "Rating text"
 	},
 	"storeNameChrome": {
@@ -56,19 +56,19 @@
 		"description": "Chrome Web Store name"
 	},
 	"storeNameEdge": {
-		"message": "Doplnky Edge",
+		"message": "Doplnky pre Edge",
 		"description": "Edge Add-ons name"
 	},
 	"storeNameFirefox": {
-		"message": "Doplnky Firefox",
+		"message": "Doplnky pre Firefox",
 		"description": "Firefox Add-ons name"
 	},
 	"feedbackText": {
-		"message": "Problémy alebo návrhy? Nahláste ich cez <a href='mailto:Service@52pojie.cn'>Email</a>, <a href='https://github.com/Hmily-LCG/FlowMouse/issues' target='_blank'>GitHub</a> alebo <a href='https://www.52pojie.cn/thread-2080303-1-1.html' target='_blank'>Fórum</a>. Vylepšíme to čo najskôr!",
+		"message": "Problémy alebo návrhy? Nahláste ich cez <a href='mailto:Service@52pojie.cn'>E-mail</a>, <a href='https://github.com/Hmily-LCG/FlowMouse/issues' target='_blank'>GitHub</a> alebo <a href='https://www.52pojie.cn/thread-2080303-1-1.html' target='_blank'>Fórum</a>. Vylepšíme to čo najskôr!",
 		"description": "Feedback text"
 	},
 	"feedbackTextChrome": {
-		"message": "Problémy alebo návrhy? Nahláste ich cez <a href='https://chromewebstore.google.com/detail/fnldhkfidchnjiokpoemdhoejmaojkgp/support' target='_blank'>Podporu Internetového obchodu Chrome</a>, <a href='mailto:Service@52pojie.cn'>Email</a>, <a href='https://github.com/Hmily-LCG/FlowMouse/issues' target='_blank'>GitHub</a> alebo <a href='https://www.52pojie.cn/thread-2080303-1-1.html' target='_blank'>Fórum</a>. Vylepšíme to čo najskôr!",
+		"message": "Problémy alebo návrhy? Nahláste ich cez <a href='https://chromewebstore.google.com/detail/fnldhkfidchnjiokpoemdhoejmaojkgp/support' target='_blank'>Podporu Internetového obchodu Chrome</a>, <a href='mailto:Service@52pojie.cn'>E-mail</a>, <a href='https://github.com/Hmily-LCG/FlowMouse/issues' target='_blank'>GitHub</a> alebo <a href='https://www.52pojie.cn/thread-2080303-1-1.html' target='_blank'>Fórum</a>. Vylepšíme to čo najskôr!",
 		"description": "Feedback text for Chrome browser"
 	},
 	"supportAndFeedback": {
@@ -108,7 +108,7 @@
 		"description": "Enable gesture feature"
 	},
 	"enableGestureDesc": {
-		"message": "Podržte pravé tlačidlo myši a pohybujte myšou pre jednoduché vykonanie gest",
+		"message": "Podržte pravé tlačidlo myši a pohybujte myšou, aby ste jednoducho vykonávali gestá",
 		"description": "Hold the right mouse button and move the mouse to easily perform gestures"
 	},
 	"gestureTriggerButtons": {
@@ -132,7 +132,7 @@
 		"description": "Mouse button 4 - the side button typically used for navigating back"
 	},
 	"btnSide2Mouse": {
-		"message": "Bočné tlačidlo (Vpred)",
+		"message": "Bočné tlačidlo (Dopredu)",
 		"description": "Mouse button 5 - the side button typically used for navigating forward"
 	},
 	"btnPenRight": {
@@ -144,7 +144,7 @@
 		"description": "Warning shown when side buttons or stylus right button is enabled as a gesture trigger"
 	},
 	"macLinuxContextMenuNotice": {
-		"message": "Kvôli systémovým obmedzeniam je pri povolených gestách pravého tlačidla myši na macOS / Linux potrebné dvojité kliknutie pravým tlačidlom na otvorenie kontextového menu.",
+		"message": "Z dôvodu systémových obmedzení je pri povolených gestách pravého tlačidla myši v systéme macOS / Linux potrebné dvojité kliknutie pravým tlačidlom na otvorenie kontextovej ponuky.",
 		"description": "Notice for macOS / Linux users about double right-click for context menu"
 	},
 	"macLinuxDoubleClickHint": {
@@ -160,7 +160,7 @@
 		"description": "Notice for Edge users about built-in gesture conflict"
 	},
 	"macTextDragNotice": {
-		"message": "Kvôli správaniu macOS, pri ťahaní textu najprv vyberte text, potom v rámci vybranej oblasti stlačte a podržte ľavé tlačidlo, a pred ťahaním urobte krátku pauzu. Inak sa funkcia ťahania nemusí spustiť.",
+		"message": "Z dôvodu správania systému macOS pri ťahaní textu najprv vyberte text, potom v rámci vybranej oblasti stlačte a podržte ľavé tlačidlo a pred ťahaním urobte krátku pauzu. Inak sa funkcia ťahania nemusí spustiť.",
 		"description": "Notice for macOS users about text drag behavior"
 	},
 	"showTrail": {
@@ -172,7 +172,7 @@
 		"description": "Show trail line when performing gestures"
 	},
 	"showHint": {
-		"message": "Zobraziť nápovedu akcie",
+		"message": "Zobraziť popis akcie",
 		"description": "Show action hint"
 	},
 	"showHintDesc": {
@@ -192,7 +192,7 @@
 		"description": "Background"
 	},
 	"opacity": {
-		"message": "Priehľadnosť",
+		"message": "Nepriehľadnosť",
 		"description": "Opacity"
 	},
 	"blur": {
@@ -204,7 +204,7 @@
 		"description": "HUD shadow toggle"
 	},
 	"showSuggestedGestures": {
-		"message": "Tipy pre gestá",
+		"message": "Návrhy gest",
 		"description": "Show suggested gestures at bottom of screen"
 	},
 	"userScale": {
@@ -212,7 +212,7 @@
 		"description": "UI scaling setting for FlowMouse's own interface"
 	},
 	"userScaleDesc": {
-		"message": "Zmena mierky prvkov rozhrania FlowMouse, ako sú nápovedy akcií a HUD",
+		"message": "Zmena mierky prvkov rozhrania FlowMouse, ako sú popisy akcií a HUD",
 		"description": "Description for the UI scaling setting"
 	},
 	"scale": {
@@ -240,11 +240,11 @@
 		"description": "Title of the dedicated custom CSS editor page"
 	},
 	"customCssEditorHint": {
-		"message": "Štýly sa vkladajú do každého Shadow DOM, ktorý vytvorí FlowMouse. Pre uloženie stlačte Ctrl+S.",
+		"message": "Štýly sa vkladajú do každého Shadow DOM, ktorý vytvorí FlowMouse. Na uloženie stlačte Ctrl+S.",
 		"description": "Hint shown above the editor textarea."
 	},
 	"customCssEditorPlaceholder": {
-		"message": "/* Sem napíšte svoj vlastný CSS… */",
+		"message": "/* Sem napíšte vlastné CSS… */",
 		"description": "Placeholder inside the Custom CSS editor textarea"
 	},
 	"customCssEditorInsertSnippet": {
@@ -276,7 +276,7 @@
 		"description": "Scroll amount"
 	},
 	"scrollAmountDesc": {
-		"message": "Vzdialenosť posúvania pre gestá hore/dole (% výšky okna)",
+		"message": "Vzdialenosť posúvania pre gestá nahor/nadol (% výšky okna)",
 		"description": "Scroll distance for up/down gestures"
 	},
 	"scrollSmoothness": {
@@ -284,15 +284,15 @@
 		"description": "Scroll smoothness"
 	},
 	"scrollSmoothnessDesc": {
-		"message": "Efekt animácie posúvania pre gestá hore/dole",
+		"message": "Efekt animácie posúvania pre gestá nahor/nadol",
 		"description": "Scroll smoothness description"
 	},
 	"smoothnessAuto": {
-		"message": "Automaticky",
+		"message": "Automatická",
 		"description": "Auto scroll smoothness - uses system if animation enabled, otherwise smooth"
 	},
 	"smoothnessSystem": {
-		"message": "Systémová (Vysoký výkon)",
+		"message": "Systémová (vysoký výkon)",
 		"description": "System scroll smoothness"
 	},
 	"smoothnessCustom": {
@@ -308,11 +308,11 @@
 		"description": "Duration of the custom smooth scroll animation"
 	},
 	"scrollDurationDisabledTooltip": {
-		"message": "Nedostupné pri používaní posúvania systému",
+		"message": "Nedostupné pri používaní systémového posúvania",
 		"description": "Tooltip explaining why the animation duration slider is disabled"
 	},
 	"scrollAccel": {
-		"message": "Násobiteľ plynulého posúvania",
+		"message": "Násobiteľ súvislého posúvania",
 		"description": "Speed multiplier applied when scrolling consecutively"
 	},
 	"scrollAccelOff": {
@@ -320,7 +320,7 @@
 		"description": "Scroll acceleration disabled"
 	},
 	"scrollAccelWindow": {
-		"message": "Časový limit pre postupné posúvanie",
+		"message": "Časový limit na súvislé posúvanie",
 		"description": "Max time (ms) between scrolls to count as consecutive"
 	},
 	"dragFeatures": {
@@ -332,7 +332,7 @@
 		"description": "Text drag"
 	},
 	"textDragDesc": {
-		"message": "Potiahnite vybraný text pre vyhľadávanie",
+		"message": "Potiahnite vybraný text na vyhľadanie",
 		"description": "Drag selected text to search"
 	},
 	"textDragIgnoreInput": {
@@ -357,10 +357,10 @@
 	},
 	"custom": {
 		"message": "Vlastný",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
-		"message": "Musí obsahovať protokol (napr. https://). Dostupné zástupné symboly: %placeholders%. Pridajte :raw pre preskočenie kódovania URL, napr. %example%",
+		"message": "Musí obsahovať protokol (napr. https://). Dostupné zástupné symboly: %placeholders%. Pridajte :raw na preskočenie kódovania URL, napr. %example%",
 		"description": "Hint for open custom URL action, %placeholders% and %example% are replaced with code elements"
 	},
 	"urlPlaceholderText": {
@@ -392,7 +392,7 @@
 		"description": "Yandex search engine"
 	},
 	"searchEngine_system": {
-		"message": "Predvolený prehliadačom",
+		"message": "Predvolený v prehliadači",
 		"description": "System default search engine"
 	},
 	"imageDrag": {
@@ -400,7 +400,7 @@
 		"description": "Image drag"
 	},
 	"imageDragDesc": {
-		"message": "Potiahnite obrázok pre otvorenie na novej karte",
+		"message": "Potiahnite obrázok na otvorenie na novej karte",
 		"description": "Drag image to open in new tab"
 	},
 	"linkDrag": {
@@ -408,7 +408,7 @@
 		"description": "Link drag"
 	},
 	"linkDragDesc": {
-		"message": "Potiahnite odkaz pre otvorenie na novej karte",
+		"message": "Potiahnite odkaz na otvorenie na novej karte",
 		"description": "Drag link to open in new tab"
 	},
 	"enableCustomGestures": {
@@ -424,7 +424,7 @@
 		"description": "Website blacklist"
 	},
 	"blacklistPlaceholder": {
-		"message": "Zadajte doménu, napr. example.com, stlačte Enter pre pridanie",
+		"message": "Zadajte doménu, napr. example.com, a stlačte Enter na pridanie",
 		"description": "Blacklist input placeholder"
 	},
 	"add": {
@@ -432,7 +432,7 @@
 		"description": "Add button"
 	},
 	"emptyBlacklist": {
-		"message": "Žiadne blokované stránky. Zadajte doménu vyššie pre pridanie.",
+		"message": "Žiadne blokované stránky. Na pridanie zadajte doménu vyššie.",
 		"description": "Empty blacklist message"
 	},
 	"enableBlacklistContextMenu": {
@@ -512,7 +512,7 @@
 		"description": "Invalid domain message"
 	},
 	"domainExists": {
-		"message": "Doména je už v čiernej listine",
+		"message": "Doména je už na čiernej listine",
 		"description": "Domain already in blacklist"
 	},
 	"about": {
@@ -536,59 +536,59 @@
 		"description": "Gesture description for →"
 	},
 	"gestureDesc_U": {
-		"message": "Hore",
+		"message": "Nahor",
 		"description": "Gesture description for ↑"
 	},
 	"gestureDesc_D": {
-		"message": "Dole",
+		"message": "Nadol",
 		"description": "Gesture description for ↓"
 	},
 	"gestureDesc_DR": {
-		"message": "Dole potom Vpravo",
+		"message": "Nadol, potom vpravo",
 		"description": "Gesture description for ↓→"
 	},
 	"gestureDesc_LU": {
-		"message": "Vľavo potom Hore",
+		"message": "Vľavo, potom nahor",
 		"description": "Gesture description for ←↑"
 	},
 	"gestureDesc_RU": {
-		"message": "Vpravo potom Hore",
+		"message": "Vpravo, potom nahor",
 		"description": "Gesture description for →↑"
 	},
 	"gestureDesc_RD": {
-		"message": "Vpravo potom Dole",
+		"message": "Vpravo, potom nadol",
 		"description": "Gesture description for →↓"
 	},
 	"gestureDesc_UL": {
-		"message": "Hore potom Vľavo",
+		"message": "Nahor, potom vľavo",
 		"description": "Gesture description for ↑←"
 	},
 	"gestureDesc_UR": {
-		"message": "Hore potom Vpravo",
+		"message": "Nahor, potom vpravo",
 		"description": "Gesture description for ↑→"
 	},
 	"gestureDesc_DL": {
-		"message": "Dole potom Vľavo",
+		"message": "Nadol, potom vľavo",
 		"description": "Gesture description for ↓←"
 	},
 	"gestureDesc_LD": {
-		"message": "Vľavo potom Dole",
+		"message": "Vľavo, potom nadol",
 		"description": "Gesture description for ←↓"
 	},
 	"gestureDesc_UD": {
-		"message": "Hore potom Dole",
+		"message": "Nahor, potom nadol",
 		"description": "Gesture description for ↑↓"
 	},
 	"gestureDesc_DU": {
-		"message": "Dole potom Hore",
+		"message": "Nadol, potom nahor",
 		"description": "Gesture description for ↓↑"
 	},
 	"gestureDesc_LR": {
-		"message": "Vľavo potom Vpravo",
+		"message": "Vľavo, potom vpravo",
 		"description": "Gesture description for ←→"
 	},
 	"gestureDesc_RL": {
-		"message": "Vpravo potom Vľavo",
+		"message": "Vpravo, potom vľavo",
 		"description": "Gesture description for →←"
 	},
 	"gestureDesc_Any": {
@@ -612,15 +612,15 @@
 		"description": "Navigate to the parent directory of the current URL"
 	},
 	"actionUrlToRoot": {
-		"message": "Do koreňového adresára URL",
+		"message": "Na koreňovú adresu URL",
 		"description": "Navigate to the root of the current site"
 	},
 	"actionScrollUp": {
-		"message": "Posunúť hore",
+		"message": "Posunúť nahor",
 		"description": "Scroll up"
 	},
 	"actionScrollDown": {
-		"message": "Posunúť dole",
+		"message": "Posunúť nadol",
 		"description": "Scroll down"
 	},
 	"actionScrollLeft": {
@@ -648,7 +648,7 @@
 		"description": "Scroll to the rightmost position"
 	},
 	"actionCloseTab": {
-		"message": "Zavrieť kartu",
+		"message": "Zatvoriť kartu",
 		"description": "Close tab"
 	},
 	"closeTabKeepWindow": {
@@ -660,7 +660,7 @@
 		"description": "Label for closeTab afterClose config"
 	},
 	"closeTabAfterCloseDefault": {
-		"message": "Predvolený prehliadačom",
+		"message": "Predvolené nastavenie prehliadača",
 		"description": "Option for closeTab afterClose config - let browser decide"
 	},
 	"closeTabAfterCloseLeft": {
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Prepnúť na pravú kartu",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Prepnúť na poslednú aktívnu kartu",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Neprepínať cyklicky",
@@ -684,11 +688,11 @@
 		"description": "Checkbox label for refresh hard reload option"
 	},
 	"actionCloseBrowser": {
-		"message": "Zavrieť prehliadač",
+		"message": "Zatvoriť prehliadač",
 		"description": "Close browser"
 	},
 	"actionCloseWindow": {
-		"message": "Zavrieť okno",
+		"message": "Zatvoriť okno",
 		"description": "Close current window"
 	},
 	"actionRestoreTab": {
@@ -708,19 +712,19 @@
 		"description": "Checkbox label for batch close tab actions to discard tabs instead of closing them"
 	},
 	"actionCloseOtherTabs": {
-		"message": "Zavrieť ostatné karty",
+		"message": "Zatvoriť ostatné karty",
 		"description": "Close other tabs"
 	},
 	"actionCloseLeftTabs": {
-		"message": "Zavrieť karty vľavo",
+		"message": "Zatvoriť karty vľavo",
 		"description": "Close tabs to the left"
 	},
 	"actionCloseRightTabs": {
-		"message": "Zavrieť karty vpravo",
+		"message": "Zatvoriť karty vpravo",
 		"description": "Close tabs to the right"
 	},
 	"actionCloseAllTabs": {
-		"message": "Zavrieť všetky karty",
+		"message": "Zatvoriť všetky karty",
 		"description": "Close all tabs"
 	},
 	"actionSwitchLeftTab": {
@@ -768,7 +772,7 @@
 		"description": "New window"
 	},
 	"actionNewIncognito": {
-		"message": "Nové inkognito okno",
+		"message": "Nové okno inkognito",
 		"description": "New incognito window"
 	},
 	"actionAddToBookmarks": {
@@ -780,7 +784,7 @@
 		"description": "Toggle fullscreen"
 	},
 	"actionToggleMaximize": {
-		"message": "Maximalizovať/Obnoviť okno",
+		"message": "Maximalizovať/obnoviť okno",
 		"description": "Toggle window maximize"
 	},
 	"actionMinimize": {
@@ -832,15 +836,15 @@
 		"description": "Duplicate current tab"
 	},
 	"actionToggleMuteTab": {
-		"message": "Stlmiť/Zrušiť stlmenie aktuálnej karty",
+		"message": "Stlmiť/zrušiť stlmenie aktuálnej karty",
 		"description": "Toggle mute current tab"
 	},
 	"actionToggleMuteAllTabs": {
-		"message": "Stlmiť/Zrušiť stlmenie všetkých kariet",
+		"message": "Stlmiť/zrušiť stlmenie všetkých kariet",
 		"description": "Toggle mute all tabs"
 	},
 	"actionTogglePinTab": {
-		"message": "Pripnúť/Odopnúť aktuálnu kartu",
+		"message": "Pripnúť/odopnúť aktuálnu kartu",
 		"description": "Toggle pin current tab"
 	},
 	"actionMoveTabToNewWindow": {
@@ -868,7 +872,7 @@
 		"description": "Description for gesture recognition distance"
 	},
 	"distanceThresholdNotice": {
-		"message": "Tip: Pre najlepšie rozpoznávanie sa odporúča hodnota medzi 15-30.",
+		"message": "Tip: Na najlepšie rozpoznávanie sa odporúča hodnota medzi 15 a 30.",
 		"description": "Warning when distance threshold is too small or too large"
 	},
 	"gestureTurnTolerance": {
@@ -928,7 +932,7 @@
 		"description": "Gesture recorder full-screen title"
 	},
 	"gestureRecorderDesc": {
-		"message": "Podržte tlačidlo „%button%“ a nakreslite vzor gesta",
+		"message": "Podržte %button% a nakreslite vzor gesta",
 		"description": "Gesture recorder instruction, %button% is replaced with the mouse button name"
 	},
 	"gestureRecorderEsc": {
@@ -964,11 +968,11 @@
 		"description": "Tooltip explaining what the * fallback gesture does"
 	},
 	"rightButton": {
-		"message": "Pravé tlačidlo myši",
+		"message": "pravé tlačidlo myši",
 		"description": "Right mouse button name"
 	},
 	"leftButton": {
-		"message": "Ľavé tlačidlo myši",
+		"message": "ľavé tlačidlo myši",
 		"description": "Left mouse button name"
 	},
 	"customGesture": {
@@ -1008,7 +1012,7 @@
 		"description": "Checkbox label for copying as markdown format"
 	},
 	"invalidUrl": {
-		"message": "Zadajte platnú URL (začínajúcu na http:// alebo https://)",
+		"message": "Zadajte platnú URL (začínajúcu sa na http:// alebo https://)",
 		"description": "Invalid URL error message"
 	},
 	"popupTrail": {
@@ -1016,7 +1020,7 @@
 		"description": "Gesture trail in popup"
 	},
 	"popupHint": {
-		"message": "Nápoveda akcie",
+		"message": "Popis akcie",
 		"description": "Action hint in popup"
 	},
 	"popupCommonGestures": {
@@ -1052,19 +1056,19 @@
 		"description": "Back - short"
 	},
 	"popupForward": {
-		"message": "Vpred",
+		"message": "Dopredu",
 		"description": "Forward - short"
 	},
 	"popupScrollUp": {
-		"message": "Hore",
+		"message": "Nahor",
 		"description": "Scroll up - short"
 	},
 	"popupScrollDown": {
-		"message": "Dole",
+		"message": "Nadol",
 		"description": "Scroll down - short"
 	},
 	"popupClose": {
-		"message": "Zavrieť",
+		"message": "Zatvoriť",
 		"description": "Close Tab - short"
 	},
 	"popupRestore": {
@@ -1092,7 +1096,7 @@
 		"description": "Author"
 	},
 	"aboutWebsite": {
-		"message": "Web stránka",
+		"message": "Webová stránka",
 		"description": "Website"
 	},
 	"aboutOpenSource": {
@@ -1100,7 +1104,7 @@
 		"description": "GitHub link"
 	},
 	"aboutEmail": {
-		"message": "Email",
+		"message": "E-mail",
 		"description": "Email"
 	},
 	"aboutPrivacy": {
@@ -1108,7 +1112,7 @@
 		"description": "Privacy statement"
 	},
 	"aboutPrivacyText": {
-		"message": "Toto rozšírenie je open-source projekt s kódom hostovaným na GitHub. Príspevky a revízia kódu sú vítané. Všetky spracovania údajov prebiehajú lokálne na vašom zariadení. Samotné rozšírenie nenadväzuje žiadne sieťové pripojenia a nemá žiadne backendové servery, takže nezhromažďuje ani neposiela žiadne údaje používateľov na externé servery. Vaše uložené nastavenia sú šifrované a synchronizované medzi vašimi prihlásenými zariadeniami prostredníctvom vstavanej synchronizačnej služby prehliadača %browserName%. Tento proces je plne riadený prehliadačom a riadi sa nastaveniami súkromia a synchronizácie vášho prehliadača.",
+		"message": "Toto rozšírenie je open-source projekt s kódom hostovaným na GitHube. Príspevky a revízia kódu sú vítané. Všetko spracovanie údajov prebieha lokálne na vašom zariadení. Samotné rozšírenie nenadväzuje žiadne sieťové pripojenia a nemá žiadne backendové servery, takže nezhromažďuje ani neposiela žiadne údaje používateľov na externé servery. Vaše uložené nastavenia sú šifrované a synchronizované medzi vašimi prihlásenými zariadeniami prostredníctvom vstavanej synchronizačnej služby prehliadača %browserName%. Tento proces je plne riadený prehliadačom a riadi sa nastaveniami súkromia a synchronizácie vášho prehliadača.",
 		"description": "Privacy statement text"
 	},
 	"aboutCredits": {
@@ -1116,7 +1120,7 @@
 		"description": "Credits"
 	},
 	"aboutCreditsText": {
-		"message": "Vďaka prehliadaču Microsoft Edge a rozšíreniu crxMouse za inšpiráciu dizajnu.\nVďaka komunite 52pojie.cn a používateľom za spätnú väzbu a návrhy!",
+		"message": "Ďakujeme prehliadaču Microsoft Edge a rozšíreniu crxMouse za dizajnovú inšpiráciu.\nĎakujeme komunite 52pojie.cn a používateľom za spätnú väzbu a návrhy!",
 		"description": "Credits text"
 	},
 	"aboutFeatures": {
@@ -1132,7 +1136,7 @@
 		"description": "Feature 2"
 	},
 	"aboutFeature3": {
-		"message": "Super Drag pre Text/Obrázok/Odkaz",
+		"message": "Super Drag pre text/obrázok/odkaz",
 		"description": "Feature 3"
 	},
 	"aboutFeature4": {
@@ -1288,15 +1292,15 @@
 		"description": "Copy image URL"
 	},
 	"dragActionImageSearch": {
-		"message": "Vyhľadať obrázok",
+		"message": "Vyhľadať podľa obrázka",
 		"description": "Image search"
 	},
 	"reducedMotionWarning": {
-		"message": "%OS% systémová animácia je vypnutá, animácia posúvania nemusí fungovať správne. Môžete povoliť animáciu v nastaveniach systému %OS%.",
+		"message": "Systémové animácie v %OS% sú vypnuté, animácia posúvania nemusí fungovať správne. Animácie môžete povoliť v nastaveniach systému %OS%.",
 		"description": "Warning message when system reduced motion is enabled"
 	},
 	"autoDetectUrl": {
-		"message": "Auto-detekcia URL",
+		"message": "Automaticky rozpoznať URL",
 		"description": "Auto detect URL checkbox label"
 	},
 	"autoDetectUrlTooltip": {
@@ -1324,11 +1328,11 @@
 		"description": "Badge shown next to fields that must be filled in (e.g., URL for Open URL)"
 	},
 	"menuNeedRefresh": {
-		"message": "FlowMouse nenačítaný, kliknite pre obnovenie",
+		"message": "FlowMouse nie je načítané, kliknite na obnovenie",
 		"description": "Context menu title for pages needing refresh"
 	},
 	"menuRestricted": {
-		"message": "FlowMouse nedostupný, zistite prečo",
+		"message": "FlowMouse je nedostupné, zistite prečo",
 		"description": "Context menu title for restricted pages"
 	},
 	"showRestrictedNotice": {
@@ -1336,11 +1340,11 @@
 		"description": "Setting title for restricted page notice"
 	},
 	"showRestrictedNoticeDesc": {
-		"message": "Zobraziť oznámenie kontextového menu na stránkach, kde gestá nie sú k dispozícii",
+		"message": "Zobraziť oznámenie v kontextovej ponuke na stránkach, kde gestá nie sú k dispozícii",
 		"description": "Setting description for restricted page notice"
 	},
 	"restrictedPagesDetailsTitle": {
-		"message": "Kvôli bezpečnostným politikám prehliadača nemôžu rozšírenia bežať na určitých typoch stránok.",
+		"message": "Z dôvodu bezpečnostných zásad prehliadača nemôžu rozšírenia bežať na určitých typoch stránok.",
 		"description": "Collapsible details title"
 	},
 	"showMoreHint": {
@@ -1360,7 +1364,7 @@
 		"description": "Store page title"
 	},
 	"restrictedStoreDesc": {
-		"message": "Napríklad %storeInfo%, atď. Prehliadače bránia rozšíreniam bežať na týchto stránkach na ochranu normálnej prevádzky obchodu.",
+		"message": "Napríklad %storeInfo% atď. Prehliadače bránia rozšíreniam bežať na týchto stránkach na ochranu normálnej prevádzky obchodu.",
 		"description": "Store page description"
 	},
 	"restrictedInternal": {
@@ -1376,7 +1380,7 @@
 		"description": "File page title"
 	},
 	"restrictedFileDesc": {
-		"message": "Lokálne html, pdf, atď. súbory otvorené cez protokol file://. Kvôli bezpečnostným obmedzeniam (aby sa zabránilo škodlivým rozšíreniam v prístupe k lokálnemu súborovému systému), rozšírenia nemôžu na týchto stránkach fungovať.",
+		"message": "Lokálne súbory HTML, PDF atď. otvorené cez protokol file://. Z dôvodu bezpečnostných obmedzení (aby sa zabránilo škodlivým rozšíreniam v prístupe k lokálnemu súborovému systému) nemôžu rozšírenia na týchto stránkach fungovať.",
 		"description": "File page description"
 	},
 	"restrictedViewSource": {
@@ -1392,11 +1396,11 @@
 		"description": "Other restricted pages note"
 	},
 	"popupNeedRefresh": {
-		"message": "Rozšírenie nenačítané",
+		"message": "Rozšírenie nie je načítané",
 		"description": "Popup title when content script not loaded"
 	},
 	"popupNeedRefreshDesc": {
-		"message": "Táto stránka bola otvorená pred inštaláciou/aktualizáciou rozšírenia. Obnovte stránku pre povolenie gest.",
+		"message": "Táto stránka bola otvorená pred inštaláciou/aktualizáciou rozšírenia. Obnovte stránku na povolenie gest.",
 		"description": "Popup description when content script not loaded"
 	},
 	"popupRefreshBtn": {
@@ -1408,7 +1412,7 @@
 		"description": "Popup title for restricted pages"
 	},
 	"popupRestrictedDesc": {
-		"message": "Táto stránka nemôže používať gestá kvôli bezpečnostným obmedzeniam prehliadača.",
+		"message": "Na tejto stránke nie je možné používať gestá z dôvodu bezpečnostných obmedzení prehliadača.",
 		"description": "Popup description for restricted pages"
 	},
 	"popupLearnMore": {
@@ -1424,7 +1428,7 @@
 		"description": "Tutorial completed status"
 	},
 	"tutorialClickToStart": {
-		"message": "Kliknite <span class=\"text-highlight\">Pravým tlačidlom myši</span> pre začiatok",
+		"message": "Kliknite <span class=\"text-highlight\">pravým tlačidlom myši</span> a začnite",
 		"description": "Tutorial Step 0 instruction"
 	},
 	"tutorialWelcomeTitle": {
@@ -1432,7 +1436,7 @@
 		"description": "Tutorial welcome title"
 	},
 	"tutorialWelcomeSubtitle": {
-		"message": "Ovládnite základy za 30 sekúnd pre plynulejšie a intuitívnejšie prehliadanie",
+		"message": "Ovládnite základy za 30 sekúnd a užite si plynulejšie, intuitívnejšie prehliadanie",
 		"description": "Tutorial welcome subtitle"
 	},
 	"tutorialStep1Title": {
@@ -1444,15 +1448,15 @@
 		"description": "Tutorial Step 1 subtitle"
 	},
 	"tutorialStep1InstructionIdle": {
-		"message": "Stlačte a <strong>Podržte</strong> <span class=\"text-highlight\">Pravé tlačidlo myši</span>",
+		"message": "Stlačte a <strong>podržte</strong> <span class=\"text-highlight\">pravé tlačidlo myši</span>",
 		"description": "Tutorial Step 1 instruction idle"
 	},
 	"tutorialStep1InstructionStart": {
-		"message": "Stlačte a <strong>Podržte</strong> <span class=\"text-highlight\">Pravé tlačidlo myši</span> pre spustenie",
+		"message": "Stlačte a <strong>podržte</strong> <span class=\"text-highlight\">pravé tlačidlo myši</span> na spustenie",
 		"description": "Tutorial first page instruction, before the first press"
 	},
 	"tutorialStep1InstructionPressing": {
-		"message": "<strong>Výborne!</strong> Teraz ťahajte <strong>%arrow% Doprava</strong>",
+		"message": "<strong>Výborne!</strong> Teraz ťahajte <strong>%arrow% doprava</strong>",
 		"description": "Tutorial Step 1 instruction pressing"
 	},
 	"tutorialStep1InstructionDragging": {
@@ -1468,7 +1472,7 @@
 		"description": "Tutorial Step 2 title"
 	},
 	"tutorialStep2Subtitle": {
-		"message": "Podržte <span class=\"text-highlight\">Pravé tlačidlo myši</span> pre vykonanie gest",
+		"message": "Podržte <span class=\"text-highlight\">pravé tlačidlo myši</span> na vykonávanie gest",
 		"description": "Tutorial Step 2 subtitle"
 	},
 	"tutorialStep2Footer": {
@@ -1508,7 +1512,7 @@
 		"description": "Tutorial Step 3 title"
 	},
 	"tutorialStep3Subtitle": {
-		"message": "Podržte <span class=\"text-highlight\">Ľavé tlačidlo myši</span> a ťahajte <span class=\"svg-arrow\">→</span> pre rýchle vykonanie akcií",
+		"message": "Podržte <span class=\"text-highlight\">ľavé tlačidlo myši</span> a potiahnite <span class=\"svg-arrow\">→</span> na rýchle vykonanie akcií",
 		"description": "Tutorial Step 3 subtitle"
 	},
 	"tutorialStep3HintTitle": {
@@ -1516,7 +1520,7 @@
 		"description": "Tutorial Step 3 hint title"
 	},
 	"tutorialStep3HintDesc": {
-		"message": "Vyberte text, potom podržte <span class=\"text-highlight\">Ľavé tlačidlo myši</span> a potiahnite <span class=\"svg-arrow\">→</span> pre vyhľadávanie",
+		"message": "Vyberte text, potom podržte <span class=\"text-highlight\">ľavé tlačidlo myši</span> a potiahnite <span class=\"svg-arrow\">→</span> na vyhľadávanie",
 		"description": "Tutorial Step 3 hint description. Note: Must drag to right. Use SVG arrow instead of text for direction."
 	},
 	"tutorialStep3TextBoxLabel": {
@@ -1532,11 +1536,11 @@
 		"description": "Tutorial Step 4 title"
 	},
 	"tutorialStep4Subtitle": {
-		"message": "Užite si plynulé ('Flow') prehliadanie.",
+		"message": "Užite si plynulé („Flow“) prehliadanie.",
 		"description": "Tutorial Step 4 subtitle"
 	},
 	"tutorialStep4Instruction": {
-		"message": "Použite <span class=\"text-highlight\">Super Drag <span class=\"svg-arrow\">→</span></span> na tomto odkaze pre otvorenie na <span class=\"text-highlight\">Novej karte</span>",
+		"message": "Použite <span class=\"text-highlight\">Super Drag <span class=\"svg-arrow\">→</span></span> na tento odkaz, aby sa otvoril na <span class=\"text-highlight\">novej karte</span>",
 		"description": "Tutorial Step 4 instruction. Note: Must drag to right. Use SVG arrow instead of text for direction."
 	},
 	"tutorialSettingsLink": {
@@ -1548,7 +1552,7 @@
 		"description": "Tutorial settings hint"
 	},
 	"tutorialWrongDirection": {
-		"message": "Nesprávny smer! Ťahajte %arrow% Doprava",
+		"message": "Nesprávny smer! Ťahajte %arrow% doprava",
 		"description": "Tutorial wrong direction error"
 	},
 	"tutorialEarlyRelease": {
@@ -1556,7 +1560,7 @@
 		"description": "Tutorial early release error"
 	},
 	"tutorialDragWrongButton": {
-		"message": "Použite <span class=\"text-highlight\">Ľavé tlačidlo myši</span> na ťahanie",
+		"message": "Použite <span class=\"text-highlight\">ľavé tlačidlo myši</span> na ťahanie",
 		"description": "Tutorial drag wrong button error"
 	},
 	"permissionBookmarksTitle": {
@@ -1564,7 +1568,7 @@
 		"description": "Permission popup title for bookmarks"
 	},
 	"permissionBookmarksDesc": {
-		"message": "Na pridanie stránok do záložiek potrebuje FlowMouse prístup k vašim záložkám.",
+		"message": "Na správu záložiek potrebuje FlowMouse prístup k vašim záložkám.",
 		"description": "Permission popup description for bookmarks"
 	},
 	"permissionDownloadsTitle": {
@@ -1588,7 +1592,7 @@
 		"description": "Permission popup title for incognito"
 	},
 	"permissionIncognitoDesc": {
-		"message": "Ak chcete, aby to fungovalo v oknách inkognito, musíte pre FlowMouse manuálne povoliť možnosť „Povoliť v režime inkognito“.",
+		"message": "Aby rozšírenie fungovalo v oknách inkognito, musíte pre FlowMouse manuálne povoliť možnosť „Povoliť v režime inkognito“.",
 		"description": "Permission popup description for incognito"
 	},
 	"permissionClipboardReadTitle": {
@@ -1604,11 +1608,11 @@
 		"description": "Button to open extension details page"
 	},
 	"permissionFirefoxIncognitoTitle": {
-		"message": "Spustiť v súkromných oknách",
+		"message": "Spúšťať v súkromných oknách",
 		"description": "Permission popup title for Firefox private browsing"
 	},
 	"permissionFirefoxIncognitoDesc": {
-		"message": "Ak chcete, aby to fungovalo v súkromných oknách, musíte v Správcovi doplnkov manuálne povoliť možnosť „Spustiť v súkromných oknách“ pre FlowMouse.",
+		"message": "Aby rozšírenie fungovalo v súkromných oknách, musíte v Správcovi doplnkov manuálne povoliť možnosť „Spúšťať v súkromných oknách“ pre FlowMouse.",
 		"description": "Permission popup description for Firefox private browsing"
 	},
 	"grantPermission": {
@@ -1624,7 +1628,7 @@
 		"description": "Generic permission window title"
 	},
 	"tutorialPinHint": {
-		"message": "Kliknite na<span class='icon-ext'></span><b>Rozšírenia</b>, a<span class='icon-pin'></span><b>Pripnúť</b> FlowMouse pre ľahký prístup!",
+		"message": "Kliknite na<span class='icon-ext'></span><b>Rozšírenia</b> a<span class='icon-pin'></span><b>Pripnite</b> FlowMouse na jednoduchý prístup!",
 		"description": "Hint to pin the extension in tutorial step 4. Do not add space around icon."
 	},
 	"downloadErrorHotlink": {
@@ -1640,8 +1644,12 @@
 		"description": "Toast message when image loading times out"
 	},
 	"saveImageSubdirLabel": {
-		"message": "Podadresár",
+		"message": "Podpriečinok",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "Z dôvodu bezpečnostných obmedzení prehliadača sú podporované iba podpriečinky (relatívne cesty) v predvolenom priečinku sťahovania prehliadača. Absolútne cesty (napr. D:\\Images) nie je možné použiť.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "OK",
@@ -1656,7 +1664,7 @@
 		"description": "Generic Cancel button"
 	},
 	"buttonClose": {
-		"message": "Zavrieť",
+		"message": "Zatvoriť",
 		"description": "Generic Close button"
 	},
 	"searchActions": {
@@ -1768,7 +1776,7 @@
 		"description": "Custom popup menu action name"
 	},
 	"customMenuDesc": {
-		"message": "Vytvorte vlastné kontextové ponuky s viacerými akciami.",
+		"message": "Vytvorte vlastné vyskakovacie ponuky s viacerými akciami.",
 		"description": "Custom menu section description"
 	},
 	"addMenu": {
@@ -1780,7 +1788,7 @@
 		"description": "Menu name input placeholder"
 	},
 	"menuItemCount": {
-		"message": "%count% položiek",
+		"message": "počet položiek: %count%",
 		"description": "Item count for menus, e.g. '3 items'"
 	},
 	"menuItemCountOne": {
@@ -1800,11 +1808,11 @@
 		"description": "Empty menu items message"
 	},
 	"menuNotFound": {
-		"message": "(Menu sa nenašlo)",
+		"message": "(Ponuka sa nenašla)",
 		"description": "Menu not found label"
 	},
 	"deleteMenuConfirm": {
-		"message": "Odstrániť menu „%name%“?",
+		"message": "Odstrániť ponuku „%name%“?",
 		"description": "Delete menu confirmation"
 	},
 	"menuItemNumber": {
@@ -1840,7 +1848,7 @@
 		"description": "Short empty chain steps message for summary"
 	},
 	"noChains": {
-		"message": "Zatiaľ žiadne reťazce príkazov. Vytvorte ho kliknutím na tlačidlo „Pridať reťazec“.",
+		"message": "Zatiaľ žiadne reťazce príkazov. Kliknutím na „Pridať reťazec“ vytvorte nový.",
 		"description": "No chains message"
 	},
 	"chainNotFound": {
@@ -1848,7 +1856,7 @@
 		"description": "Chain not found label"
 	},
 	"deleteChainConfirm": {
-		"message": "Odstrániť reťazec \"%name%\"?",
+		"message": "Odstrániť reťazec „%name%“?",
 		"description": "Delete chain confirmation"
 	},
 	"stepNumber": {
@@ -1924,7 +1932,7 @@
 		"description": "Label for current key display in simulate key config"
 	},
 	"simulateKeyHint": {
-		"message": "Táto funkcia odosiela udalosti klávesnice iba na aktuálnu stránku, bežne sa používa na navigáciu na stránke (← predchádzajúca / → ďalšia). NEBUDE spúšťať klávesové skratky prehliadača (napr. Ctrl+R neobnoví stránku). Navyše kvôli obmedzeniam rámca webových stránok nemusia byť simulované udalosti zachytené všetkými vlastnými komponentmi alebo vstupnými poľami.",
+		"message": "Táto funkcia odosiela udalosti klávesnice iba na aktuálnu stránku, bežne sa používa na navigáciu na stránke (← predchádzajúca / → ďalšia). NEBUDE spúšťať klávesové skratky prehliadača (napr. Ctrl+R neobnoví stránku). Navyše z dôvodu obmedzení webových frameworkov nemusia byť simulované udalosti zachytené všetkými vlastnými komponentmi alebo vstupnými poľami.",
 		"description": "Hint text for simulate key feature"
 	},
 	"customEventInvalidJson": {
@@ -1932,7 +1940,7 @@
 		"description": "Error message when event detail is not valid JSON"
 	},
 	"customEventIncludeGestureInfo": {
-		"message": "Zahrnúť informácie o gestách v %code%",
+		"message": "Zahrnúť informácie o geste do %code%",
 		"description": "Checkbox label for including gesture context in custom event detail. %code% = detail.gesture"
 	},
 	"customEventConfigureBtn": {
@@ -1940,11 +1948,11 @@
 		"description": "Label for the configure button of custom event action in drag gesture manager"
 	},
 	"customEventHint": {
-		"message": "Odošle %code% na %window%. Užitočné pre integráciu s inými skriptami.",
+		"message": "Odošle %code% na %window%. Užitočné na integráciu s inými skriptami.",
 		"description": "Hint explaining how custom event works. %code% = <code>new CustomEvent(...)</code>, %window% = <code>window</code>"
 	},
 	"sendExtensionMessageHint": {
-		"message": "Odošle správu cez %code% do iného nainštalovaného rozšírenia. Užitočné pre integráciu s inými rozšíreniami.",
+		"message": "Odošle správu cez %code% do iného nainštalovaného rozšírenia. Užitočné na integráciu s inými rozšíreniami.",
 		"description": "Hint explaining how send-message-to-extension works. %code% = <code>chrome.runtime.sendMessage(...)</code>"
 	},
 	"delayDuration": {
@@ -1952,11 +1960,11 @@
 		"description": "Delay duration label"
 	},
 	"chainStepCount": {
-		"message": "Počet krokov: %count%",
+		"message": "počet krokov: %count%",
 		"description": "Step count for unnamed chains, e.g. '3 steps'"
 	},
 	"chainStepCountOne": {
-		"message": "Krokov: %count%",
+		"message": "%count% krok",
 		"description": "Step count for unnamed chains with exactly 1 step"
 	},
 	"actionZoomIn": {
@@ -1996,7 +2004,7 @@
 		"description": "Label for the modifier key dropdown in area select settings"
 	},
 	"areaSelectModifierKeyDesc": {
-		"message": "Podržte modifikačný kláves, potom kliknite ľavým tlačidlom a ťahom rýchlo vyberte odkazy na stránke pre hromadné operácie",
+		"message": "Podržte modifikačný kláves, potom kliknite ľavým tlačidlom a ťahom rýchlo vyberte odkazy na stránke na hromadné operácie",
 		"description": "Description for the modifier key setting"
 	},
 	"areaSelectDisabled": {
@@ -2016,11 +2024,11 @@
 		"description": "Description for the text URL recognition toggle"
 	},
 	"areaSelectWarnThreshold": {
-		"message": "Upozornenie na dávkovú operáciu",
+		"message": "Upozornenie na hromadnú operáciu",
 		"description": "Label for the batch operation alert threshold input"
 	},
 	"areaSelectWarnThresholdDesc": {
-		"message": "Zobraziť potvrdenie pri dávkovom spracovaní viac ako tohto počtu položiek, 0 pre deaktiváciu",
+		"message": "Zobraziť potvrdenie pri hromadnej operácii s viac ako týmto počtom položiek (0 na vypnutie)",
 		"description": "Description for the batch operation alert threshold"
 	},
 	"areaSelectDelay": {
@@ -2028,7 +2036,7 @@
 		"description": "Label for the operation interval input"
 	},
 	"areaSelectDelayDesc": {
-		"message": "Oneskorenie medzi každým otvorením v dávkových operáciách (sekundy)",
+		"message": "Oneskorenie medzi jednotlivými otvoreniami v hromadných operáciách (sekundy)",
 		"description": "Description for the operation interval setting"
 	},
 	"areaSelectAutoAction": {
@@ -2056,7 +2064,7 @@
 		"description": "Area select: opens all selected links"
 	},
 	"areaSelectOpenCount": {
-		"message": "Otvoriť %count% odkazov",
+		"message": "Otvoriť odkazy (%count%)",
 		"description": "Button text in the area select toolbar to batch open selected links"
 	},
 	"areaSelectOpenOne": {
@@ -2068,7 +2076,7 @@
 		"description": "Area select: copies all selected links to clipboard"
 	},
 	"areaSelectCopyCount": {
-		"message": "Kopírovať %count% odkazov",
+		"message": "Kopírovať odkazy (%count%)",
 		"description": "Status text in the area select toolbar when auto-copying multiple links"
 	},
 	"areaSelectCopyOne": {
@@ -2088,7 +2096,7 @@
 		"description": "Title of the warning modal when opening many links"
 	},
 	"areaSelectWarnMessage": {
-		"message": "Chystáte sa otvoriť %count% odkazov. To by mohlo spomaliť váš prehliadač. Pokračovať?",
+		"message": "Počet odkazov na otvorenie: %count%. To by mohlo spomaliť váš prehliadač. Pokračovať?",
 		"description": "Body text of the warning modal"
 	},
 	"start": {
@@ -2104,7 +2112,7 @@
 		"description": "Show a context menu listing recently closed tabs for quick restore"
 	},
 	"actionCategoryContextMenu": {
-		"message": "Vyskakovacie menu",
+		"message": "Vyskakovacia ponuka",
 		"description": "Action category: context menu actions"
 	},
 	"zoomStepMode": {
@@ -2196,7 +2204,7 @@
 		"description": "Placeholder shown when max items is 0 (no limit)"
 	},
 	"ctxMenuScrollToBottom": {
-		"message": "Posunúť nadol",
+		"message": "Posunúť na koniec",
 		"description": "Checkbox: auto-scroll context menu to the last item when opened"
 	},
 	"ctxMenuWheelNav": {

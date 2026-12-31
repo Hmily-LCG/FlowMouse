@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Kustom",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Harus menyertakan protokol (misalnya https://). Placeholder yang tersedia: %placeholders%. Tambahkan :raw untuk melewati pengkodean URL, misalnya %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Beralih ke tab kanan",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Beralih ke tab aktif terakhir",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Jangan beralih secara siklik",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "Subdirektori",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "Karena pembatasan keamanan browser, hanya subdirektori (jalur relatif) di dalam folder Unduhan default browser yang didukung. Jalur absolut (misalnya D:\\Images) tidak dapat digunakan.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "Oke",

@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Özel",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Protokol içermelidir (örn. https://). Kullanılabilir yer tutucular: %placeholders%. URL kodlamasını atlamak için :raw ekleyin, örn. %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Sağdaki sekmeye geç",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Son etkin sekmeye geç",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Döngüsel geçiş yapma",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "Alt dizin",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "Tarayıcı güvenlik kısıtlamaları nedeniyle, yalnızca tarayıcının varsayılan İndirilenler klasörü içindeki alt dizinler (göreli yollar) desteklenir. Mutlak yollar (ör. D:\\Images) kullanılamaz.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "Tamam",

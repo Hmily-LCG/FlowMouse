@@ -8,7 +8,7 @@
 		"description": "Short extension name for popup"
 	},
 	"extDescription": {
-		"message": "Розширення з відкритим кодом для жестів мишею. Акцент на конфіденційності та плавності. Підтримує жести, супер-перетягування (Super Drag).",
+		"message": "Розширення з відкритим кодом для жестів миші: плавна робота, конфіденційність і підтримка суперперетягування (Super Drag).",
 		"description": "Extension description"
 	},
 	"theme": {
@@ -48,7 +48,7 @@
 		"description": "Privacy note in footer"
 	},
 	"supportUsText": {
-		"message": "Подобається FlowMouse? Будь ласка, поставте 5 зірок у %appStoreInfo%, щоб підтримати нас!",
+		"message": "Подобається FlowMouse? Будь ласка, поставте 5 зірок на сторінці «%appStoreInfo%», щоб підтримати нас!",
 		"description": "Rating text"
 	},
 	"storeNameChrome": {
@@ -68,7 +68,7 @@
 		"description": "Feedback text"
 	},
 	"feedbackTextChrome": {
-		"message": "Є проблеми чи пропозиції? Звітуйте через <a href='https://chromewebstore.google.com/detail/fnldhkfidchnjiokpoemdhoejmaojkgp/support' target='_blank'>підтримку Веб-магазину Chrome</a>, на <a href='mailto:Service@52pojie.cn'>Email</a>, <a href='https://github.com/Hmily-LCG/FlowMouse/issues' target='_blank'>GitHub</a> або <a href='https://www.52pojie.cn/thread-2080303-1-1.html' target='_blank'>Форум</a>. Ми покращимо це якнайшвидше!",
+		"message": "Є проблеми чи пропозиції? Повідомте через <a href='https://chromewebstore.google.com/detail/fnldhkfidchnjiokpoemdhoejmaojkgp/support' target='_blank'>підтримку Веб-магазину Chrome</a>, <a href='mailto:Service@52pojie.cn'>Email</a>, <a href='https://github.com/Hmily-LCG/FlowMouse/issues' target='_blank'>GitHub</a> або <a href='https://www.52pojie.cn/thread-2080303-1-1.html' target='_blank'>Форум</a>. Ми покращимо це якнайшвидше!",
 		"description": "Feedback text for Chrome browser"
 	},
 	"supportAndFeedback": {
@@ -112,7 +112,7 @@
 		"description": "Hold the right mouse button and move the mouse to easily perform gestures"
 	},
 	"gestureTriggerButtons": {
-		"message": "Кнопки тригера",
+		"message": "Кнопки запуску",
 		"description": "Gesture trigger buttons setting title"
 	},
 	"gestureTriggerButtonsDesc": {
@@ -140,11 +140,11 @@
 		"description": "The secondary (right-click) button on a stylus / digital pen"
 	},
 	"triggerButtonDriverWarning": {
-		"message": "Деякі кнопки запуску можуть працювати неправильно залежно від вашого обладнання або налаштувань драйвера. Наприклад, для мишей Logitech може знадобитися вимкнути «Горизонтальну прокрутку» (Horizontal Scrolling) у драйвері, щоб використовувати бічні кнопки для жестів.",
+		"message": "Деякі кнопки запуску можуть працювати неправильно залежно від вашого обладнання або налаштувань драйвера. Наприклад, для мишей Logitech може знадобитися вимкнути «Горизонтальне прокручування» (Horizontal Scrolling) у драйвері, щоб використовувати бічні кнопки для жестів.",
 		"description": "Warning shown when side buttons or stylus right button is enabled as a gesture trigger"
 	},
 	"macLinuxContextMenuNotice": {
-		"message": "Через системні обмеження, коли ввімкнено жести правою кнопкою миші, для виклику контекстного меню на macOS / Linux потрібен подвійний клік правою кнопкою.",
+		"message": "Через системні обмеження, коли ввімкнено жести правою кнопкою миші, для виклику контекстного меню на macOS / Linux потрібне подвійне клацання правою кнопкою.",
 		"description": "Notice for macOS / Linux users about double right-click for context menu"
 	},
 	"macLinuxDoubleClickHint": {
@@ -160,7 +160,7 @@
 		"description": "Notice for Edge users about built-in gesture conflict"
 	},
 	"macTextDragNotice": {
-		"message": "Через особливості macOS: спочатку виділіть текст, потім натисніть і потримайте ліву кнопку миші у межах виділеної області та зробіть коротку паузу перед перетягуванням. Інакше функція перетягування може не спрацювати.",
+		"message": "Через особливості macOS: спочатку виділіть текст, потім натисніть і потримайте ліву кнопку миші в межах виділеної області та зробіть коротку паузу перед перетягуванням. Інакше функція перетягування може не спрацювати.",
 		"description": "Notice for macOS users about text drag behavior"
 	},
 	"showTrail": {
@@ -176,7 +176,7 @@
 		"description": "Show action hint"
 	},
 	"showHintDesc": {
-		"message": "Відображати назву поточної дії по центру екрана",
+		"message": "Відображати назву поточної дії в центрі екрана",
 		"description": "Show current gesture action in center of screen"
 	},
 	"color": {
@@ -192,7 +192,7 @@
 		"description": "Background"
 	},
 	"opacity": {
-		"message": "Прозорість",
+		"message": "Непрозорість",
 		"description": "Opacity"
 	},
 	"blur": {
@@ -204,11 +204,11 @@
 		"description": "HUD shadow toggle"
 	},
 	"showSuggestedGestures": {
-		"message": "Підказки жестів",
+		"message": "Можливі жести",
 		"description": "Show suggested gestures at bottom of screen"
 	},
 	"userScale": {
-		"message": "Користувацький масштаб інтерфейсу",
+		"message": "Власний масштаб інтерфейсу",
 		"description": "UI scaling setting for FlowMouse's own interface"
 	},
 	"userScaleDesc": {
@@ -220,11 +220,11 @@
 		"description": "Label for the UI scale slider"
 	},
 	"customCss": {
-		"message": "Спеціальний CSS",
+		"message": "Власний CSS",
 		"description": "Advanced setting: user-provided CSS injected into extension-created Shadow DOMs"
 	},
 	"customCssDesc": {
-		"message": "Встановіть спеціальний CSS, щоб налаштувати власний інтерфейс FlowMouse",
+		"message": "Задайте власний CSS для налаштування інтерфейсу FlowMouse",
 		"description": "Description for the Custom CSS advanced setting"
 	},
 	"customCssConfigure": {
@@ -236,7 +236,7 @@
 		"description": "Button label to open the Custom CSS editor dialog when CSS is already set"
 	},
 	"customCssEditorTitle": {
-		"message": "Редактор користувацького CSS",
+		"message": "Редактор власного CSS",
 		"description": "Title of the dedicated custom CSS editor page"
 	},
 	"customCssEditorHint": {
@@ -244,11 +244,11 @@
 		"description": "Hint shown above the editor textarea."
 	},
 	"customCssEditorPlaceholder": {
-		"message": "/* Введіть тут ваш користувацький CSS… */",
+		"message": "/* Введіть тут власний CSS… */",
 		"description": "Placeholder inside the Custom CSS editor textarea"
 	},
 	"customCssEditorInsertSnippet": {
-		"message": "Приклад",
+		"message": "Вставити приклад",
 		"description": "Button to append an example/starter CSS snippet to the editor"
 	},
 	"customCssEditorRevert": {
@@ -272,19 +272,19 @@
 		"description": "Text"
 	},
 	"scrollAmount": {
-		"message": "Дистанція прокрутки",
+		"message": "Відстань прокручування",
 		"description": "Scroll amount"
 	},
 	"scrollAmountDesc": {
-		"message": "Відстань прокрутки для жестів вгору/вниз (% висоти вікна)",
+		"message": "Відстань прокручування для жестів вгору/вниз (% висоти вікна)",
 		"description": "Scroll distance for up/down gestures"
 	},
 	"scrollSmoothness": {
-		"message": "Плавність прокрутки",
+		"message": "Плавність прокручування",
 		"description": "Scroll smoothness"
 	},
 	"scrollSmoothnessDesc": {
-		"message": "Ефект анімації для жестів прокрутки вгору/вниз",
+		"message": "Ефект анімації для жестів прокручування вгору/вниз",
 		"description": "Scroll smoothness description"
 	},
 	"smoothnessAuto": {
@@ -292,7 +292,7 @@
 		"description": "Auto scroll smoothness - uses system if animation enabled, otherwise smooth"
 	},
 	"smoothnessSystem": {
-		"message": "Системна (Висока продуктивність)",
+		"message": "Системна (висока продуктивність)",
 		"description": "System scroll smoothness"
 	},
 	"smoothnessCustom": {
@@ -336,11 +336,11 @@
 		"description": "Drag selected text to search"
 	},
 	"textDragIgnoreInput": {
-		"message": "Вимкнути в полях вводу",
+		"message": "Вимкнути в полях введення",
 		"description": "Option to disable text drag inside input boxes and textareas"
 	},
 	"textDragIgnoreInputDesc": {
-		"message": "Не активувати перетягування тексту в редагованих областях, таких як поля вводу та текстові редактори",
+		"message": "Не активувати перетягування тексту в редагованих областях, таких як поля введення та текстові редактори",
 		"description": "Description for text drag ignore input option"
 	},
 	"dragDropOnInput": {
@@ -348,7 +348,7 @@
 		"description": "Option to suppress drag gesture when dropping onto an input field or editable area"
 	},
 	"dragDropOnInputDesc": {
-		"message": "Не запускати жест під час перетягування в поля введення або області, що редагуються",
+		"message": "Не запускати жест під час перетягування в поля введення або інші редаговані області",
 		"description": "Description for drag drop on input option"
 	},
 	"searchEngine": {
@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Власна",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Повинен містити протокол (наприклад, https://). Доступні заповнювачі: %placeholders%. Додайте :raw, щоб пропустити URL-кодування, наприклад: %example%",
@@ -500,11 +500,11 @@
 		"description": "Import confirmation warning"
 	},
 	"importFailed": {
-		"message": "Помилка імпорту: Недійсний файл конфігурації",
+		"message": "Помилка імпорту: недійсний файл конфігурації",
 		"description": "Import failed message"
 	},
 	"importFailedSyncError": {
-		"message": "Помилка імпорту: Помилка синхронізації, перевірте стан браузера",
+		"message": "Помилка імпорту: помилка синхронізації, перевірте стан браузера",
 		"description": "Import failed sync error message"
 	},
 	"invalidDomain": {
@@ -512,7 +512,7 @@
 		"description": "Invalid domain message"
 	},
 	"domainExists": {
-		"message": "Домен вже у чорному списку",
+		"message": "Домен уже в чорному списку",
 		"description": "Domain already in blacklist"
 	},
 	"about": {
@@ -616,35 +616,35 @@
 		"description": "Navigate to the root of the current site"
 	},
 	"actionScrollUp": {
-		"message": "Прокрутка вгору",
+		"message": "Прокрутити вгору",
 		"description": "Scroll up"
 	},
 	"actionScrollDown": {
-		"message": "Прокрутка вниз",
+		"message": "Прокрутити вниз",
 		"description": "Scroll down"
 	},
 	"actionScrollLeft": {
-		"message": "Прокрутка вліво",
+		"message": "Прокрутити вліво",
 		"description": "Scroll left"
 	},
 	"actionScrollRight": {
-		"message": "Прокрутка вправо",
+		"message": "Прокрутити вправо",
 		"description": "Scroll right"
 	},
 	"actionScrollToTop": {
-		"message": "Прокрутка до верху",
+		"message": "Прокрутити на початок",
 		"description": "Scroll to top"
 	},
 	"actionScrollToBottom": {
-		"message": "Прокрутка до низу",
+		"message": "Прокрутити в кінець",
 		"description": "Scroll to bottom"
 	},
 	"actionScrollToLeftEdge": {
-		"message": "Прокрутка до лівого краю",
+		"message": "Прокрутити до лівого краю",
 		"description": "Scroll to the leftmost position"
 	},
 	"actionScrollToRightEdge": {
-		"message": "Прокрутка до правого краю",
+		"message": "Прокрутити до правого краю",
 		"description": "Scroll to the rightmost position"
 	},
 	"actionCloseTab": {
@@ -664,12 +664,16 @@
 		"description": "Option for closeTab afterClose config - let browser decide"
 	},
 	"closeTabAfterCloseLeft": {
-		"message": "Перемкнути на вкладку зліва",
+		"message": "Перемкнутися на вкладку зліва",
 		"description": "Option for closeTab afterClose config - switch to left tab"
 	},
 	"closeTabAfterCloseRight": {
-		"message": "Перемкнути на вкладку справа",
+		"message": "Перемкнутися на вкладку справа",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Перемкнутися на попередню активну вкладку",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Не перемикати циклічно",
@@ -704,7 +708,7 @@
 		"description": "Checkbox label for batch close tab actions to skip pinned tabs"
 	},
 	"closeTabsPreserveTab": {
-		"message": "Зберігати вкладки (вивантажувати вміст сторінки)",
+		"message": "Залишати вкладки (вивантажувати вміст сторінки)",
 		"description": "Checkbox label for batch close tab actions to discard tabs instead of closing them"
 	},
 	"actionCloseOtherTabs": {
@@ -724,23 +728,23 @@
 		"description": "Close all tabs"
 	},
 	"actionSwitchLeftTab": {
-		"message": "Перемкнути на вкладку зліва",
+		"message": "Перемкнутися на вкладку зліва",
 		"description": "Switch to left tab"
 	},
 	"actionSwitchRightTab": {
-		"message": "Перемкнути на вкладку справа",
+		"message": "Перемкнутися на вкладку справа",
 		"description": "Switch to right tab"
 	},
 	"actionSwitchFirstTab": {
-		"message": "Перемкнути на першу вкладку",
+		"message": "Перемкнутися на першу вкладку",
 		"description": "Switch to first tab"
 	},
 	"actionSwitchLastTab": {
-		"message": "Перемкнути на останню вкладку",
+		"message": "Перемкнутися на останню вкладку",
 		"description": "Switch to last tab"
 	},
 	"actionSwitchLastActiveTab": {
-		"message": "Перейти до останньої активної вкладки",
+		"message": "Перемкнутися на попередню активну вкладку",
 		"description": "Switch to the most recently active tab"
 	},
 	"actionRefresh": {
@@ -768,7 +772,7 @@
 		"description": "New window"
 	},
 	"actionNewIncognito": {
-		"message": "Нове вікно інкогніто",
+		"message": "Нове анонімне вікно",
 		"description": "New incognito window"
 	},
 	"actionAddToBookmarks": {
@@ -780,7 +784,7 @@
 		"description": "Toggle fullscreen"
 	},
 	"actionToggleMaximize": {
-		"message": "Розгорнути/Відновити вікно",
+		"message": "Розгорнути/відновити вікно",
 		"description": "Toggle window maximize"
 	},
 	"actionMinimize": {
@@ -832,15 +836,15 @@
 		"description": "Duplicate current tab"
 	},
 	"actionToggleMuteTab": {
-		"message": "Увімк./Вимк. звук вкладки",
+		"message": "Увімк./вимк. звук вкладки",
 		"description": "Toggle mute current tab"
 	},
 	"actionToggleMuteAllTabs": {
-		"message": "Увімк./Вимк. звук усіх вкладок",
+		"message": "Увімк./вимк. звук усіх вкладок",
 		"description": "Toggle mute all tabs"
 	},
 	"actionTogglePinTab": {
-		"message": "Закріпити/Відкріпити поточну вкладку",
+		"message": "Закріпити/відкріпити поточну вкладку",
 		"description": "Toggle pin current tab"
 	},
 	"actionMoveTabToNewWindow": {
@@ -868,7 +872,7 @@
 		"description": "Description for gesture recognition distance"
 	},
 	"distanceThresholdNotice": {
-		"message": "Порада: Для найкращого розпізнавання рекомендується значення від 15 до 30.",
+		"message": "Порада: для найкращого розпізнавання рекомендується значення від 15 до 30.",
 		"description": "Warning when distance threshold is too small or too large"
 	},
 	"gestureTurnTolerance": {
@@ -908,7 +912,7 @@
 		"description": "Reset gesture to default action"
 	},
 	"resetToDefaultConfirm": {
-		"message": "Скинути ці налаштування до значень за замовчуванням?",
+		"message": "Скинути ці налаштування до типових значень?",
 		"description": "Confirmation dialog for resetting settings"
 	},
 	"addCustomGesture": {
@@ -928,7 +932,7 @@
 		"description": "Gesture recorder full-screen title"
 	},
 	"gestureRecorderDesc": {
-		"message": "Утримуйте кнопку «%button%» та намалюйте візерунок жесту",
+		"message": "Утримуйте %button% та намалюйте траєкторію жесту",
 		"description": "Gesture recorder instruction, %button% is replaced with the mouse button name"
 	},
 	"gestureRecorderEsc": {
@@ -944,7 +948,7 @@
 		"description": "Gesture recorder result label"
 	},
 	"gestureRecorderConfirm": {
-		"message": "Підтвердити",
+		"message": "Зберегти",
 		"description": "Gesture recorder confirm button"
 	},
 	"gestureRecorderRedraw": {
@@ -964,11 +968,11 @@
 		"description": "Tooltip explaining what the * fallback gesture does"
 	},
 	"rightButton": {
-		"message": "Права кнопка миші",
+		"message": "праву кнопку миші",
 		"description": "Right mouse button name"
 	},
 	"leftButton": {
-		"message": "Ліва кнопка миші",
+		"message": "ліву кнопку миші",
 		"description": "Left mouse button name"
 	},
 	"customGesture": {
@@ -1092,7 +1096,7 @@
 		"description": "Author"
 	},
 	"aboutWebsite": {
-		"message": "Веб-сайт",
+		"message": "Вебсайт",
 		"description": "Website"
 	},
 	"aboutOpenSource": {
@@ -1108,7 +1112,7 @@
 		"description": "Privacy statement"
 	},
 	"aboutPrivacyText": {
-		"message": "Це розширення є проектом з відкритим вихідним кодом, розміщеним на GitHub. Внесок та перегляд коду вітаються. Вся обробка даних відбувається локально на вашому пристрої. Розширення не встановлює жодних мережевих з'єднань і не має серверів, тому не збирає та не завантажує жодних даних користувачів на зовнішні сервери. Ваші налаштування шифруються та синхронізуються між вашими пристроями через вбудований сервіс синхронізації браузера %browserName%. Цей процес повністю контролюється браузером і відповідає його налаштуванням конфіденційності та синхронізації.",
+		"message": "Це розширення є проєктом із відкритим кодом, розміщеним на GitHub. Внесок та перегляд коду вітаються. Уся обробка даних відбувається локально на вашому пристрої. Розширення не встановлює жодних мережевих з'єднань і не має серверів, тому не збирає та не передає жодних даних користувачів на зовнішні сервери. Ваші налаштування шифруються та синхронізуються між вашими пристроями через вбудований сервіс синхронізації браузера %browserName%. Цей процес повністю контролюється браузером і відповідає його налаштуванням конфіденційності та синхронізації.",
 		"description": "Privacy statement text"
 	},
 	"aboutCredits": {
@@ -1132,7 +1136,7 @@
 		"description": "Feature 2"
 	},
 	"aboutFeature3": {
-		"message": "Супер-перетягування тексту/зображень/посилань",
+		"message": "Суперперетягування тексту/зображень/посилань",
 		"description": "Feature 3"
 	},
 	"aboutFeature4": {
@@ -1140,7 +1144,7 @@
 		"description": "Feature 4"
 	},
 	"aboutFeature5": {
-		"message": "Синхронизація через акаунт %browserName%",
+		"message": "Синхронізація через обліковий запис %browserName%",
 		"description": "Feature 5"
 	},
 	"aboutFeature6": {
@@ -1208,7 +1212,7 @@
 		"description": "Open window in foreground"
 	},
 	"openInIncognito": {
-		"message": "Інкогніто",
+		"message": "Анонімний режим",
 		"description": "Open in incognito checkbox"
 	},
 	"textDragGestures": {
@@ -1256,7 +1260,7 @@
 		"description": "Open image in new tab"
 	},
 	"dragActionTryOpenLink": {
-		"message": "Спробувати відкрити посилання",
+		"message": "Відкрити посилання (якщо є)",
 		"description": "Open the image's link in new tab, if any"
 	},
 	"dragActionCopyLink": {
@@ -1292,7 +1296,7 @@
 		"description": "Image search"
 	},
 	"reducedMotionWarning": {
-		"message": "У системі %OS% вимкнено анімації. Анімація прокрутки може працювати некоректно. Ви можете увімкнути анімації в налаштуваннях системи %OS%.",
+		"message": "У системі %OS% вимкнено анімації. Анімація прокручування може працювати некоректно. Ви можете ввімкнути анімації в налаштуваннях системи %OS%.",
 		"description": "Warning message when system reduced motion is enabled"
 	},
 	"autoDetectUrl": {
@@ -1312,7 +1316,7 @@
 		"description": "Placeholder for custom action name shown on HUD"
 	},
 	"customHudNameTooltip": {
-		"message": "Спеціальне ім'я, яке відображається на екрані під час виконання жесту",
+		"message": "Власна назва, яка відображається на екрані під час виконання жесту",
 		"description": "Tooltip for the custom HUD name field"
 	},
 	"actionNoOptions": {
@@ -1340,7 +1344,7 @@
 		"description": "Setting description for restricted page notice"
 	},
 	"restrictedPagesDetailsTitle": {
-		"message": "Через політику безпеки браузера, розширення не можуть працювати на певних типах сторінок.",
+		"message": "Через політику безпеки браузера розширення не можуть працювати на певних типах сторінок.",
 		"description": "Collapsible details title"
 	},
 	"showMoreHint": {
@@ -1376,19 +1380,19 @@
 		"description": "File page title"
 	},
 	"restrictedFileDesc": {
-		"message": "Локальні html, pdf та ін. файли, відкриті через протокол file://. Через обмеження безпеки (для запобігання доступу шкідливих розширень до локальної файлової системи), розширення не можуть працювати на цих сторінках.",
+		"message": "Локальні файли HTML, PDF тощо, відкриті через протокол file://. Через обмеження безпеки (для запобігання доступу шкідливих розширень до локальної файлової системи) розширення не можуть працювати на цих сторінках.",
 		"description": "File page description"
 	},
 	"restrictedViewSource": {
-		"message": "Перегляд вихідного коду (view-source:)",
+		"message": "Перегляд коду сторінки (view-source:)",
 		"description": "View source page title"
 	},
 	"restrictedViewSourceDesc": {
-		"message": "Переглядач вихідного коду браузера також є захищеною системною сторінкою. Розширення тут не працюють.",
+		"message": "Переглядач коду сторінки в браузері також є захищеною системною сторінкою. Розширення тут не працюють.",
 		"description": "View source page description"
 	},
 	"restrictedOther": {
-		"message": "Інші менш поширені сторінки не перераховані окремо.",
+		"message": "Інші менш поширені сторінки окремо не перелічені.",
 		"description": "Other restricted pages note"
 	},
 	"popupNeedRefresh": {
@@ -1432,7 +1436,7 @@
 		"description": "Tutorial welcome title"
 	},
 	"tutorialWelcomeSubtitle": {
-		"message": "Опануйте основи за 30 секунд для плавнішого веб-серфінгу",
+		"message": "Опануйте основи за 30 секунд для плавнішого вебсерфінгу",
 		"description": "Tutorial welcome subtitle"
 	},
 	"tutorialStep1Title": {
@@ -1452,7 +1456,7 @@
 		"description": "Tutorial first page instruction, before the first press"
 	},
 	"tutorialStep1InstructionPressing": {
-		"message": "<strong>Чудово!</strong> Тепер проведіть <strong>%arrow% Вправо</strong>",
+		"message": "<strong>Чудово!</strong> Тепер проведіть <strong>%arrow% вправо</strong>",
 		"description": "Tutorial Step 1 instruction pressing"
 	},
 	"tutorialStep1InstructionDragging": {
@@ -1472,7 +1476,7 @@
 		"description": "Tutorial Step 2 subtitle"
 	},
 	"tutorialStep2Footer": {
-		"message": "<strong>Більше жестів</strong> та <strong>повна кастомізація</strong> доступні в налаштуваннях",
+		"message": "<strong>Більше жестів</strong> і <strong>гнучке налаштування</strong> доступні в параметрах",
 		"description": "Footer note for step 2 discovery banner"
 	},
 	"tutorialStep2DiscoveryHeader": {
@@ -1480,7 +1484,7 @@
 		"description": "Header for step 2 discovery banner"
 	},
 	"tutorialStep3DiscoveryHeader": {
-		"message": "Більше функцій Супер-перетягування",
+		"message": "Більше функцій суперперетягування",
 		"description": "Header for step 3 discovery banner"
 	},
 	"tutorialStep3TextSearch": {
@@ -1496,7 +1500,7 @@
 		"description": "Image drag open discovery item"
 	},
 	"tutorialStep3Footer": {
-		"message": "<strong>Більше дій перетягування</strong> та <strong>повна кастомізація</strong> доступні в налаштуваннях",
+		"message": "<strong>Більше дій перетягування</strong> і <strong>гнучке налаштування</strong> доступні в параметрах",
 		"description": "Footer for step 3 discovery banner"
 	},
 	"tutorialContinue": {
@@ -1504,7 +1508,7 @@
 		"description": "Tutorial continue button"
 	},
 	"tutorialStep3Title": {
-		"message": "Супер-перетягування",
+		"message": "Суперперетягування",
 		"description": "Tutorial Step 3 title"
 	},
 	"tutorialStep3Subtitle": {
@@ -1524,7 +1528,7 @@
 		"description": "Tutorial Step 3 text box label"
 	},
 	"tutorialStep3SelectableText": {
-		"message": "Супер-перетягування FlowMouse",
+		"message": "Суперперетягування FlowMouse",
 		"description": "Tutorial Step 3 selectable text"
 	},
 	"tutorialStep4Title": {
@@ -1536,7 +1540,7 @@
 		"description": "Tutorial Step 4 subtitle"
 	},
 	"tutorialStep4Instruction": {
-		"message": "Спробуйте <span class=\"text-highlight\">Супер-перетягування <span class=\"svg-arrow\">→</span></span> на цьому посиланні, щоб відкрити його в <span class=\"text-highlight\">Новій вкладці</span>",
+		"message": "Спробуйте <span class=\"text-highlight\">Суперперетягування <span class=\"svg-arrow\">→</span></span> на цьому посиланні, щоб відкрити його в <span class=\"text-highlight\">новій вкладці</span>",
 		"description": "Tutorial Step 4 instruction. Note: Must drag to right. Use SVG arrow instead of text for direction."
 	},
 	"tutorialSettingsLink": {
@@ -1548,7 +1552,7 @@
 		"description": "Tutorial settings hint"
 	},
 	"tutorialWrongDirection": {
-		"message": "Неправильний напрямок! Тягніть %arrow% Вправо",
+		"message": "Неправильний напрямок! Тягніть %arrow% вправо",
 		"description": "Tutorial wrong direction error"
 	},
 	"tutorialEarlyRelease": {
@@ -1564,7 +1568,7 @@
 		"description": "Permission popup title for bookmarks"
 	},
 	"permissionBookmarksDesc": {
-		"message": "Для додавання сторінок до закладок FlowMouse потрібен доступ до ваших закладок.",
+		"message": "Для керування закладками FlowMouse потрібен доступ до ваших закладок.",
 		"description": "Permission popup description for bookmarks"
 	},
 	"permissionDownloadsTitle": {
@@ -1572,7 +1576,7 @@
 		"description": "Permission popup title for downloads"
 	},
 	"permissionDownloadsDesc": {
-		"message": "Для зберігання зображень FlowMouse потрібен доступ до ваших завантажень.",
+		"message": "Для збереження зображень FlowMouse потрібен доступ до ваших завантажень.",
 		"description": "Permission popup description for downloads"
 	},
 	"permissionDownloadsPageCaptureTitle": {
@@ -1584,11 +1588,11 @@
 		"description": "Permission popup description for downloads and page capture"
 	},
 	"permissionIncognitoTitle": {
-		"message": "Дозволити в режимі інкогніто",
+		"message": "Дозволити в режимі анонімного перегляду",
 		"description": "Permission popup title for incognito"
 	},
 	"permissionIncognitoDesc": {
-		"message": "Щоб працювати у вікнах інкогніто, потрібно вручну ввімкнути опцію «Дозволити в режимі інкогніто» для FlowMouse.",
+		"message": "Щоб працювати в анонімних вікнах, потрібно вручну ввімкнути параметр «Дозволити в режимі анонімного перегляду» для FlowMouse.",
 		"description": "Permission popup description for incognito"
 	},
 	"permissionClipboardReadTitle": {
@@ -1604,11 +1608,11 @@
 		"description": "Button to open extension details page"
 	},
 	"permissionFirefoxIncognitoTitle": {
-		"message": "Запуск у приватних вікнах",
+		"message": "Запускати в приватних вікнах",
 		"description": "Permission popup title for Firefox private browsing"
 	},
 	"permissionFirefoxIncognitoDesc": {
-		"message": "Щоб працювати у приватних вікнах, потрібно вручну ввімкнути опцію «Запуск у приватних вікнах» для FlowMouse у Керуванні додатками.",
+		"message": "Щоб працювати в приватних вікнах, потрібно вручну ввімкнути параметр «Запускати в приватних вікнах» для FlowMouse у розділі «Розширення і теми».",
 		"description": "Permission popup description for Firefox private browsing"
 	},
 	"grantPermission": {
@@ -1624,11 +1628,11 @@
 		"description": "Generic permission window title"
 	},
 	"tutorialPinHint": {
-		"message": "Натисніть<span class='icon-ext'></span><b>Розширення</b>, та<span class='icon-pin'></span><b>Закріпити</b> FlowMouse для швидкого доступу!",
+		"message": "Натисніть<span class='icon-ext'></span><b>Розширення</b> та<span class='icon-pin'></span><b>закріпіть</b> FlowMouse для швидкого доступу!",
 		"description": "Hint to pin the extension in tutorial step 4. Do not add space around icon."
 	},
 	"downloadErrorHotlink": {
-		"message": "Не вдалося зберегти зображення. Можливо, на сайті є захист від хотлінкінгу. Клацніть правою кнопкой миші на зображенні та виберіть «Зберегти зображення як...»",
+		"message": "Не вдалося зберегти зображення. Можливо, на сайті є захист від хотлінкінгу. Клацніть правою кнопкою миші на зображенні та виберіть «Зберегти зображення як...»",
 		"description": "Toast message when image download fails due to hotlink protection"
 	},
 	"saveImageLoadError": {
@@ -1643,12 +1647,16 @@
 		"message": "Підкаталог",
 		"description": "Label for the optional subdirectory input in save image config"
 	},
+	"saveImageSubdirHint": {
+		"message": "Через обмеження безпеки браузера підтримуються лише підкаталоги (відносні шляхи) у стандартній папці завантажень браузера. Абсолютні шляхи (наприклад, D:\\Images) використовувати не можна.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
+	},
 	"buttonOkay": {
 		"message": "Гаразд",
 		"description": "Generic OK button"
 	},
 	"buttonConfirm": {
-		"message": "Підтвердити",
+		"message": "Застосувати",
 		"description": "Generic Confirm button"
 	},
 	"buttonCancel": {
@@ -1724,15 +1732,15 @@
 		"description": "Description for the wheel gesture scroll distance threshold"
 	},
 	"wheelGesture_scrollUpHoldingRight": {
-		"message": "Прокручування вгору, утримуючи праву кнопку",
+		"message": "Прокручування вгору під час утримання правої кнопки",
 		"description": "Wheel gesture: scroll up while holding right button"
 	},
 	"wheelGesture_scrollDownHoldingRight": {
-		"message": "Прокручування вниз, утримуючи праву кнопку",
+		"message": "Прокручування вниз під час утримання правої кнопки",
 		"description": "Wheel gesture: scroll down while holding right button"
 	},
 	"wheelGesture_wheelClickHoldingRight": {
-		"message": "Клік коліщатком, утримуючи праву кнопку",
+		"message": "Клацання коліщатком під час утримання правої кнопки",
 		"description": "Wheel gesture: wheel (middle) click while holding right button"
 	},
 	"specialGestures": {
@@ -1744,7 +1752,7 @@
 		"description": "Enable special gestures"
 	},
 	"enableSpecialGesturesDesc": {
-		"message": "Виконуйте дії, натискаючи одну кнопку миші, утримуючи іншу",
+		"message": "Виконуйте дії, натискаючи одну кнопку миші під час утримання іншої",
 		"description": "Enable special gestures description"
 	},
 	"specialGesture_leftClickHoldingRight": {
@@ -1764,11 +1772,11 @@
 		"description": "Action chain action name"
 	},
 	"actionCustomMenu": {
-		"message": "Користувацьке меню",
+		"message": "Власне меню",
 		"description": "Custom popup menu action name"
 	},
 	"customMenuDesc": {
-		"message": "Створюйте власні спливаючі меню з кількома діями.",
+		"message": "Створюйте власні спливні меню з кількома діями.",
 		"description": "Custom menu section description"
 	},
 	"addMenu": {
@@ -1776,11 +1784,11 @@
 		"description": "Add menu button"
 	},
 	"menuNamePlaceholder": {
-		"message": "Користувацьке меню",
+		"message": "Власне меню",
 		"description": "Menu name input placeholder"
 	},
 	"menuItemCount": {
-		"message": "%count% елементів",
+		"message": "елементів: %count%",
 		"description": "Item count for menus, e.g. '3 items'"
 	},
 	"menuItemCountOne": {
@@ -1832,7 +1840,7 @@
 		"description": "Empty chain steps message in expanded body"
 	},
 	"chainStopOnSuccess": {
-		"message": "Перервати ланцюг при успішному виконанні кроку",
+		"message": "Перервати ланцюжок у разі успішного виконання кроку",
 		"description": "Checkbox: skip remaining command-chain steps after the first successful action"
 	},
 	"emptyChainStepsShort": {
@@ -1848,7 +1856,7 @@
 		"description": "Chain not found label"
 	},
 	"deleteChainConfirm": {
-		"message": "Видалити ланцюжок \"%name%\"?",
+		"message": "Видалити ланцюжок «%name%»?",
 		"description": "Delete chain confirmation"
 	},
 	"stepNumber": {
@@ -1860,7 +1868,7 @@
 		"description": "Delay action name for chain steps"
 	},
 	"actionSendCustomEvent": {
-		"message": "Надіслати спеціальну подію",
+		"message": "Надіслати власну подію",
 		"description": "Action to dispatch a custom DOM event"
 	},
 	"actionSendExtensionMessage": {
@@ -1868,7 +1876,7 @@
 		"description": "Action to send a custom message to another installed extension"
 	},
 	"actionSimulateKey": {
-		"message": "Імітація натискання клавіші",
+		"message": "Імітувати натискання клавіші",
 		"description": "Action to simulate a keyboard key press on the page"
 	},
 	"actionPasteClipboard": {
@@ -1908,7 +1916,7 @@
 		"description": "Preset: ArrowRight key"
 	},
 	"simulateKeyPresetCustom": {
-		"message": "Спеціальна клавіша",
+		"message": "Власна клавіша",
 		"description": "Preset: Custom key option"
 	},
 	"simulateKeyRecordBtn": {
@@ -1924,7 +1932,7 @@
 		"description": "Label for current key display in simulate key config"
 	},
 	"simulateKeyHint": {
-		"message": "Ця функція надсилає події клавіатури лише на поточну сторінку, зазвичай використовується для навігації сторінкою (← назад / → вперед). Вона НЕ запускатиме комбінації клавіш браузера (наприклад, Ctrl+R не оновить сторінку). Крім того, через обмеження фреймворку вебсайту змодельовані події можуть не фіксуватися всіма користувацькими компонентами або полями введення.",
+		"message": "Ця функція надсилає події клавіатури лише на поточну сторінку, зазвичай використовується для навігації сторінкою (← попередня / → наступна). Вона НЕ запускатиме комбінації клавіш браузера (наприклад, Ctrl+R не оновить сторінку). Крім того, через обмеження фреймворку вебсайту змодельовані події можуть не фіксуватися всіма нестандартними компонентами або полями введення.",
 		"description": "Hint text for simulate key feature"
 	},
 	"customEventInvalidJson": {
@@ -1932,7 +1940,7 @@
 		"description": "Error message when event detail is not valid JSON"
 	},
 	"customEventIncludeGestureInfo": {
-		"message": "Включити інформацію про жести в %code%",
+		"message": "Додати інформацію про жест до %code%",
 		"description": "Checkbox label for including gesture context in custom event detail. %code% = detail.gesture"
 	},
 	"customEventConfigureBtn": {
@@ -1940,11 +1948,11 @@
 		"description": "Label for the configure button of custom event action in drag gesture manager"
 	},
 	"customEventHint": {
-		"message": "Відправляє %code% на %window%. Корисно для інтеграції з іншими скриптами.",
+		"message": "Надсилає %code% на %window%. Корисно для інтеграції з іншими скриптами.",
 		"description": "Hint explaining how custom event works. %code% = <code>new CustomEvent(...)</code>, %window% = <code>window</code>"
 	},
 	"sendExtensionMessageHint": {
-		"message": "Відправляє повідомлення через %code% в інше встановлене розширення. Корисно для інтеграції з іншими розширеннями.",
+		"message": "Надсилає повідомлення через %code% в інше встановлене розширення. Корисно для інтеграції з іншими розширеннями.",
 		"description": "Hint explaining how send-message-to-extension works. %code% = <code>chrome.runtime.sendMessage(...)</code>"
 	},
 	"delayDuration": {
@@ -1952,7 +1960,7 @@
 		"description": "Delay duration label"
 	},
 	"chainStepCount": {
-		"message": "%count% кроків",
+		"message": "кроків: %count%",
 		"description": "Step count for unnamed chains, e.g. '3 steps'"
 	},
 	"chainStepCountOne": {
@@ -1980,7 +1988,7 @@
 		"description": "Open the source code of the frame (iframe) where the gesture was performed in a new tab"
 	},
 	"actionPauseGesture": {
-		"message": "Пауза жестів до оновлення",
+		"message": "Призупинити жести до оновлення",
 		"description": "Temporarily disable all gestures on the current tab until page refresh"
 	},
 	"actionAreaSelect": {
@@ -2016,11 +2024,11 @@
 		"description": "Description for the text URL recognition toggle"
 	},
 	"areaSelectWarnThreshold": {
-		"message": "Попередження про пакетну операцію",
+		"message": "Попередження про групову операцію",
 		"description": "Label for the batch operation alert threshold input"
 	},
 	"areaSelectWarnThresholdDesc": {
-		"message": "Показувати підтвердження при пакетній обробці більше цієї кількості елементів, 0 для відключення",
+		"message": "Показувати підтвердження під час групової обробки понад цю кількість елементів (0 для вимкнення)",
 		"description": "Description for the batch operation alert threshold"
 	},
 	"areaSelectDelay": {
@@ -2028,7 +2036,7 @@
 		"description": "Label for the operation interval input"
 	},
 	"areaSelectDelayDesc": {
-		"message": "Затримка між кожним відкриттям при пакетних операціях (секунди)",
+		"message": "Затримка між відкриттям посилань під час групових операцій (у секундах)",
 		"description": "Description for the operation interval setting"
 	},
 	"areaSelectAutoAction": {
@@ -2056,7 +2064,7 @@
 		"description": "Area select: opens all selected links"
 	},
 	"areaSelectOpenCount": {
-		"message": "Відкрити %count% посилань",
+		"message": "Відкрити посилання (%count%)",
 		"description": "Button text in the area select toolbar to batch open selected links"
 	},
 	"areaSelectOpenOne": {
@@ -2068,7 +2076,7 @@
 		"description": "Area select: copies all selected links to clipboard"
 	},
 	"areaSelectCopyCount": {
-		"message": "Копіювати %count% посилань",
+		"message": "Копіювати посилання (%count%)",
 		"description": "Status text in the area select toolbar when auto-copying multiple links"
 	},
 	"areaSelectCopyOne": {
@@ -2080,7 +2088,7 @@
 		"description": "Button text to cancel area select mode"
 	},
 	"areaSelectConfirm": {
-		"message": "Підтвердити",
+		"message": "Продовжити",
 		"description": "Button text to confirm opening many links"
 	},
 	"areaSelectWarnTitle": {
@@ -2088,7 +2096,7 @@
 		"description": "Title of the warning modal when opening many links"
 	},
 	"areaSelectWarnMessage": {
-		"message": "Ви збираєтеся відкрити %count% посилань. Це може уповільнити роботу браузера. Продовжити?",
+		"message": "Буде відкрито посилань: %count%. Це може уповільнити роботу браузера. Продовжити?",
 		"description": "Body text of the warning modal"
 	},
 	"start": {
@@ -2104,7 +2112,7 @@
 		"description": "Show a context menu listing recently closed tabs for quick restore"
 	},
 	"actionCategoryContextMenu": {
-		"message": "Спливаюче меню",
+		"message": "Спливне меню",
 		"description": "Action category: context menu actions"
 	},
 	"zoomStepMode": {
@@ -2128,7 +2136,7 @@
 		"description": "Label for the target zoom level when resetting zoom"
 	},
 	"resetZoomDefault": {
-		"message": "За замовчуванням для веб-переглядача",
+		"message": "Як у браузері",
 		"description": "Option: reset zoom to the browser's default zoom setting"
 	},
 	"resetZoomCustom": {
@@ -2144,7 +2152,7 @@
 		"description": "Label for selecting which bookmark folder to display"
 	},
 	"bookmarkFolderDefault": {
-		"message": "За замовчуванням",
+		"message": "Як у браузері",
 		"description": "Option label for using the browser's default bookmark location"
 	},
 	"bookmarkGrantPermission": {
@@ -2152,15 +2160,15 @@
 		"description": "Button label to request bookmarks permission"
 	},
 	"ctxMenuSortOrder": {
-		"message": "Сортувати за",
+		"message": "Сортування",
 		"description": "Label for context menu sort order dropdown"
 	},
 	"ctxMenuSortDefault": {
-		"message": "За замовчуванням",
+		"message": "Типовий порядок",
 		"description": "Sort option: original API/insertion order"
 	},
 	"ctxMenuSortDefaultDesc": {
-		"message": "За замовчуванням (у зворотному порядку)",
+		"message": "Типовий порядок (зворотний)",
 		"description": "Sort option: reverse of original API order"
 	},
 	"ctxMenuSortDateAddedAsc": {
@@ -2172,19 +2180,19 @@
 		"description": "Sort option: by date added descending"
 	},
 	"ctxMenuSortNameAsc": {
-		"message": "Ім'я (за зростанням)",
+		"message": "Назва (А–Я)",
 		"description": "Sort option: alphabetical ascending"
 	},
 	"ctxMenuSortNameDesc": {
-		"message": "Ім'я (за спаданням)",
+		"message": "Назва (Я–А)",
 		"description": "Sort option: alphabetical descending"
 	},
 	"ctxMenuSortLastAccessAsc": {
-		"message": "Останній доступ (спочатку старіші)",
+		"message": "Останнє відвідування (спочатку старіші)",
 		"description": "Sort option: by last access time ascending"
 	},
 	"ctxMenuSortLastAccessDesc": {
-		"message": "Останній доступ (спочатку новіші)",
+		"message": "Останнє відвідування (спочатку новіші)",
 		"description": "Sort option: by last access time descending"
 	},
 	"ctxMenuMaxItems": {
@@ -2196,7 +2204,7 @@
 		"description": "Placeholder shown when max items is 0 (no limit)"
 	},
 	"ctxMenuScrollToBottom": {
-		"message": "Прокрутити вниз",
+		"message": "Прокрутити до кінця",
 		"description": "Checkbox: auto-scroll context menu to the last item when opened"
 	},
 	"ctxMenuWheelNav": {
@@ -2216,7 +2224,7 @@
 		"description": "Time display option: hide time column"
 	},
 	"ctxMenuTimeLastAccess": {
-		"message": "Останній доступ",
+		"message": "Останнє відвідування",
 		"description": "Time display option: show last access time"
 	},
 	"ctxMenuTimeClosedTime": {

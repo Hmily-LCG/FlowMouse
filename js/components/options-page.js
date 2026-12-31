@@ -264,11 +264,10 @@ class OptionsPage extends LitElement {
 		const patch = this._pendingPatch;
 		this._pendingPatch = null;
 		this._store.save(patch).then((ok) => {
+			this._settings = { ...this._store.current, ...(this._pendingPatch || {}) };
 			if (!ok) {
 				this.#showStatus(window.i18n.getMessage('saveFailure'), 'error');
-				return;
 			}
-			this._settings = { ...this._store.current, ...(this._pendingPatch || {}) };
 		});
 	}
 
@@ -1234,11 +1233,11 @@ class OptionsPage extends LitElement {
 	async #savePatch(patch) {
 		this._settings = { ...this._settings, ...patch };
 		const ok = await this._store.save(patch);
+		this._settings = { ...this._store.current, ...(this._pendingPatch || {}) };
 		if (!ok) {
 			this.#showStatus(window.i18n.getMessage('saveFailure'), 'error');
 			return false;
 		}
-		this._settings = { ...this._store.current, ...(this._pendingPatch || {}) };
 		return true;
 	}
 
@@ -1279,31 +1278,14 @@ class OptionsPage extends LitElement {
 		const reader = new FileReader();
 		reader.onload = async (event) => {
 			try {
-				const imported = JSON.parse(event.target.result);
-				delete imported._version;
+				const { _version, ...imported } = JSON.parse(event.target.result);
 				if (typeof imported.enableGesture === 'undefined') {
 					throw new Error('Invalid configuration file');
 				}
 				const DEFAULT_SETTINGS = structuredClone(window.GestureConstants.DEFAULT_SETTINGS);
-				if ((imported.customGestures || imported.gestures) && !imported.mouseGestures) {
-					const { DEFAULT_GESTURES } = window.GestureConstants;
-					const baseGestures = imported.gestures || DEFAULT_GESTURES;
-					const customGestures = imported.customGestures || {};
-					const customGestureUrls = imported.customGestureUrls || {};
-					const merged = { ...baseGestures, ...customGestures };
-					const mouseGestures = {};
-					for (const [pattern, action] of Object.entries(merged)) {
-						if (action === null) continue;
-						const entry = { action };
-						if (customGestureUrls[pattern]) entry.customUrl = customGestureUrls[pattern];
-						mouseGestures[pattern] = entry;
-					}
-					imported.mouseGestures = mouseGestures;
-					delete imported.gestures;
-					delete imported.customGestures;
-					delete imported.customGestureUrls;
-				}
-				const merged = { ...DEFAULT_SETTINGS, ...imported };
+				await import('../settings-migration.js');
+				const { settings } = window.SettingsMigration.migrateSettings(imported, _version);
+				const merged = { ...DEFAULT_SETTINGS, ...settings };
 				const ok = await this._store.save(merged);
 				if (ok) {
 					this._settings = { ...this._store.current };

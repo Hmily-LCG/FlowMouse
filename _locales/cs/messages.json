@@ -48,7 +48,7 @@
 		"description": "Privacy note in footer"
 	},
 	"supportUsText": {
-		"message": "Líbí se vám FlowMouse? Dejte nám prosím 5 hvězdiček na %appStoreInfo% a podpořte nás!",
+		"message": "Líbí se vám FlowMouse? Podpořte nás prosím 5hvězdičkovým hodnocením na stránce „%appStoreInfo%“!",
 		"description": "Rating text"
 	},
 	"storeNameChrome": {
@@ -56,11 +56,11 @@
 		"description": "Chrome Web Store name"
 	},
 	"storeNameEdge": {
-		"message": "Doplňky aplikace Edge",
+		"message": "Doplňky pro Edge",
 		"description": "Edge Add-ons name"
 	},
 	"storeNameFirefox": {
-		"message": "Doplňky aplikace Firefox",
+		"message": "Doplňky pro Firefox",
 		"description": "Firefox Add-ons name"
 	},
 	"feedbackText": {
@@ -192,7 +192,7 @@
 		"description": "Background"
 	},
 	"opacity": {
-		"message": "Průhlednost",
+		"message": "Neprůhlednost",
 		"description": "Opacity"
 	},
 	"blur": {
@@ -288,11 +288,11 @@
 		"description": "Scroll smoothness description"
 	},
 	"smoothnessAuto": {
-		"message": "Automaticky",
+		"message": "Automatické",
 		"description": "Auto scroll smoothness - uses system if animation enabled, otherwise smooth"
 	},
 	"smoothnessSystem": {
-		"message": "Systém (Vysoký výkon)",
+		"message": "Systémové (vysoký výkon)",
 		"description": "System scroll smoothness"
 	},
 	"smoothnessCustom": {
@@ -320,7 +320,7 @@
 		"description": "Scroll acceleration disabled"
 	},
 	"scrollAccelWindow": {
-		"message": "Časový limit pro postupné posouvání",
+		"message": "Časový limit pro souvislé posouvání",
 		"description": "Max time (ms) between scrolls to count as consecutive"
 	},
 	"dragFeatures": {
@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Vlastní",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Musí obsahovat protokol (např. https://). Dostupné zástupné symboly: %placeholders%. Přidejte :raw pro přeskočení kódování URL, např. %example%",
@@ -392,7 +392,7 @@
 		"description": "Yandex search engine"
 	},
 	"searchEngine_system": {
-		"message": "Výchozí nastavení",
+		"message": "Výchozí nastavení prohlížeče",
 		"description": "System default search engine"
 	},
 	"imageDrag": {
@@ -516,7 +516,7 @@
 		"description": "Domain already in blacklist"
 	},
 	"about": {
-		"message": "O aplikaci",
+		"message": "O rozšíření",
 		"description": "About section"
 	},
 	"language": {
@@ -612,7 +612,7 @@
 		"description": "Navigate to the parent directory of the current URL"
 	},
 	"actionUrlToRoot": {
-		"message": "Do kořenového adresáře URL",
+		"message": "Na kořenovou adresu URL",
 		"description": "Navigate to the root of the current site"
 	},
 	"actionScrollUp": {
@@ -660,7 +660,7 @@
 		"description": "Label for closeTab afterClose config"
 	},
 	"closeTabAfterCloseDefault": {
-		"message": "Výchozí nastavení",
+		"message": "Výchozí nastavení prohlížeče",
 		"description": "Option for closeTab afterClose config - let browser decide"
 	},
 	"closeTabAfterCloseLeft": {
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Přepnout na kartu vpravo",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Přepnout na poslední aktivní kartu",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Nepřepínat cyklicky",
@@ -796,7 +800,7 @@
 		"description": "Copy current URL"
 	},
 	"actionCopyTitle": {
-		"message": "Kopírovat titulek stránky",
+		"message": "Kopírovat název stránky",
 		"description": "Copy page title"
 	},
 	"actionCopyTitleAndUrl": {
@@ -824,7 +828,7 @@
 		"description": "Save current page as MHTML file"
 	},
 	"actionPrintPage": {
-		"message": "Tisk stránky",
+		"message": "Vytisknout stránku",
 		"description": "Print page"
 	},
 	"actionDuplicateTab": {
@@ -832,15 +836,15 @@
 		"description": "Duplicate current tab"
 	},
 	"actionToggleMuteTab": {
-		"message": "Ztlumit/Zrušit ztlumení karty",
+		"message": "Ztlumit/zrušit ztlumení aktuální karty",
 		"description": "Toggle mute current tab"
 	},
 	"actionToggleMuteAllTabs": {
-		"message": "Ztlumit/Zrušit ztlumení všech karet",
+		"message": "Ztlumit/zrušit ztlumení všech karet",
 		"description": "Toggle mute all tabs"
 	},
 	"actionTogglePinTab": {
-		"message": "Připnout/Odepnout aktuální kartu",
+		"message": "Připnout/odepnout aktuální kartu",
 		"description": "Toggle pin current tab"
 	},
 	"actionMoveTabToNewWindow": {
@@ -868,7 +872,7 @@
 		"description": "Description for gesture recognition distance"
 	},
 	"distanceThresholdNotice": {
-		"message": "Tip: Pro nejlepší rozpoznávání se doporučuje hodnota mezi 15-30.",
+		"message": "Tip: Pro nejlepší rozpoznávání se doporučuje hodnota mezi 15 a 30.",
 		"description": "Warning when distance threshold is too small or too large"
 	},
 	"gestureTurnTolerance": {
@@ -928,7 +932,7 @@
 		"description": "Gesture recorder full-screen title"
 	},
 	"gestureRecorderDesc": {
-		"message": "Podržte tlačítko „%button%“ a nakreslete vzor gesta",
+		"message": "Podržte %button% a nakreslete vzor gesta",
 		"description": "Gesture recorder instruction, %button% is replaced with the mouse button name"
 	},
 	"gestureRecorderEsc": {
@@ -964,11 +968,11 @@
 		"description": "Tooltip explaining what the * fallback gesture does"
 	},
 	"rightButton": {
-		"message": "Pravé tlačítko myši",
+		"message": "pravé tlačítko myši",
 		"description": "Right mouse button name"
 	},
 	"leftButton": {
-		"message": "Levé tlačítko myši",
+		"message": "levé tlačítko myši",
 		"description": "Left mouse button name"
 	},
 	"customGesture": {
@@ -1156,7 +1160,7 @@
 		"description": "Learn more link"
 	},
 	"badgeNoNetwork": {
-		"message": "Bez sítě kromě sync",
+		"message": "Bez sítě kromě synchronizace",
 		"description": "No network privacy badge"
 	},
 	"badgeNoData": {
@@ -1288,7 +1292,7 @@
 		"description": "Copy image URL"
 	},
 	"dragActionImageSearch": {
-		"message": "Obrázkové vyhledávání",
+		"message": "Vyhledat podle obrázku",
 		"description": "Image search"
 	},
 	"reducedMotionWarning": {
@@ -1324,11 +1328,11 @@
 		"description": "Badge shown next to fields that must be filled in (e.g., URL for Open URL)"
 	},
 	"menuNeedRefresh": {
-		"message": "FlowMouse není načten, klikněte pro obnovení",
+		"message": "FlowMouse není načteno, klikněte pro obnovení",
 		"description": "Context menu title for pages needing refresh"
 	},
 	"menuRestricted": {
-		"message": "FlowMouse nedostupné, zjistit proč",
+		"message": "FlowMouse je nedostupné, zjistit proč",
 		"description": "Context menu title for restricted pages"
 	},
 	"showRestrictedNotice": {
@@ -1336,7 +1340,7 @@
 		"description": "Setting title for restricted page notice"
 	},
 	"showRestrictedNoticeDesc": {
-		"message": "Zobrazit upozornění v kontextovém menu na stránkách, kde gesta nefungují",
+		"message": "Zobrazit upozornění v kontextové nabídce na stránkách, kde gesta nefungují",
 		"description": "Setting description for restricted page notice"
 	},
 	"restrictedPagesDetailsTitle": {
@@ -1376,7 +1380,7 @@
 		"description": "File page title"
 	},
 	"restrictedFileDesc": {
-		"message": "Lokální html, pdf atd. soubory otevřené přes protokol file://. Kvůli bezpečnostním omezením (bránícím škodlivým rozšířením v přístupu k lokálnímu souborovému systému) nemohou rozšíření na těchto stránkách fungovat.",
+		"message": "Lokální soubory HTML, PDF atd. otevřené přes protokol file://. Kvůli bezpečnostním omezením (bránícím škodlivým rozšířením v přístupu k lokálnímu souborovému systému) nemohou rozšíření na těchto stránkách fungovat.",
 		"description": "File page description"
 	},
 	"restrictedViewSource": {
@@ -1452,7 +1456,7 @@
 		"description": "Tutorial first page instruction, before the first press"
 	},
 	"tutorialStep1InstructionPressing": {
-		"message": "<strong>Výborně!</strong> Nyní táhněte <strong>%arrow% Vpravo</strong>",
+		"message": "<strong>Výborně!</strong> Nyní táhněte <strong>%arrow% vpravo</strong>",
 		"description": "Tutorial Step 1 instruction pressing"
 	},
 	"tutorialStep1InstructionDragging": {
@@ -1532,7 +1536,7 @@
 		"description": "Tutorial Step 4 title"
 	},
 	"tutorialStep4Subtitle": {
-		"message": "Nyní se pohybujete s proudem.",
+		"message": "Plynulým pohybem vstupte do stavu „flow“.",
 		"description": "Tutorial Step 4 subtitle"
 	},
 	"tutorialStep4Instruction": {
@@ -1548,7 +1552,7 @@
 		"description": "Tutorial settings hint"
 	},
 	"tutorialWrongDirection": {
-		"message": "Špatný směr! Táhněte %arrow% Vpravo",
+		"message": "Špatný směr! Táhněte %arrow% vpravo",
 		"description": "Tutorial wrong direction error"
 	},
 	"tutorialEarlyRelease": {
@@ -1564,7 +1568,7 @@
 		"description": "Permission popup title for bookmarks"
 	},
 	"permissionBookmarksDesc": {
-		"message": "Pro přidávání stránek do záložek potřebuje FlowMouse oprávnění k záložkám.",
+		"message": "Pro správu záložek potřebuje FlowMouse přístup k vašim záložkám.",
 		"description": "Permission popup description for bookmarks"
 	},
 	"permissionDownloadsTitle": {
@@ -1588,7 +1592,7 @@
 		"description": "Permission popup title for incognito"
 	},
 	"permissionIncognitoDesc": {
-		"message": "Chcete-li pracovat v anonymních oknech, musíte ručně povolit \"Povolit v anonymním režimu\" pro FlowMouse.",
+		"message": "Aby rozšíření fungovalo v anonymních oknech, musíte pro FlowMouse ručně povolit možnost „Povolit v anonymním režimu“.",
 		"description": "Permission popup description for incognito"
 	},
 	"permissionClipboardReadTitle": {
@@ -1608,7 +1612,7 @@
 		"description": "Permission popup title for Firefox private browsing"
 	},
 	"permissionFirefoxIncognitoDesc": {
-		"message": "Aby rozšíření fungovalo v anonymních oknech, musíte ve Správci doplňků ručně povolit \"Spouštět v anonymních oknech\" pro FlowMouse.",
+		"message": "Aby rozšíření fungovalo v anonymních oknech, musíte ve Správci doplňků ručně povolit možnost „Spouštět v anonymních oknech“ pro FlowMouse.",
 		"description": "Permission popup description for Firefox private browsing"
 	},
 	"grantPermission": {
@@ -1640,8 +1644,12 @@
 		"description": "Toast message when image loading times out"
 	},
 	"saveImageSubdirLabel": {
-		"message": "Podadresář",
+		"message": "Podsložka",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "Z důvodu bezpečnostních omezení prohlížeče jsou podporovány pouze podsložky (relativní cesty) ve výchozí složce stahování prohlížeče. Absolutní cesty (např. D:\\Images) nelze použít.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "OK",
@@ -1748,11 +1756,11 @@
 		"description": "Enable special gestures description"
 	},
 	"specialGesture_leftClickHoldingRight": {
-		"message": "Klepnutí levým tlačítkem při podržení pravého tlačítka",
+		"message": "Kliknutí levým tlačítkem při podržení pravého tlačítka",
 		"description": "Special gesture: left click while holding right button"
 	},
 	"specialGesture_rightClickHoldingLeft": {
-		"message": "Klepnutí pravým tlačítkem při podržení levého tlačítka",
+		"message": "Kliknutí pravým tlačítkem při podržení levého tlačítka",
 		"description": "Special gesture: right click while holding left button"
 	},
 	"actionChainsDesc": {
@@ -1780,7 +1788,7 @@
 		"description": "Menu name input placeholder"
 	},
 	"menuItemCount": {
-		"message": "%count% položek",
+		"message": "počet položek: %count%",
 		"description": "Item count for menus, e.g. '3 items'"
 	},
 	"menuItemCountOne": {
@@ -1800,11 +1808,11 @@
 		"description": "Empty menu items message"
 	},
 	"menuNotFound": {
-		"message": "(Menu nenalezeno)",
+		"message": "(Nabídka nenalezena)",
 		"description": "Menu not found label"
 	},
 	"deleteMenuConfirm": {
-		"message": "Smazat menu „%name%“?",
+		"message": "Smazat nabídku „%name%“?",
 		"description": "Delete menu confirmation"
 	},
 	"menuItemNumber": {
@@ -1828,7 +1836,7 @@
 		"description": "Add step button"
 	},
 	"emptyChainSteps": {
-		"message": "Nebyly přidány žádné kroky. Začněte kliknutím na tlačítko \"Přidat krok\".",
+		"message": "Nebyly přidány žádné kroky. Začněte kliknutím na tlačítko „Přidat krok“.",
 		"description": "Empty chain steps message in expanded body"
 	},
 	"chainStopOnSuccess": {
@@ -1840,7 +1848,7 @@
 		"description": "Short empty chain steps message for summary"
 	},
 	"noChains": {
-		"message": "Zatím žádné řetězce příkazů. Vytvořte jej kliknutím na tlačítko \"Přidat řetězec\".",
+		"message": "Zatím žádné řetězce příkazů. Kliknutím na „Přidat řetězec“ vytvořte nový.",
 		"description": "No chains message"
 	},
 	"chainNotFound": {
@@ -1848,7 +1856,7 @@
 		"description": "Chain not found label"
 	},
 	"deleteChainConfirm": {
-		"message": "Smazat řetězec \"%name%\"?",
+		"message": "Smazat řetězec „%name%“?",
 		"description": "Delete chain confirmation"
 	},
 	"stepNumber": {
@@ -1932,7 +1940,7 @@
 		"description": "Error message when event detail is not valid JSON"
 	},
 	"customEventIncludeGestureInfo": {
-		"message": "Zahrnout informace o gestech do %code%",
+		"message": "Zahrnout informace o gestu do %code%",
 		"description": "Checkbox label for including gesture context in custom event detail. %code% = detail.gesture"
 	},
 	"customEventConfigureBtn": {
@@ -1952,11 +1960,11 @@
 		"description": "Delay duration label"
 	},
 	"chainStepCount": {
-		"message": "Počet kroků: %count%",
+		"message": "počet kroků: %count%",
 		"description": "Step count for unnamed chains, e.g. '3 steps'"
 	},
 	"chainStepCountOne": {
-		"message": "Kroků: %count%",
+		"message": "%count% krok",
 		"description": "Step count for unnamed chains with exactly 1 step"
 	},
 	"actionZoomIn": {
@@ -2016,11 +2024,11 @@
 		"description": "Description for the text URL recognition toggle"
 	},
 	"areaSelectWarnThreshold": {
-		"message": "Upozornění na dávkovou operaci",
+		"message": "Upozornění na hromadnou operaci",
 		"description": "Label for the batch operation alert threshold input"
 	},
 	"areaSelectWarnThresholdDesc": {
-		"message": "Zobrazit potvrzení při dávkovém zpracování více než tohoto počtu položek, 0 pro deaktivaci",
+		"message": "Zobrazit potvrzení při hromadné operaci s více než tímto počtem položek (0 pro vypnutí)",
 		"description": "Description for the batch operation alert threshold"
 	},
 	"areaSelectDelay": {
@@ -2028,7 +2036,7 @@
 		"description": "Label for the operation interval input"
 	},
 	"areaSelectDelayDesc": {
-		"message": "Zpoždění mezi každým otevřením v dávkových operacích (s)",
+		"message": "Zpoždění mezi otevíráním jednotlivých odkazů při hromadných operacích (s)",
 		"description": "Description for the operation interval setting"
 	},
 	"areaSelectAutoAction": {
@@ -2056,7 +2064,7 @@
 		"description": "Area select: opens all selected links"
 	},
 	"areaSelectOpenCount": {
-		"message": "Otevřít %count% odkazů",
+		"message": "Otevřít odkazy (%count%)",
 		"description": "Button text in the area select toolbar to batch open selected links"
 	},
 	"areaSelectOpenOne": {
@@ -2068,7 +2076,7 @@
 		"description": "Area select: copies all selected links to clipboard"
 	},
 	"areaSelectCopyCount": {
-		"message": "Kopírovat %count% odkazů",
+		"message": "Kopírovat odkazy (%count%)",
 		"description": "Status text in the area select toolbar when auto-copying multiple links"
 	},
 	"areaSelectCopyOne": {
@@ -2088,7 +2096,7 @@
 		"description": "Title of the warning modal when opening many links"
 	},
 	"areaSelectWarnMessage": {
-		"message": "Chystáte se otevřít %count% odkazů. To by mohlo zpomalit váš prohlížeč. Pokračovat?",
+		"message": "Počet odkazů k otevření: %count%. To by mohlo zpomalit váš prohlížeč. Pokračovat?",
 		"description": "Body text of the warning modal"
 	},
 	"start": {
@@ -2196,7 +2204,7 @@
 		"description": "Placeholder shown when max items is 0 (no limit)"
 	},
 	"ctxMenuScrollToBottom": {
-		"message": "Posunout dolů",
+		"message": "Posunout na konec",
 		"description": "Checkbox: auto-scroll context menu to the last item when opened"
 	},
 	"ctxMenuWheelNav": {

@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "कस्टम",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "प्रोटोकॉल (जैसे https://) शामिल होना चाहिए। उपलब्ध प्लेसहोल्डर: %placeholders%। URL एन्कोडिंग छोड़ने के लिए :raw जोड़ें, जैसे %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "दाएं टैब पर जाएं",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "पिछले सक्रिय टैब पर जाएं",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "चक्रीय रूप से स्विच न करें",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "उपनिर्देशिका",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "ब्राउज़र सुरक्षा प्रतिबंधों के कारण, केवल ब्राउज़र के डिफ़ॉल्ट डाउनलोड फ़ोल्डर के अंदर सबडायरेक्टरी (सापेक्ष पथ) ही समर्थित हैं। पूर्ण पथ (जैसे D:\\Images) का उपयोग नहीं किया जा सकता है।",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "ठीक",

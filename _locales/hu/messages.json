@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Egyéni",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "Tartalmaznia kell a protokollt (pl. https://). Elérhető helyőrzők: %placeholders%. Csatolja a :raw kifejezést az URL-kódolás kihagyásához, pl. %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Váltás a jobb oldali lapra",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Váltás az utolsó aktív lapra",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Nincs ciklikus körbejárás",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "Alkönyvtár",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "A böngésző biztonsági korlátozásai miatt csak a böngésző alapértelmezett Letöltések mappáján belüli almappák (relatív útvonalak) támogatottak. Abszolút útvonalak (pl. D:\\Images) nem használhatók.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "Rendben",

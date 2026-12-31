@@ -357,7 +357,7 @@
 	},
 	"custom": {
 		"message": "Mukautettu",
-		"description": "Custom"
+		"description": "Generic 'Custom' label"
 	},
 	"customUrlPlaceholderHint": {
 		"message": "On sisällettävä protokolla (esim. https://). Käytettävissä olevat paikkamerkit: %placeholders%. Lisää :raw ohittaaksesi URL-koodauksen, esim. %example%",
@@ -670,6 +670,10 @@
 	"closeTabAfterCloseRight": {
 		"message": "Vaihda oikeaan välilehteen",
 		"description": "Option for closeTab afterClose config - switch to right tab"
+	},
+	"closeTabAfterClosePrevious": {
+		"message": "Vaihda viimeksi aktiiviseen välilehteen",
+		"description": "Option for closeTab afterClose config - switch to last active tab"
 	},
 	"switchTabNoWrap": {
 		"message": "Ei syklistä vaihtoa",
@@ -1642,6 +1646,10 @@
 	"saveImageSubdirLabel": {
 		"message": "Alikansio",
 		"description": "Label for the optional subdirectory input in save image config"
+	},
+	"saveImageSubdirHint": {
+		"message": "Selaimen suojausrajoitusten vuoksi vain selaimen oletuslatauskansion alihakemistot (suhteelliset polut) ovat tuettuja. Ehdottomia polkuja (esim. D:\\Images) ei voi käyttää.",
+		"description": "Hint below the subdirectory input in save image config: only relative paths inside the browser's download folder are supported"
 	},
 	"buttonOkay": {
 		"message": "OK",
