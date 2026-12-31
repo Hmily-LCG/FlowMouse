@@ -1,5 +1,17 @@
 ## FlowMouse Changelog
 
+### v2.7 (2027-01-01)
+
+**Gesture & Drag Improvements:**
+- "Close Tab" command supports switching to the last active tab after closing (Thanks @Henglie)
+- Improved compatibility with websites using hotlink protection when opening links or images via gestures or drag-and-drop
+- Optimized retry logic when saving images in Chrome to fix occasional failures
+
+**Interface & General Improvements:**
+- Improved legacy settings import logic, fixing an issue where some settings were not migrated when importing from older versions
+- Improved translations for several languages (Thanks @maou-shonen)
+- Other minor improvements
+
 ### v2.6 (2026-11-02)
 
 **New Features:**
